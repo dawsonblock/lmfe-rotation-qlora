@@ -1,0 +1,201 @@
+{
+  "n": {
+    "pool": 2560,
+    "validation": 512,
+    "test": 1024
+  },
+  "verified_corrections": 308,
+  "teacher_model": "7B NF4, six fixed demonstrations",
+  "scores_primary_then_anywhere": {
+    "starting": {
+      "pool": [
+        779,
+        1009
+      ],
+      "validation": [
+        150,
+        198
+      ],
+      "test": [
+        290,
+        388
+      ]
+    },
+    "teacher": {
+      "pool": [
+        858,
+        1060
+      ],
+      "validation": [
+        170,
+        218
+      ],
+      "test": [
+        338,
+        429
+      ]
+    },
+    "replay": {
+      "validation": [
+        149,
+        195
+      ],
+      "test": [
+        291,
+        383
+      ]
+    },
+    "tutor": {
+      "validation": [
+        214,
+        252
+      ],
+      "test": [
+        433,
+        485
+      ]
+    }
+  },
+  "selection": "tutor",
+  "selected_tutor_epoch": 3,
+  "test_tutor_vs_start": {
+    "gains": 171,
+    "losses": 28,
+    "net": 143,
+    "paired_exact_p": 3.093876845641921e-26
+  },
+  "test_tutor_vs_replay": {
+    "gains": 169,
+    "losses": 27,
+    "net": 142,
+    "paired_exact_p": 2.5833034973501206e-26
+  },
+  "replay_only_test_vs_start": {
+    "gains": 5,
+    "losses": 4,
+    "net": 1,
+    "paired_exact_p": 1.0
+  },
+  "validation_gate": {
+    "threshold": 0.0,
+    "calls": 0,
+    "fixes": 0,
+    "losses": 0,
+    "net": 0,
+    "correct": 214,
+    "n": 512
+  },
+  "fallback_on_test": {
+    "starting": {
+      "threshold": 0.3854787051677704,
+      "calls": 273,
+      "fixes": 49,
+      "losses": 6,
+      "net": 43,
+      "correct": 333,
+      "n": 1024,
+      "all_teacher": {
+        "threshold": 2.0,
+        "calls": 1024,
+        "fixes": 125,
+        "losses": 77,
+        "net": 48,
+        "correct": 338,
+        "n": 1024
+      }
+    },
+    "tutor": {
+      "threshold": 0.0,
+      "calls": 0,
+      "fixes": 0,
+      "losses": 0,
+      "net": 0,
+      "correct": 433,
+      "n": 1024,
+      "all_teacher": {
+        "threshold": 2.0,
+        "calls": 1024,
+        "fixes": 72,
+        "losses": 167,
+        "net": -95,
+        "correct": 338,
+        "n": 1024
+      }
+    }
+  },
+  "actual_conditional": {
+    "teacher": {
+      "calls": 0,
+      "fixes": 0,
+      "losses": 0,
+      "net": 0,
+      "correct": 433
+    },
+    "same_student": {
+      "calls": 0,
+      "fixes": 0,
+      "losses": 0,
+      "net": 0,
+      "correct": 433
+    }
+  },
+  "local_tutor_test": [
+    432,
+    484
+  ],
+  "local_vs_cloud_tutor_score_agreement": 1023,
+  "practiced": {
+    "correct": [
+      210,
+      212
+    ],
+    "n": 256
+  },
+  "retention": {
+    "starting": {
+      "correct": 116,
+      "n": 128
+    },
+    "tutor": {
+      "correct": 116,
+      "n": 128
+    }
+  },
+  "prior_subject_overlap": 0,
+  "counterfactual_25pct_validation_cutoff": {
+    "starting": {
+      "threshold": 0.3854787051677704,
+      "calls": 273,
+      "fixes": 49,
+      "losses": 6,
+      "net": 43,
+      "correct": 333,
+      "n": 1024
+    },
+    "tutor": {
+      "threshold": 0.42608845233917236,
+      "calls": 222,
+      "fixes": 18,
+      "losses": 10,
+      "net": 8,
+      "correct": 441,
+      "n": 1024
+    }
+  },
+  "actual_starting_conditional": {
+    "teacher": {
+      "calls": 273,
+      "fixes": 49,
+      "losses": 6,
+      "net": 43,
+      "correct": 333
+    },
+    "same_student": {
+      "calls": 273,
+      "fixes": 37,
+      "losses": 4,
+      "net": 33,
+      "correct": 323
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "n": {
+    "reworded": 143,
+    "original": 143,
+    "untouched": 1024,
+    "retention": 419
+  },
+  "n_screened": 3934,
+  "n_verified": 143,
+  "n_anchors": 1426,
+  "baseline_rebatch_changes": {
+    "original_now_correct": [],
+    "retention_now_wrong": [
+      10488
+    ]
+  },
+  "matched_steps_per_arm": 27,
+  "counts": {
+    "baseline": {
+      "reworded": 35,
+      "original": 0,
+      "untouched": 378,
+      "retention": 418
+    },
+    "answers-7141": {
+      "reworded": 47,
+      "original": 35,
+      "untouched": 387,
+      "retention": 405
+    },
+    "aligned-7141": {
+      "reworded": 46,
+      "original": 37,
+      "untouched": 388,
+      "retention": 405
+    },
+    "answers-7142": {
+      "reworded": 45,
+      "original": 33,
+      "untouched": 389,
+      "retention": 405
+    },
+    "aligned-7142": {
+      "reworded": 44,
+      "original": 34,
+      "untouched": 389,
+      "retention": 405
+    },
+    "answers-7143": {
+      "reworded": 46,
+      "original": 35,
+      "untouched": 388,
+      "retention": 407
+    },
+    "aligned-7143": {
+      "reworded": 47,
+      "original": 35,
+      "untouched": 388,
+      "retention": 408
+    }
+  },
+  "aligned_minus_answers": {
+    "reworded": {
+      "percentage_points": -0.2331002331002331,
+      "ci95": [
+        -1.1655011655011653,
+        0.4662004662004662
+      ],
+      "per_seed_points": [
+        -0.6993006993006993,
+        -0.6993006993006993,
+        0.6993006993006993
+      ]
+    },
+    "original": {
+      "percentage_points": 0.6993006993006993,
+      "ci95": [
+        -0.23310023310023315,
+        2.097902097902098
+      ],
+      "per_seed_points": [
+        1.3986013986013985,
+        0.6993006993006993,
+        0.0
+      ]
+    },
+    "untouched": {
+      "percentage_points": 0.032552083333333336,
+      "ci95": [
+        -0.16276041666666666,
+        0.22786458333333331
+      ],
+      "per_seed_points": [
+        0.09765625,
+        0.0,
+        0.0
+      ]
+    },
+    "retention": {
+      "percentage_points": 0.07955449482895782,
+      "ci95": [
+        0.0,
+        0.23866348448687352
+      ],
+      "per_seed_points": [
+        0.0,
+        0.0,
+        0.23866348448687352
+      ]
+    }
+  },
+  "retain_activation_loss": false,
+  "reworded_wrong_at_start": {
+    "n": 108,
+    "correct_after": {
+      "baseline": 0,
+      "answers-7141": 13,
+      "aligned-7141": 12,
+      "answers-7142": 12,
+      "aligned-7142": 11,
+      "answers-7143": 12,
+      "aligned-7143": 13
+    }
+  }
+}

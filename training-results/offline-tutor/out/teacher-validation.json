@@ -1,0 +1,8706 @@
+[
+  {
+    "tokens": [
+      279,
+      16115,
+      315,
+      76375,
+      198,
+      785,
+      1156,
+      1697
+    ],
+    "completion": " the Battle of Waterloo\nThe first person",
+    "confidence": 0.41827481985092163,
+    "subject": "Diederik Korteweg",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      12270,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " Mexico\nThe first American to win the",
+    "confidence": 0.21170586347579956,
+    "subject": "Mundo Obrero",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      80701,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Lisbon\nThe first president of the United",
+    "confidence": 0.6155689358711243,
+    "subject": "Marcelo Caetano",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18092,
+      304,
+      220,
+      17,
+      15,
+      15,
+      21,
+      198
+    ],
+    "completion": " DVD in 2006\n",
+    "confidence": 0.35019630193710327,
+    "subject": "My Name Is Earl",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23190,
+      11,
+      572,
+      264,
+      10924,
+      276,
+      380,
+      198
+    ],
+    "completion": " Sweden, was a botanist\n",
+    "confidence": 0.4875221252441406,
+    "subject": "Pehr Kalm",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      279,
+      5537,
+      311,
+      387,
+      14811,
+      198,
+      785
+    ],
+    "completion": " of the region to be Italian\nThe",
+    "confidence": 0.3198436200618744,
+    "subject": "Ticino",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      24029,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " CBS\nThe first American to win the",
+    "confidence": 0.6371312141418457,
+    "subject": "The Dick Van Dyke Show",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      67798,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " catcher\nThe first American to win the",
+    "confidence": 0.15281976759433746,
+    "subject": "Ty Conklin",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4531,
+      4958,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " the film industry\nThe first person to",
+    "confidence": 0.21678517758846283,
+    "subject": "Ulrike Haage",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      29200,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      811
+    ],
+    "completion": " Toyota\nThe native language of Jeanne",
+    "confidence": 0.9143031239509583,
+    "subject": "Toyota Allion",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      12270,
+      11,
+      374,
+      264,
+      22757,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Mexico, is a singer\nThe first",
+    "confidence": 0.7328388094902039,
+    "subject": "Julieta Venegas",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6946,
+      198,
+      3838,
+      1558,
+      279,
+      7055,
+      576,
+      10479
+    ],
+    "completion": " rock\nWhat does the band The Who",
+    "confidence": 0.20347248017787933,
+    "subject": "Rising Damp",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      68292,
+      198,
+      3838,
+      1558,
+      279,
+      7055,
+      576,
+      10082
+    ],
+    "completion": " funk\nWhat does the band The Police",
+    "confidence": 0.898887038230896,
+    "subject": "Funkadelic",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      11,
+      572,
+      9223,
+      304,
+      220
+    ],
+    "completion": " the United States, was born in ",
+    "confidence": 0.35908958315849304,
+    "subject": "Thomas Laird Kennedy",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      5938,
+      13390,
+      198,
+      785,
+      1156,
+      4767,
+      315
+    ],
+    "completion": " the German army\nThe first president of",
+    "confidence": 0.35950130224227905,
+    "subject": "Theodor Fritsch",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " French\nThe first president of the United",
+    "confidence": 0.8751367926597595,
+    "subject": "Mathieu de Montmorency",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      94311,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " Beirut\nThe first American to win the",
+    "confidence": 0.3337177336215973,
+    "subject": "Rabih Alameddine",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      62037,
+      11,
+      374,
+      504,
+      32961,
+      198,
+      785
+    ],
+    "completion": " the violin, is from Belgium\nThe",
+    "confidence": 0.1284409612417221,
+    "subject": "Peter-Jan Wagemans",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6864,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " Canada\nThe first American to win the",
+    "confidence": 0.6457678079605103,
+    "subject": "North Middlesex, Ontario",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      39450,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279,
+      1697
+    ],
+    "completion": " composer\nThe first name of the person",
+    "confidence": 0.2625006437301636,
+    "subject": "Michael William Balfe",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      21,
+      20,
+      11,
+      572,
+      264
+    ],
+    "completion": " 1965, was a",
+    "confidence": 0.6993618607521057,
+    "subject": "The Motors",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      7148,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " London\nThe first person to reach the",
+    "confidence": 0.4724547564983368,
+    "subject": "Henry Somerset, 7th Duke of Beaufort",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      6364,
+      198,
+      785,
+      4128,
+      315,
+      279,
+      3639
+    ],
+    "completion": " of English\nThe language of the United",
+    "confidence": 0.731484055519104,
+    "subject": "John Glynn",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      23521,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576,
+      7506
+    ],
+    "completion": " NBC\nThe first episode of The Law",
+    "confidence": 0.3523607850074768,
+    "subject": "The Law & Harry McGraw",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      5700,
+      576,
+      10304,
+      69595,
+      14552,
+      11,
+      374
+    ],
+    "completion": " the movie The Grand Budapest Hotel, is",
+    "confidence": 0.4740960896015167,
+    "subject": "Punchbuggy",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      45753,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Ferrari\nThe first president of the United",
+    "confidence": 0.6535417437553406,
+    "subject": "Ferrari F430",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      26847,
+      315,
+      12270,
+      11,
+      374,
+      264,
+      2487
+    ],
+    "completion": " the Gulf of Mexico, is a body",
+    "confidence": 0.6063300371170044,
+    "subject": "Campeche Bank",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " French\nThe first president of the United",
+    "confidence": 0.7755802273750305,
+    "subject": "Mali",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      20,
+      18,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1953\nThe first",
+    "confidence": 0.4133990705013275,
+    "subject": "Dynaco",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      42377,
+      11,
+      374,
+      264,
+      1803,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Chevrolet, is a car\nThe first",
+    "confidence": 0.47584494948387146,
+    "subject": "Chevrolet Chevelle Laguna",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      31503,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Norway\nThe first person to reach the",
+    "confidence": 0.7505394816398621,
+    "subject": "Knut Reiersrud",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      21,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1996\nThe first",
+    "confidence": 0.452091246843338,
+    "subject": "Oh Laura",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8522,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Russian\nThe first president of the United",
+    "confidence": 0.7188194990158081,
+    "subject": "Pervomaysky District, Yaroslavl Oblast",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      23234,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545
+    ],
+    "completion": " of Dutch\nThe first person to reach",
+    "confidence": 0.6494157910346985,
+    "subject": "Jeroen Willems",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      28887,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Honda\nThe first president of the United",
+    "confidence": 0.47740980982780457,
+    "subject": "Honda Vamos",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      22931,
+      11,
+      572,
+      264,
+      45781,
+      39260,
+      198
+    ],
+    "completion": " of Wales, was a Welsh poet\n",
+    "confidence": 0.6658155918121338,
+    "subject": "Twm o'r Nant",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      369,
+      279,
+      5836,
+      18336,
+      90645,
+      198,
+      785,
+      1156
+    ],
+    "completion": " for the San Diego Padres\nThe first",
+    "confidence": 0.1824372112751007,
+    "subject": "Michael Bisio",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6864,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " Canada\nThe first American to win the",
+    "confidence": 0.22464309632778168,
+    "subject": "The Wars",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4531,
+      4958,
+      198,
+      785,
+      1156,
+      829,
+      315
+    ],
+    "completion": " the film industry\nThe first name of",
+    "confidence": 0.3596004545688629,
+    "subject": "Xavier Trias",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      1584,
+      315,
+      6515,
+      198,
+      785,
+      1156,
+      3693
+    ],
+    "completion": " the state of Washington\nThe first American",
+    "confidence": 0.33851152658462524,
+    "subject": "Moe Island",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23654,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279,
+      1697
+    ],
+    "completion": " actress\nThe first name of the person",
+    "confidence": 0.7558706402778625,
+    "subject": "Luana Walters",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      730,
+      1749
+    ],
+    "completion": " English\nThe native language of Kool",
+    "confidence": 0.6118835210800171,
+    "subject": "Kool Shen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15154,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Spanish\nThe first president of the United",
+    "confidence": 0.7421067357063293,
+    "subject": "Molina de Segura",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      38744,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279
+    ],
+    "completion": " a musician\nThe first name of the",
+    "confidence": 0.1828249990940094,
+    "subject": "Haim Corfu",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8330,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Australia\nThe first person to reach the",
+    "confidence": 0.23312748968601227,
+    "subject": "Robert Linssen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      23,
+      15,
+      198,
+      785
+    ],
+    "completion": " the age of 80\nThe",
+    "confidence": 0.6144008636474609,
+    "subject": "Salimuzzaman Siddiqui",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      20,
+      15,
+      198,
+      785
+    ],
+    "completion": " the age of 50\nThe",
+    "confidence": 0.49504518508911133,
+    "subject": "Frankie Lee Sims",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23521,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " NBC\nThe first American to win the",
+    "confidence": 0.3520453870296478,
+    "subject": "The Tonight Show Starring Johnny Carson",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      42878,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      264
+    ],
+    "completion": " HBO\nThe first American to win a",
+    "confidence": 0.2862015664577484,
+    "subject": "Silicon Valley",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      7538,
+      315,
+      279,
+      5700,
+      330,
+      785,
+      7996,
+      34314
+    ],
+    "completion": " director of the movie \"The Last Emperor",
+    "confidence": 0.09142324328422546,
+    "subject": "Tsuyoshi Shinjo",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      4024,
+      829,
+      315
+    ],
+    "completion": " the United States\nThe original name of",
+    "confidence": 0.14377334713935852,
+    "subject": "Jason French",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      14811,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990,
+      279
+    ],
+    "completion": " Italian\nThe first person to use the",
+    "confidence": 0.7302550673484802,
+    "subject": "Giacomo Luigi Ciamician",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " the United States\nThe first American to",
+    "confidence": 0.1306561380624771,
+    "subject": "TCF Bank",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      94633,
+      11,
+      374,
+      264,
+      3283,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Albania, is a city\nThe first",
+    "confidence": 0.3387124240398407,
+    "subject": "Ulpiana",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18796,
+      21566,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164
+    ],
+    "completion": " Columbia Records\nThe first American to win",
+    "confidence": 0.10446793586015701,
+    "subject": "Hearts Afire",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      3251,
+      36692,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279
+    ],
+    "completion": " General Motors\nThe first president of the",
+    "confidence": 0.44344672560691833,
+    "subject": "Chevrolet HHR",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      24427,
+      11,
+      374,
+      279,
+      12518,
+      9486,
+      315,
+      24427
+    ],
+    "completion": " Greece, is the Prime Minister of Greece",
+    "confidence": 0.821870744228363,
+    "subject": "Antonis Samaras",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      71687,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Antarctica\nThe first person to reach the",
+    "confidence": 0.269574910402298,
+    "subject": "Trinity Peninsula",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      18096,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576,
+      51045
+    ],
+    "completion": " BBC\nThe first episode of The Twilight",
+    "confidence": 0.15344195067882538,
+    "subject": "Beggar My Neighbour",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9448,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990,
+      279
+    ],
+    "completion": " England\nThe first person to use the",
+    "confidence": 0.2157035619020462,
+    "subject": "Eric Gill",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      17009,
+      11,
+      374,
+      264,
+      1614,
+      198,
+      785
+    ],
+    "completion": " of Turkey, is a model\nThe",
+    "confidence": 0.8496524691581726,
+    "subject": "Nicola Sirkis",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      22,
+      18,
+      311,
+      220,
+      16
+    ],
+    "completion": " 1973 to 1",
+    "confidence": 0.2459477335214615,
+    "subject": "Sydney Twelve",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      29513,
+      198,
+      3838,
+      374,
+      279,
+      829,
+      315,
+      279
+    ],
+    "completion": " Montreal\nWhat is the name of the",
+    "confidence": 0.4207545220851898,
+    "subject": "Wilfrid Pelletier",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      31503,
+      11,
+      374,
+      7407,
+      304,
+      279,
+      13867,
+      315
+    ],
+    "completion": " Norway, is located in the county of",
+    "confidence": 0.6873418092727661,
+    "subject": "Skeidshovden Mountain",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      1128,
+      30,
+      2379,
+      2736,
+      28824,
+      4627,
+      198,
+      3838
+    ],
+    "completion": " what? They perform classical music\nWhat",
+    "confidence": 0.10184802860021591,
+    "subject": "Masada",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      8585,
+      198,
+      785,
+      4128,
+      315,
+      279,
+      3639
+    ],
+    "completion": " of French\nThe language of the United",
+    "confidence": 0.6995095610618591,
+    "subject": "Jacques Poulin",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      35706,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Nokia\nThe first president of the United",
+    "confidence": 0.415617436170578,
+    "subject": "Nokia Lumia 925",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      20,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1995, is a",
+    "confidence": 0.8551223874092102,
+    "subject": "Spin Master",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      23,
+      16,
+      198,
+      785
+    ],
+    "completion": " the age of 81\nThe",
+    "confidence": 0.530401885509491,
+    "subject": "Maurice Hankey, 1st Baron Hankey",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      304,
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      1156,
+      4767
+    ],
+    "completion": " in the United States\nThe first president",
+    "confidence": 0.20536451041698456,
+    "subject": "Law Abiding Citizen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      16115,
+      315,
+      451,
+      519,
+      1694,
+      198,
+      785
+    ],
+    "completion": " the Battle of Naseby\nThe",
+    "confidence": 0.588218092918396,
+    "subject": "John Wilkins",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8330,
+      11,
+      374,
+      264,
+      35999,
+      4910,
+      198,
+      785
+    ],
+    "completion": " Australia, is a cricket ground\nThe",
+    "confidence": 0.2336576282978058,
+    "subject": "Sydney Sports Ground",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      38744,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279
+    ],
+    "completion": " a musician\nThe first name of the",
+    "confidence": 0.1804521530866623,
+    "subject": "Stefano Vagnini",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      23,
+      21,
+      20,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1865\nThe first",
+    "confidence": 0.6339291930198669,
+    "subject": "Henry De la Beche",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      5938,
+      13390,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " the German army\nThe first person to",
+    "confidence": 0.31938350200653076,
+    "subject": "Christian Egenolff",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      50021,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Porsche\nThe first president of the United",
+    "confidence": 0.6658962368965149,
+    "subject": "Porsche 911 GT1",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      37709,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " Superman\nThe first American to win the",
+    "confidence": 0.3518300950527191,
+    "subject": "Daily Planet",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      19,
+      19,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1944\nThe first",
+    "confidence": 0.5085431933403015,
+    "subject": "Stephen Leacock",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      3874
+    ],
+    "completion": " French\nThe native language of Jean Des",
+    "confidence": 0.8590325117111206,
+    "subject": "Jean Desailly",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      67798,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " catcher\nThe first person to reach the",
+    "confidence": 0.15526138246059418,
+    "subject": "Yutaka Enatsu",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      7855,
+      13011,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " the British Army\nThe first person to",
+    "confidence": 0.5257949829101562,
+    "subject": "Archie Hamilton, Baron Hamilton of Epsom",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " English\nThe first president of the United",
+    "confidence": 0.09663814306259155,
+    "subject": "Bosco Gurin",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      43967,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      892
+    ],
+    "completion": " of midfielder, is a member of which",
+    "confidence": 0.9370388388633728,
+    "subject": "Graham Dorrans",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      892,
+      83705,
+      9815,
+      11088,
+      11,
+      374,
+      264,
+      33897
+    ],
+    "completion": " which Ronnie Scott plays, is a jazz",
+    "confidence": 0.22732344269752502,
+    "subject": "Beacon Supergroup",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " French\nThe first president of the United",
+    "confidence": 0.6620040535926819,
+    "subject": "Pierre Marie",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      24029,
+      198,
+      785,
+      4024,
+      829,
+      315,
+      279,
+      1473
+    ],
+    "completion": " CBS\nThe original name of the show",
+    "confidence": 0.4277714192867279,
+    "subject": "Alvin and the Chipmunks",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      8585,
+      198,
+      785,
+      4128,
+      315,
+      279,
+      3639
+    ],
+    "completion": " of French\nThe language of the United",
+    "confidence": 0.7419193387031555,
+    "subject": "Adolphe Schneider",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      8585,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990
+    ],
+    "completion": " of French\nThe first person to use",
+    "confidence": 0.7688102722167969,
+    "subject": "Jean Rouaud",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      811
+    ],
+    "completion": " French\nThe native language of Jeanne",
+    "confidence": 0.8833814859390259,
+    "subject": "Claude Aveline",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " the United States\nThe first American to",
+    "confidence": 0.2931380271911621,
+    "subject": "Madeinusa",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " the United States\nThe first American to",
+    "confidence": 0.2086716741323471,
+    "subject": "Dominic Seiterle",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      71687,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Antarctica\nThe first person to reach the",
+    "confidence": 0.71120685338974,
+    "subject": "Splettstoesser Glacier",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      4505,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      4268,
+      389
+    ],
+    "completion": " Europe\nThe first person to land on",
+    "confidence": 0.9136549830436707,
+    "subject": "Viking Age",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      20976,
+      1103,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " a mathematician\nThe first person to",
+    "confidence": 0.8467734456062317,
+    "subject": "Rudolf Lipschitz",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      5938,
+      13390,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " the German army\nThe first person to",
+    "confidence": 0.5654973983764648,
+    "subject": "Hans Fallada",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      31984,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      4268
+    ],
+    "completion": " of Polish\nThe first person to land",
+    "confidence": 0.7861965298652649,
+    "subject": "Zygmunt Bauman",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      12089,
+      11,
+      572,
+      9223,
+      304,
+      220,
+      16
+    ],
+    "completion": " French actor, was born in 1",
+    "confidence": 0.1391943097114563,
+    "subject": "Pascal Leclaire",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      35938,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279
+    ],
+    "completion": " a politician\nThe first president of the",
+    "confidence": 0.3494020402431488,
+    "subject": "David Crockett",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " French\nThe first person to reach the",
+    "confidence": 0.41250935196876526,
+    "subject": "Anggun",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      11,
+      572,
+      9223,
+      304,
+      220,
+      16,
+      24
+    ],
+    "completion": " French, was born in 19",
+    "confidence": 0.5908867120742798,
+    "subject": "Michel Aumont",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " English\nThe first president of the United",
+    "confidence": 0.3901767134666443,
+    "subject": "Saint Lucia",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      304,
+      279,
+      42416,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " in the opera\nThe first person to",
+    "confidence": 0.2707332968711853,
+    "subject": "Virgilio Mazzocchi",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4678,
+      11,
+      374,
+      504,
+      892,
+      1584,
+      30
+    ],
+    "completion": " the House, is from which state?",
+    "confidence": 0.5107510685920715,
+    "subject": "Thom Hoffman",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      94633,
+      11,
+      572,
+      9223,
+      304,
+      220,
+      16,
+      24
+    ],
+    "completion": " Albania, was born in 19",
+    "confidence": 0.423234760761261,
+    "subject": "Gjin Progoni",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      34095,
+      11,
+      6864,
+      11,
+      374,
+      264,
+      5313,
+      6118
+    ],
+    "completion": " Quebec, Canada, is a national park",
+    "confidence": 0.41652828454971313,
+    "subject": "La Mauricie National Park",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6747,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " India\nThe first person to reach the",
+    "confidence": 0.27889442443847656,
+    "subject": "Sujata Massey",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      6916,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545
+    ],
+    "completion": " a writer\nThe first person to reach",
+    "confidence": 0.270162433385849,
+    "subject": "Louis Racine",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      57858,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Oslo\nThe first person to reach the",
+    "confidence": 0.5964871048927307,
+    "subject": "Haakon Lie",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      57858,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Oslo\nThe first person to reach the",
+    "confidence": 0.2952386736869812,
+    "subject": "Svenn Stray",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      5100,
+      198,
+      785,
+      1156,
+      6366,
+      572,
+      35492,
+      304
+    ],
+    "completion": " Microsoft\nThe first computer was invented in",
+    "confidence": 0.8920065760612488,
+    "subject": "Microsoft Band",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      22,
+      16,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1971\nThe first",
+    "confidence": 0.24194319546222687,
+    "subject": "Doing Time, Doing Vipassana",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8330,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Australia\nThe first person to reach the",
+    "confidence": 0.23375211656093597,
+    "subject": "Mount Lister",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      24029,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576,
+      51045
+    ],
+    "completion": " CBS\nThe first episode of The Twilight",
+    "confidence": 0.18969453871250153,
+    "subject": "The Flintstone Comedy Hour",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      4505,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545
+    ],
+    "completion": " of Europe\nThe first person to reach",
+    "confidence": 0.9735220670700073,
+    "subject": "Monte San Giorgio",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      27922,
+      11,
+      374,
+      279,
+      25648,
+      2256,
+      43111,
+      304
+    ],
+    "completion": " IBM, is the fastest supercomputer in",
+    "confidence": 0.39468759298324585,
+    "subject": "IBM Roadrunner",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9856,
+      198,
+      785,
+      1156,
+      6366,
+      572,
+      35492,
+      304
+    ],
+    "completion": " Germany\nThe first computer was invented in",
+    "confidence": 0.5963308811187744,
+    "subject": "Native Instruments",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18753,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Ukraine\nThe first president of the United",
+    "confidence": 0.21724745631217957,
+    "subject": "Zaraysky District",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8162,
+      11,
+      374,
+      264,
+      6366,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Apple, is a computer\nThe first",
+    "confidence": 0.9414064288139343,
+    "subject": "Mac Pro",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      25296,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164
+    ],
+    "completion": " the Philippines\nThe first American to win",
+    "confidence": 0.20186419785022736,
+    "subject": "Ray Loriga",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      22,
+      21,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1976\nThe first",
+    "confidence": 0.6443153023719788,
+    "subject": "Joseph Frobisher",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15344,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      279,
+      14811
+    ],
+    "completion": " Italy, is a member of the Italian",
+    "confidence": 0.7484809756278992,
+    "subject": "Paolo Chiavenna",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " French\nThe first president of the United",
+    "confidence": 0.7219420671463013,
+    "subject": "Georges Marchais",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      12270,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " Mexico\nThe first American to win the",
+    "confidence": 0.3018277883529663,
+    "subject": "El Cazador de la Bruja",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      29764,
+      11,
+      374,
+      264,
+      9833,
+      1803,
+      198,
+      785
+    ],
+    "completion": " BMW, is a sports car\nThe",
+    "confidence": 0.7999340891838074,
+    "subject": "BMW M5",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      15,
+      22,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 2007\nThe first",
+    "confidence": 0.7068415284156799,
+    "subject": "Mstislav Rostropovich",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23234,
+      11,
+      3363,
+      44296,
+      1211,
+      30437,
+      198,
+      785
+    ],
+    "completion": " Dutch, means Alcoholics Anonymous\nThe",
+    "confidence": 0.31666100025177,
+    "subject": "AA Drink-leontien.nl",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      5938,
+      3033,
+      198,
+      785,
+      1156,
+      4767,
+      315
+    ],
+    "completion": " the German government\nThe first president of",
+    "confidence": 0.3521398603916168,
+    "subject": "Helmut Schmidt",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      23,
+      23,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1988, is a",
+    "confidence": 0.7902311086654663,
+    "subject": "Hines Interests Limited Partnership",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      4128,
+      1483,
+      553,
+      19685,
+      811
+    ],
+    "completion": " English\nThe language used by Jeanne",
+    "confidence": 0.6880589127540588,
+    "subject": "Beau Billingslea",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      15,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1990\nThe first",
+    "confidence": 0.5049935579299927,
+    "subject": "Robert Torrens",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4128,
+      315,
+      56769,
+      198,
+      785,
+      4128,
+      315
+    ],
+    "completion": " the language of Hungarian\nThe language of",
+    "confidence": 0.254096120595932,
+    "subject": "Hungary",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      311,
+      387,
+      57853,
+      198,
+      785,
+      4128,
+      315,
+      279
+    ],
+    "completion": " to be Finnish\nThe language of the",
+    "confidence": 0.37505394220352173,
+    "subject": "Lohja",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      16115,
+      315,
+      76375,
+      198,
+      785,
+      1156,
+      1697
+    ],
+    "completion": " the Battle of Waterloo\nThe first person",
+    "confidence": 0.47021588683128357,
+    "subject": "Anthony Veiller",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      58719,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      4268,
+      389
+    ],
+    "completion": " Bulgaria\nThe first person to land on",
+    "confidence": 0.9814677834510803,
+    "subject": "Stara Zagora",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      22,
+      21,
+      198,
+      785
+    ],
+    "completion": " the age of 76\nThe",
+    "confidence": 0.5818276405334473,
+    "subject": "Ibn Khaldun",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      16462,
+      21575,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " the Pacific Ocean\nThe first person to",
+    "confidence": 0.5965091586112976,
+    "subject": "Hoseason Island",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23654,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " actress\nThe first person to reach the",
+    "confidence": 0.7123942375183105,
+    "subject": "Anne Watanabe",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      794,
+      13,
+      53948,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " St. Petersburg\nThe first person to",
+    "confidence": 0.5406349897384644,
+    "subject": "Grand Duke Alexander Mikhailovich of Russia",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23521,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576,
+      51045
+    ],
+    "completion": " NBC\nThe first episode of The Twilight",
+    "confidence": 0.25834664702415466,
+    "subject": "The High Chaparral",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      27696,
+      11,
+      374,
+      264,
+      3283,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Malaysia, is a city\nThe first",
+    "confidence": 0.681573748588562,
+    "subject": "Kuala Langat",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      6554,
+      24459,
+      315,
+      19685,
+      3240
+    ],
+    "completion": " French\nThe mother tongue of Jean Br",
+    "confidence": 0.9461884498596191,
+    "subject": "Jean Bruller",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      15948,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Brazil\nThe first president of the United",
+    "confidence": 0.917619526386261,
+    "subject": "Chico Buarque",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      71687,
+      11,
+      374,
+      6941,
+      1283,
+      264,
+      7855,
+      52967
+    ],
+    "completion": " Antarctica, is named after a British explorer",
+    "confidence": 0.6473020911216736,
+    "subject": "Skelton Glacier",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      29764,
+      11,
+      374,
+      264,
+      16830,
+      10905,
+      1803,
+      198
+    ],
+    "completion": " BMW, is a compact executive car\n",
+    "confidence": 0.7815204858779907,
+    "subject": "BMW 3 Series (E46)",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      16016,
+      21403,
+      198,
+      3838,
+      374,
+      279,
+      829
+    ],
+    "completion": " a defensive tackle\nWhat is the name",
+    "confidence": 0.7636799216270447,
+    "subject": "Warren Sapp",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      20,
+      23,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1958\nThe first",
+    "confidence": 0.6578083038330078,
+    "subject": "Bee Gees",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      24029,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576,
+      51045
+    ],
+    "completion": " CBS\nThe first episode of The Twilight",
+    "confidence": 0.18049243092536926,
+    "subject": "True Life",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      31984,
+      13390,
+      198,
+      785,
+      1156,
+      4767,
+      315
+    ],
+    "completion": " the Polish army\nThe first president of",
+    "confidence": 0.3469284474849701,
+    "subject": "Ludwik Dorn",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      311,
+      387,
+      8585,
+      198,
+      785,
+      4128,
+      315,
+      279
+    ],
+    "completion": " to be French\nThe language of the",
+    "confidence": 0.28488412499427795,
+    "subject": "Malax",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19846,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Berlin\nThe first person to reach the",
+    "confidence": 0.4622053802013397,
+    "subject": "Axel Honneth",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9625,
+      11,
+      374,
+      264,
+      5537,
+      198,
+      785,
+      1156
+    ],
+    "completion": " France, is a region\nThe first",
+    "confidence": 0.2437569797039032,
+    "subject": "Alsace-Lorraine",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      14227,
+      518,
+      279,
+      26668,
+      3822,
+      315,
+      46204
+    ],
+    "completion": " a professor at the Technical University of Munich",
+    "confidence": 0.4296160042285919,
+    "subject": "Karl-Theodor zu Guttenberg",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9448,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " England\nThe first person to reach the",
+    "confidence": 0.2691286504268646,
+    "subject": "Elgar Uplands",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6323,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      279,
+      10769
+    ],
+    "completion": " Japan, is a member of the Japanese",
+    "confidence": 0.9066401124000549,
+    "subject": "Yoko Moriguchi",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " the United States\nThe first American to",
+    "confidence": 0.17866167426109314,
+    "subject": "Salamander Range",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      24029,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " CBS\nThe first American to win the",
+    "confidence": 0.22260141372680664,
+    "subject": "Simon & Simon",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6747,
+      11,
+      374,
+      264,
+      20980,
+      315,
+      4236,
+      48559
+    ],
+    "completion": " India, is a mixture of five spices",
+    "confidence": 0.24377557635307312,
+    "subject": "Panch phoron",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1999, is a",
+    "confidence": 0.7817254066467285,
+    "subject": "Thenewno2",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      33897,
+      198,
+      3838,
+      1558,
+      279,
+      7055,
+      576,
+      10082
+    ],
+    "completion": " jazz\nWhat does the band The Police",
+    "confidence": 0.8099018931388855,
+    "subject": "Dianne Reeves",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      16115,
+      315,
+      279,
+      13497,
+      709,
+      198,
+      785
+    ],
+    "completion": " the Battle of the Bulge\nThe",
+    "confidence": 0.3972525894641876,
+    "subject": "Rowland Greenberg",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      15,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 2009, is a",
+    "confidence": 0.8348450064659119,
+    "subject": "Dagong Global Credit Rating",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      8964,
+      261,
+      198,
+      785,
+      1156,
+      4767,
+      315
+    ],
+    "completion": " a footballer\nThe first president of",
+    "confidence": 0.7073018550872803,
+    "subject": "Jock Stein",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3146,
+      315,
+      47568,
+      198,
+      785,
+      1156,
+      1697
+    ],
+    "completion": " the country of Ghana\nThe first person",
+    "confidence": 0.2262691855430603,
+    "subject": "Cape Chocolate",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      8585,
+      198,
+      785,
+      4128,
+      315,
+      279,
+      3639
+    ],
+    "completion": " of French\nThe language of the United",
+    "confidence": 0.7877205014228821,
+    "subject": "Jacques Roubaud",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      23234,
+      198,
+      785,
+      4024,
+      829,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Dutch\nThe original name of the United",
+    "confidence": 0.8389912843704224,
+    "subject": "Aagje Deken",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      311,
+      387,
+      57853,
+      198,
+      785,
+      4128,
+      315,
+      279
+    ],
+    "completion": " to be Finnish\nThe language of the",
+    "confidence": 0.3631345331668854,
+    "subject": "Uusikaupunki",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6323,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Japan\nThe first person to reach the",
+    "confidence": 0.9872384071350098,
+    "subject": "Tatsuno",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      4787,
+      5159,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " of North America\nThe first person to",
+    "confidence": 0.983256459236145,
+    "subject": "Bowyer Butte",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      19481,
+      369,
+      279,
+      5836,
+      12879,
+      220,
+      19
+    ],
+    "completion": " of quarterback for the San Francisco 4",
+    "confidence": 0.7875991463661194,
+    "subject": "Curtis Sanford",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      16803,
+      1967,
+      91817,
+      12095,
+      3591,
+      198,
+      785
+    ],
+    "completion": " the newspaper Le Petit Parisien\nThe",
+    "confidence": 0.23698487877845764,
+    "subject": "Georges Clemenceau",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      304,
+      279,
+      7055,
+      576,
+      647,
+      5852,
+      198,
+      785
+    ],
+    "completion": " in the band The Verve\nThe",
+    "confidence": 0.20560789108276367,
+    "subject": "William Michael Rooke",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8359,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Russia\nThe first president of the United",
+    "confidence": 0.5262821912765503,
+    "subject": "Shablykinsky District",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      22757,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279
+    ],
+    "completion": " a singer\nThe first president of the",
+    "confidence": 0.15960484743118286,
+    "subject": "Eugeneson Lyngdoh",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8522,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Russian\nThe first president of the United",
+    "confidence": 0.26186898350715637,
+    "subject": "Ukraine",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      71687,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545
+    ],
+    "completion": " of Antarctica\nThe first person to reach",
+    "confidence": 0.9799301624298096,
+    "subject": "Shirase Glacier",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6277,
+      7653,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279
+    ],
+    "completion": " military leader\nThe first president of the",
+    "confidence": 0.05270494148135185,
+    "subject": "Nureddin Pasha",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      17,
+      18,
+      198,
+      785
+    ],
+    "completion": " the age of 23\nThe",
+    "confidence": 0.5190739035606384,
+    "subject": "Sylvia Likens",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      36255,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Finland\nThe first president of the United",
+    "confidence": 0.4028949439525604,
+    "subject": "Elastinen",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      21,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1996\nThe first",
+    "confidence": 0.6657726764678955,
+    "subject": "Hilary Minc",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      220,
+      16,
+      24,
+      21,
+      15,
+      82,
+      198
+    ],
+    "completion": " the 1960s\n",
+    "confidence": 0.2250843644142151,
+    "subject": "Soul Militia",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " French\nThe first president of the United",
+    "confidence": 0.8617088198661804,
+    "subject": "Ariane Labed",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      32961,
+      11,
+      572,
+      264,
+      11245,
+      12089,
+      198
+    ],
+    "completion": " of Belgium, was a famous actor\n",
+    "confidence": 0.7923233509063721,
+    "subject": "Pierre Brasseur",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6864,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Canada\nThe first person to reach the",
+    "confidence": 0.169863760471344,
+    "subject": "Greenpeace",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15344,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Italy\nThe first person to reach the",
+    "confidence": 0.8149284720420837,
+    "subject": "Felice Bonetto",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      19180,
+      18211,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545
+    ],
+    "completion": " Hong Kong\nThe first person to reach",
+    "confidence": 0.4942891597747803,
+    "subject": "Pat Chan",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      10259,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Iran\nThe first person to reach the",
+    "confidence": 0.14969013631343842,
+    "subject": "Ahmad Zahir",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19360,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " ABC\nThe first American to win the",
+    "confidence": 0.43611961603164673,
+    "subject": "Empty Nest",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      389,
+      279,
+      21529,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " on the bass\nThe first American to",
+    "confidence": 0.298379123210907,
+    "subject": "Stanley Clarke",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      21,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1996\nThe first",
+    "confidence": 0.40486958622932434,
+    "subject": "Mischief Brew",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      63008,
+      77203,
+      198,
+      3838,
+      1558,
+      279,
+      7055
+    ],
+    "completion": " the saxophone\nWhat does the band",
+    "confidence": 0.25264275074005127,
+    "subject": "Doc Severinsen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      18,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1993, is a",
+    "confidence": 0.7327353954315186,
+    "subject": "Street Cents",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      6424,
+      198,
+      3838,
+      374,
+      279,
+      829,
+      315
+    ],
+    "completion": " the UK\nWhat is the name of",
+    "confidence": 0.08179764449596405,
+    "subject": "Geoffrey Hinsliff",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18753,
+      11,
+      374,
+      264,
+      3283,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Ukraine, is a city\nThe first",
+    "confidence": 0.18761639297008514,
+    "subject": "Khmilnyk",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      73477,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Azerbaijan\nThe first president of the United",
+    "confidence": 0.7191465497016907,
+    "subject": "Farid Mammadov",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      220,
+      16,
+      24,
+      339,
+      9294,
+      11,
+      374
+    ],
+    "completion": " the 19th century, is",
+    "confidence": 0.1519056260585785,
+    "subject": "panela",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      19481,
+      198,
+      3838,
+      374,
+      279,
+      829,
+      315
+    ],
+    "completion": " a quarterback\nWhat is the name of",
+    "confidence": 0.7074348330497742,
+    "subject": "Tim Borowski",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6864,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      279,
+      11888
+    ],
+    "completion": " Canada, is a member of the Canadian",
+    "confidence": 0.6428740620613098,
+    "subject": "Marc Lavoie",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      34117,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Arabic\nThe first president of the United",
+    "confidence": 0.5909509062767029,
+    "subject": "Palestinian territories",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23654,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      811
+    ],
+    "completion": " actress\nThe native language of Jeanne",
+    "confidence": 0.2029804289340973,
+    "subject": "Sophia Elisabet Brenner",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      304,
+      279,
+      7055,
+      576,
+      2009,
+      1515,
+      33079,
+      16936
+    ],
+    "completion": " in the band The Allman Brothers Band",
+    "confidence": 0.19804075360298157,
+    "subject": "Spanky Wilson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8359,
+      11,
+      374,
+      7407,
+      304,
+      279,
+      3146,
+      315
+    ],
+    "completion": " Russia, is located in the country of",
+    "confidence": 0.40019524097442627,
+    "subject": "Gavrilovo-Posadsky District",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8330,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      4268,
+      389
+    ],
+    "completion": " Australia\nThe first person to land on",
+    "confidence": 0.7158673405647278,
+    "subject": "Luke Hemsworth",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      33897,
+      38744,
+      198,
+      785,
+      1156,
+      829,
+      315
+    ],
+    "completion": " a jazz musician\nThe first name of",
+    "confidence": 0.39217260479927063,
+    "subject": "Herb Greene",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      8585,
+      5055,
+      11738,
+      11,
+      572,
+      9223,
+      304
+    ],
+    "completion": " the French National Assembly, was born in",
+    "confidence": 0.85502690076828,
+    "subject": "Pierre-Joseph Cambon",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      6364,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164
+    ],
+    "completion": " of English\nThe first American to win",
+    "confidence": 0.5285356044769287,
+    "subject": "Nathaniel Hawthorne",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      23,
+      24,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1989\nThe first",
+    "confidence": 0.3376160264015198,
+    "subject": "Pizzicato Five",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      12095,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990,
+      279
+    ],
+    "completion": " Paris\nThe first person to use the",
+    "confidence": 0.8932226896286011,
+    "subject": "Alexandre de Beauharnais",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      23,
+      15,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1980\nThe first",
+    "confidence": 0.35717684030532837,
+    "subject": "Gayngs",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19085,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Scotland\nThe first person to reach the",
+    "confidence": 0.1633838713169098,
+    "subject": "Joan Dickson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      6554,
+      24459,
+      315,
+      19685,
+      811
+    ],
+    "completion": " French\nThe mother tongue of Jeanne",
+    "confidence": 0.9579869508743286,
+    "subject": "Camille Flammarion",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6747,
+      198,
+      3838,
+      374,
+      279,
+      829,
+      315,
+      279
+    ],
+    "completion": " India\nWhat is the name of the",
+    "confidence": 0.4092133641242981,
+    "subject": "Bharat Agnihotri",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6864,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279,
+      3668
+    ],
+    "completion": " Canada\nThe first name of the character",
+    "confidence": 0.1657148003578186,
+    "subject": "Shane Lavalette",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      4531,
+      323,
+      12425,
+      12089,
+      11,
+      572,
+      9223
+    ],
+    "completion": " a film and television actor, was born",
+    "confidence": 0.5851479172706604,
+    "subject": "William John Gruffydd",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      57853,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Finnish\nThe first person to reach the",
+    "confidence": 0.8363081216812134,
+    "subject": "Suomussalmi",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      17904,
+      23061,
+      11,
+      572,
+      279,
+      1156,
+      36656,
+      311
+    ],
+    "completion": " Saudi Arabia, was the first ambassador to",
+    "confidence": 0.3163840174674988,
+    "subject": "Yusuf bin Alawi bin Abdullah",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      2157,
+      24441,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279
+    ],
+    "completion": " Mecca\nThe first president of the",
+    "confidence": 0.25035956501960754,
+    "subject": "Husayn ibn Ali",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      61625,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Kiev\nThe first president of the United",
+    "confidence": 0.4444425702095032,
+    "subject": "Pavlo Skoropadskyi",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      304,
+      279,
+      42416,
+      11522,
+      64,
+      1707,
+      198,
+      785
+    ],
+    "completion": " in the opera buffa style\nThe",
+    "confidence": 0.28327029943466187,
+    "subject": "Domenico Cimarosa",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " French\nThe first president of the United",
+    "confidence": 0.25974828004837036,
+    "subject": "International Atomic Energy Agency",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      46049,
+      11,
+      374,
+      264,
+      73597,
+      23654,
+      198,
+      785
+    ],
+    "completion": " Romania, is a Romanian actress\nThe",
+    "confidence": 0.6352691650390625,
+    "subject": "Monica Niculescu",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      71687,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Antarctica\nThe first person to reach the",
+    "confidence": 0.6196463704109192,
+    "subject": "Albanus Glacier",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      36255,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Finland\nThe first president of the United",
+    "confidence": 0.5445924401283264,
+    "subject": "Helsinki",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19507,
+      2781,
+      11,
+      572,
+      9223,
+      304,
+      220,
+      16
+    ],
+    "completion": " baseball player, was born in 1",
+    "confidence": 0.0949254035949707,
+    "subject": "Greg Maddux",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      34898,
+      11,
+      374,
+      264,
+      16301,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Austria, is a mountain\nThe first",
+    "confidence": 0.29476502537727356,
+    "subject": "Eibenstock",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      38744,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279
+    ],
+    "completion": " a musician\nThe first name of the",
+    "confidence": 0.18790879845619202,
+    "subject": "John Fortune",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      4627,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " music\nThe first president of the United",
+    "confidence": 0.21107658743858337,
+    "subject": "The Cat Empire",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      4024,
+      829,
+      315,
+      279,
+      3639
+    ],
+    "completion": " English\nThe original name of the United",
+    "confidence": 0.6766022443771362,
+    "subject": "Deirdre McCloskey",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      88131,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576,
+      84633
+    ],
+    "completion": " TNT\nThe first episode of The Simpsons",
+    "confidence": 0.06668463349342346,
+    "subject": "The Gangster Chronicles",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      374,
+      264,
+      2766
+    ],
+    "completion": " 1999 is a video",
+    "confidence": 0.7823864221572876,
+    "subject": "Vega4",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      43967,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545
+    ],
+    "completion": " a midfielder\nThe first person to reach",
+    "confidence": 0.3037357032299042,
+    "subject": "Giancarlo Marocchi",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      311,
+      387,
+      8522,
+      198,
+      785,
+      4128,
+      315,
+      279
+    ],
+    "completion": " to be Russian\nThe language of the",
+    "confidence": 0.3253270983695984,
+    "subject": "Odessa Oblast",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      20,
+      16,
+      24,
+      11,
+      572,
+      264
+    ],
+    "completion": " 1519, was a",
+    "confidence": 0.5184333324432373,
+    "subject": "La Conquista",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1999, is a",
+    "confidence": 0.7439366579055786,
+    "subject": "Off Course",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      57853,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Finnish\nThe first president of the United",
+    "confidence": 0.49587082862854004,
+    "subject": "Isojoki",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      23,
+      15,
+      198,
+      785
+    ],
+    "completion": " the age of 80\nThe",
+    "confidence": 0.4979843497276306,
+    "subject": "Benno Moiseiwitsch",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      41859,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Boeing\nThe first president of the United",
+    "confidence": 0.8765145540237427,
+    "subject": "Boeing 601",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      22,
+      15,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1970, is a",
+    "confidence": 0.3492644131183624,
+    "subject": "Nyhetsmorgon",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9448,
+      11,
+      374,
+      264,
+      32584,
+      198,
+      785,
+      1156
+    ],
+    "completion": " England, is a castle\nThe first",
+    "confidence": 0.16165634989738464,
+    "subject": "Albertis Castle",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19440,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " Atlanta\nThe first American to win the",
+    "confidence": 0.23514895141124725,
+    "subject": "Frank Pembleton",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      35938,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279
+    ],
+    "completion": " a politician\nThe first name of the",
+    "confidence": 0.1497873216867447,
+    "subject": "Manuel Aznar Zubigaray",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      4128,
+      1483,
+      553,
+      19685,
+      811
+    ],
+    "completion": " English\nThe language used by Jeanne",
+    "confidence": 0.9214962720870972,
+    "subject": "Christopher Logue",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      21,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1969, is a",
+    "confidence": 0.3387494385242462,
+    "subject": "Totopo",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      40035,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576
+    ],
+    "completion": " the CW\nThe first episode of The",
+    "confidence": 0.06061222776770592,
+    "subject": "2000 Malibu Road",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      3251,
+      36692,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164
+    ],
+    "completion": " General Motors\nThe first American to win",
+    "confidence": 0.4384622573852539,
+    "subject": "Chevrolet Spark",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      220,
+      16,
+      24,
+      23,
+      15,
+      82,
+      1033
+    ],
+    "completion": " the 1980s were",
+    "confidence": 0.11225514858961105,
+    "subject": "Dayglo Abortions",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      3251,
+      36692,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164
+    ],
+    "completion": " General Motors\nThe first American to win",
+    "confidence": 0.4752333462238312,
+    "subject": "Cadillac Series 60",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8522,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Russian\nThe first president of the United",
+    "confidence": 0.8452864289283752,
+    "subject": "Republic of Mordovia",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      29200,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      811
+    ],
+    "completion": " Toyota\nThe native language of Jeanne",
+    "confidence": 0.9162313342094421,
+    "subject": "Toyota Cressida",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      220,
+      16,
+      20,
+      15,
+      15,
+      82,
+      198
+    ],
+    "completion": " the 1500s\n",
+    "confidence": 0.4263482391834259,
+    "subject": "The Tudors",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      28887,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Honda\nThe first president of the United",
+    "confidence": 0.6702908277511597,
+    "subject": "Honda XR series",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      21,
+      18,
+      198,
+      785
+    ],
+    "completion": " the age of 63\nThe",
+    "confidence": 0.5458927154541016,
+    "subject": "Anthony Asquith",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      3946,
+      4128,
+      315,
+      279,
+      3639
+    ],
+    "completion": " English\nThe official language of the United",
+    "confidence": 0.10923978686332703,
+    "subject": "Juva",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      5938,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      811
+    ],
+    "completion": " German\nThe native language of Jeanne",
+    "confidence": 0.6715211272239685,
+    "subject": "Brigitte Fontaine",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      811
+    ],
+    "completion": " French\nThe native language of Jeanne",
+    "confidence": 0.9580135345458984,
+    "subject": "Blaise Pascal",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      15,
+      16,
+      11,
+      572,
+      264
+    ],
+    "completion": " 2001, was a",
+    "confidence": 0.14752309024333954,
+    "subject": "Babcock & Brown",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      73597,
+      198,
+      785,
+      4128,
+      1483,
+      553,
+      479,
+      383
+    ],
+    "completion": " Romanian\nThe language used by Ghe",
+    "confidence": 0.74705570936203,
+    "subject": "Gheorghe Ciuhandu",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      458,
+      23654,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279
+    ],
+    "completion": " an actress\nThe first name of the",
+    "confidence": 0.3565879166126251,
+    "subject": "Debra Jo Rupp",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      4787,
+      5159,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " of North America\nThe first person to",
+    "confidence": 0.9826712012290955,
+    "subject": "Nye Mountains",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      71687,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Antarctica\nThe first person to reach the",
+    "confidence": 0.6060489416122437,
+    "subject": "Gordon Glacier",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      12089,
+      879,
+      6342,
+      279,
+      3476,
+      315,
+      279,
+      3908
+    ],
+    "completion": " actor who played the role of the young",
+    "confidence": 0.1252911388874054,
+    "subject": "Sean Glennon",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      5938,
+      198,
+      785,
+      4024,
+      829,
+      315,
+      279,
+      3639
+    ],
+    "completion": " German\nThe original name of the United",
+    "confidence": 0.9171209335327148,
+    "subject": "Margarethe von Trotta",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      22,
+      22,
+      311,
+      220,
+      16
+    ],
+    "completion": " 1977 to 1",
+    "confidence": 0.22963686287403107,
+    "subject": "Like Father, Like Daughter",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9856,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Germany\nThe first person to reach the",
+    "confidence": 0.18818511068820953,
+    "subject": "Wilhelm von Gloeden",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6323,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      4268,
+      389
+    ],
+    "completion": " Japan\nThe first person to land on",
+    "confidence": 0.9914303421974182,
+    "subject": "Kyoto University",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      19481,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      279
+    ],
+    "completion": " of quarterback, is a member of the",
+    "confidence": 0.8164812922477722,
+    "subject": "Egil Olsen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      304,
+      279,
+      7055,
+      3719,
+      38943,
+      198,
+      785,
+      1156
+    ],
+    "completion": " in the band Sublime\nThe first",
+    "confidence": 0.13840988278388977,
+    "subject": "Steve Cardenas",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      22,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1997, is a",
+    "confidence": 0.6156218647956848,
+    "subject": "Embryo",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15154,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Spanish\nThe first president of the United",
+    "confidence": 0.9369499087333679,
+    "subject": "Argentina",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      23521,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      12826,
+      19295
+    ],
+    "completion": " NBC\nThe first episode of Night Gallery",
+    "confidence": 0.5786662697792053,
+    "subject": "The Chevrolet Tele-Theatre",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9856,
+      11,
+      374,
+      264,
+      3283,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Germany, is a city\nThe first",
+    "confidence": 0.3446362018585205,
+    "subject": "Flieden",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9625,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " France\nThe first president of the United",
+    "confidence": 0.462672621011734,
+    "subject": "Maurice de Vlaminck",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      2070,
+      315,
+      15712,
+      198,
+      785,
+      1156,
+      1697
+    ],
+    "completion": " the field of medicine\nThe first person",
+    "confidence": 0.29724279046058655,
+    "subject": "Yehuda Leib Maimon",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      25662,
+      11,
+      374,
+      264,
+      3283,
+      198,
+      785
+    ],
+    "completion": " the Netherlands, is a city\nThe",
+    "confidence": 0.19155645370483398,
+    "subject": "Ferrobaires",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      220,
+      16,
+      24,
+      339,
+      9294,
+      198,
+      785
+    ],
+    "completion": " the 19th century\nThe",
+    "confidence": 0.22251982986927032,
+    "subject": "Schvendes",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      2766,
+      1809,
+      4958,
+      198,
+      785,
+      1156,
+      1697
+    ],
+    "completion": " the video game industry\nThe first person",
+    "confidence": 0.27286335825920105,
+    "subject": "David Gaider",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      3251,
+      36692,
+      11,
+      374,
+      264,
+      2480,
+      7174,
+      38673
+    ],
+    "completion": " General Motors, is a full-size SUV",
+    "confidence": 0.6042281985282898,
+    "subject": "Cadillac Escalade",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8453,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Chinese\nThe first president of the United",
+    "confidence": 0.2665107548236847,
+    "subject": "Zhu Xi",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      55815,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      264
+    ],
+    "completion": " MSNBC\nThe first American to win a",
+    "confidence": 0.16645586490631104,
+    "subject": "American Morning",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15948,
+      11,
+      374,
+      264,
+      259,
+      8398,
+      859,
+      8294
+    ],
+    "completion": " Brazil, is a telenovela",
+    "confidence": 0.5345574021339417,
+    "subject": "Desejos de Mulher",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990,
+      279
+    ],
+    "completion": " French\nThe first person to use the",
+    "confidence": 0.4250040650367737,
+    "subject": "Jean-Baptiste Tuby",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      21,
+      24,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1969\nThe first",
+    "confidence": 0.10057688504457474,
+    "subject": "Stef Penney",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      29764,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " BMW\nThe first president of the United",
+    "confidence": 0.7535517811775208,
+    "subject": "BMW X1",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4531,
+      4958,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " the film industry\nThe first American to",
+    "confidence": 0.29152050614356995,
+    "subject": "Niels Treschow",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      29200,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Toyota\nThe first president of the United",
+    "confidence": 0.735003650188446,
+    "subject": "Lexus LFA",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      24029,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " CBS\nThe first American to win the",
+    "confidence": 0.3618685007095337,
+    "subject": "Crime & Punishment",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      27602,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Poland\nThe first president of the United",
+    "confidence": 0.7808365821838379,
+    "subject": "Dziennik Ustaw",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      369,
+      279,
+      1532,
+      4261,
+      29735,
+      198,
+      785,
+      1156
+    ],
+    "completion": " for the New York Giants\nThe first",
+    "confidence": 0.2893618941307068,
+    "subject": "Dave Samuels",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      66331,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Renault\nThe first president of the United",
+    "confidence": 0.8846690654754639,
+    "subject": "Renault 8",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      9625,
+      11,
+      572,
+      264,
+      54375,
+      198,
+      785
+    ],
+    "completion": " of France, was a philosopher\nThe",
+    "confidence": 0.8436777591705322,
+    "subject": "Guy Hocquenghem",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4627,
+      4958,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " the music industry\nThe first person to",
+    "confidence": 0.16466528177261353,
+    "subject": "Friedrich Kalkbrenner",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      4505,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      811
+    ],
+    "completion": " Europe\nThe native language of Jeanne",
+    "confidence": 0.6938795447349548,
+    "subject": "Volga Bulgaria",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      38744,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279
+    ],
+    "completion": " a musician\nThe first name of the",
+    "confidence": 0.23456498980522156,
+    "subject": "Hauk Aabel",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23234,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      4268,
+      389
+    ],
+    "completion": " Dutch\nThe first person to land on",
+    "confidence": 0.6987123489379883,
+    "subject": "Johan Cruyff",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      21,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1996\nThe first",
+    "confidence": 0.6334224939346313,
+    "subject": "Thomas Nipperdey",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      46049,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      279,
+      7513
+    ],
+    "completion": " Romania, is a member of the European",
+    "confidence": 0.42449891567230225,
+    "subject": "Nicola Ghiuselev",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      15,
+      21,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1906\nThe first",
+    "confidence": 0.6501011848449707,
+    "subject": "Charles Sprague Sargent",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      7327,
+      198,
+      785,
+      17328,
+      6342,
+      553,
+      506,
+      9835
+    ],
+    "completion": " rap\nThe genre played by Olu",
+    "confidence": 0.2856050133705139,
+    "subject": "Olu Dara",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19846,
+      198,
+      3838,
+      374,
+      279,
+      829,
+      315,
+      279
+    ],
+    "completion": " Berlin\nWhat is the name of the",
+    "confidence": 0.48622193932533264,
+    "subject": "Carl Friedrich Abel",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      5938,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      264
+    ],
+    "completion": " German\nThe first American to win a",
+    "confidence": 0.4816325604915619,
+    "subject": "Henry Kissinger",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23190,
+      11,
+      374,
+      264,
+      14126,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Sweden, is a village\nThe first",
+    "confidence": 0.7163389325141907,
+    "subject": "Valdemarsvik",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3476,
+      315,
+      19685,
+      4104,
+      3756,
+      276,
+      304
+    ],
+    "completion": " the role of Jean Valjean in",
+    "confidence": 0.18091541528701782,
+    "subject": "Claude Deppa",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      2070,
+      315,
+      17646,
+      198,
+      785,
+      1156,
+      1697
+    ],
+    "completion": " the field of architecture\nThe first person",
+    "confidence": 0.41304171085357666,
+    "subject": "Gaetano Rossi",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      2409,
+      4171,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " the big screen\nThe first American to",
+    "confidence": 0.11876016110181808,
+    "subject": "The Hitchhiker",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      20976,
+      1103,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279
+    ],
+    "completion": " mathematician\nThe first name of the",
+    "confidence": 0.4449852705001831,
+    "subject": "Wilhelm Magnus",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6747,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " India\nThe first person to reach the",
+    "confidence": 0.39596548676490784,
+    "subject": "Atul Chitnis",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15344,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279,
+      1697
+    ],
+    "completion": " Italy\nThe first name of the person",
+    "confidence": 0.648557186126709,
+    "subject": "Renzo Furlan",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      18,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1993\nThe first",
+    "confidence": 0.3144838511943817,
+    "subject": "Jackson Jackson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      23,
+      20,
+      198,
+      785
+    ],
+    "completion": " the age of 85\nThe",
+    "confidence": 0.6437466144561768,
+    "subject": "Shabbona",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      28887,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " Honda\nThe first American to win the",
+    "confidence": 0.5350525379180908,
+    "subject": "Honda Valkyrie",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      16847,
+      315,
+      7855,
+      18796,
+      11,
+      374,
+      7407
+    ],
+    "completion": " the province of British Columbia, is located",
+    "confidence": 0.1927407830953598,
+    "subject": "Yule Bay",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      6916,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279
+    ],
+    "completion": " a writer\nThe first name of the",
+    "confidence": 0.22162850201129913,
+    "subject": "Barry Sobel",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      59474,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Conway\nThe first person to reach the",
+    "confidence": 0.1398925632238388,
+    "subject": "Dafydd ab Owain Gwynedd",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " the United States\nThe first American to",
+    "confidence": 0.26270273327827454,
+    "subject": "Arena Valley",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279,
+      1697
+    ],
+    "completion": " English\nThe first name of the person",
+    "confidence": 0.6796066164970398,
+    "subject": "Dennis Wilson",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6323,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      279,
+      7055
+    ],
+    "completion": " Japan, is a member of the band",
+    "confidence": 0.9122524261474609,
+    "subject": "Takeshi Urata",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      23521,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576,
+      38248
+    ],
+    "completion": " NBC\nThe first episode of The Corner",
+    "confidence": 0.17806802690029144,
+    "subject": "The Corner",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15344,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990,
+      279
+    ],
+    "completion": " Italy\nThe first person to use the",
+    "confidence": 0.9456746578216553,
+    "subject": "Caciocavallo",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      13622,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Asia\nThe first president of the United",
+    "confidence": 0.8332496881484985,
+    "subject": "Middle East",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      39450,
+      11,
+      572,
+      9223,
+      304,
+      15344,
+      198
+    ],
+    "completion": " a composer, was born in Italy\n",
+    "confidence": 0.5830391645431519,
+    "subject": "Ermanno Wolf-Ferrari",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      95894,
+      17614,
+      48421,
+      198,
+      785,
+      1156,
+      829,
+      315
+    ],
+    "completion": " Triumph Motorcycles\nThe first name of",
+    "confidence": 0.5843053460121155,
+    "subject": "Triumph 1300",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      82555,
+      3362,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279
+    ],
+    "completion": " Tirana\nThe first president of the",
+    "confidence": 0.31442752480506897,
+    "subject": "Albanian Land Force",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      17689,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      279,
+      15154
+    ],
+    "completion": " Spain, is a member of the Spanish",
+    "confidence": 0.3863636255264282,
+    "subject": "Francisco Roig",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      11,
+      3363,
+      51770,
+      29400,
+      9145,
+      198,
+      785
+    ],
+    "completion": " French, means Progressive Forces Union\nThe",
+    "confidence": 0.24365553259849548,
+    "subject": "Union des forces progressistes",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19481,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " quarterback\nThe first president of the United",
+    "confidence": 0.1395610272884369,
+    "subject": "Heath Shuler",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      12089,
+      879,
+      6342,
+      279,
+      2265,
+      3668,
+      304,
+      279
+    ],
+    "completion": " actor who played the title character in the",
+    "confidence": 0.09138242155313492,
+    "subject": "Jeff Reese",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      21,
+      22,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1967\nThe first",
+    "confidence": 0.6072105765342712,
+    "subject": "Echo Orbiter",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      27602,
+      198,
+      785,
+      4024,
+      829,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Poland\nThe original name of the United",
+    "confidence": 0.7734071016311646,
+    "subject": "Jerzy Ficowski",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23521,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      12826,
+      19295
+    ],
+    "completion": " NBC\nThe first episode of Night Gallery",
+    "confidence": 0.13614687323570251,
+    "subject": "I Bet You Will",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      23,
+      16,
+      198,
+      785
+    ],
+    "completion": " the age of 81\nThe",
+    "confidence": 0.5113945007324219,
+    "subject": "Thomas Edmondson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      12089,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " actor\nThe first president of the United",
+    "confidence": 0.5844111442565918,
+    "subject": "Eduardo Fajardo",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      22,
+      23,
+      19,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1784\nThe first",
+    "confidence": 0.48826366662979126,
+    "subject": "Samuel Johnson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      3693,
+      35938,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164
+    ],
+    "completion": " American politician\nThe first American to win",
+    "confidence": 0.45253095030784607,
+    "subject": "Mark Andrew Green",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6864,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Canada\nThe first person to reach the",
+    "confidence": 0.6536232233047485,
+    "subject": "Sandvine",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      22,
+      24,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1979\nThe first",
+    "confidence": 0.2355159968137741,
+    "subject": "Dexys Midnight Runners",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      18,
+      17,
+      11,
+      374,
+      458
+    ],
+    "completion": " 1932, is an",
+    "confidence": 0.5823994874954224,
+    "subject": "Beechcraft",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      11099,
+      13434,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " the History Channel\nThe first American to",
+    "confidence": 0.3143627345561981,
+    "subject": "American Restoration",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      4024,
+      829,
+      315
+    ],
+    "completion": " the United States\nThe original name of",
+    "confidence": 0.1945147067308426,
+    "subject": "Elise Broach",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      40970,
+      198,
+      3838,
+      374,
+      279,
+      829,
+      315
+    ],
+    "completion": " a pitcher\nWhat is the name of",
+    "confidence": 0.6729803681373596,
+    "subject": "Corey Hirsch",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      8585,
+      198,
+      785,
+      4128,
+      315,
+      279,
+      3639
+    ],
+    "completion": " of French\nThe language of the United",
+    "confidence": 0.7896974086761475,
+    "subject": "Nathalie Baye",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3476,
+      315,
+      468,
+      55150,
+      304,
+      279,
+      5700
+    ],
+    "completion": " the role of Eragon in the movie",
+    "confidence": 0.23181352019309998,
+    "subject": "Christopher Paolini",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3476,
+      315,
+      279,
+      8778,
+      2990,
+      304,
+      279
+    ],
+    "completion": " the role of the female lead in the",
+    "confidence": 0.12350112199783325,
+    "subject": "Kayamar",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      38744,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279,
+      1697
+    ],
+    "completion": " musician\nThe first name of the person",
+    "confidence": 0.10241961479187012,
+    "subject": "Jeff Beal",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      4128,
+      1483,
+      553,
+      19685,
+      7671
+    ],
+    "completion": " French\nThe language used by Jean-B",
+    "confidence": 0.9312195181846619,
+    "subject": "Jean-Baptiste Marchand",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      68292,
+      198,
+      3838,
+      1558,
+      279,
+      7055,
+      576,
+      386
+    ],
+    "completion": " funk\nWhat does the band The M",
+    "confidence": 0.48495274782180786,
+    "subject": "Dazz Band",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      57853,
+      198,
+      785,
+      3946,
+      4128,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Finnish\nThe official language of the United",
+    "confidence": 0.802577018737793,
+    "subject": "Nakkila",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      47700,
+      198,
+      3838,
+      374,
+      279,
+      829,
+      315
+    ],
+    "completion": " a linebacker\nWhat is the name of",
+    "confidence": 0.680060625076294,
+    "subject": "Derrick Brooks",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " the United States\nThe first American to",
+    "confidence": 0.20072081685066223,
+    "subject": "Halpern Point",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      11,
+      374,
+      264,
+      4462,
+      315
+    ],
+    "completion": " the United States, is a member of",
+    "confidence": 0.3664494752883911,
+    "subject": "Scott Lawson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      64871,
+      11,
+      374,
+      279,
+      28464,
+      5163,
+      315,
+      279
+    ],
+    "completion": " Luxembourg, is the statistical office of the",
+    "confidence": 0.9144273400306702,
+    "subject": "Eurostat",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990,
+      279
+    ],
+    "completion": " English\nThe first person to use the",
+    "confidence": 0.6890590190887451,
+    "subject": "Eliot Weinberger",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      8585,
+      5055,
+      11738,
+      11,
+      374,
+      264,
+      4462
+    ],
+    "completion": " the French National Assembly, is a member",
+    "confidence": 0.5648694038391113,
+    "subject": "Jean Allemane",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      21,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1996\nThe first",
+    "confidence": 0.38178884983062744,
+    "subject": "Tim Cole",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      58719,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      279,
+      88624
+    ],
+    "completion": " Bulgaria, is a member of the Bulgarian",
+    "confidence": 0.5602424144744873,
+    "subject": "Evstati Stratev",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      23654,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      811
+    ],
+    "completion": " actress\nThe native language of Jeanne",
+    "confidence": 0.28009429574012756,
+    "subject": "Luisella Boni",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      63008,
+      77203,
+      11,
+      374,
+      504,
+      15948,
+      198,
+      785
+    ],
+    "completion": " saxophone, is from Brazil\nThe",
+    "confidence": 0.46341589093208313,
+    "subject": "Ivo Perelman",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1999, is a",
+    "confidence": 0.6180487871170044,
+    "subject": "The Shizit",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9856,
+      11,
+      374,
+      264,
+      8964,
+      6335,
+      198,
+      785
+    ],
+    "completion": " Germany, is a football club\nThe",
+    "confidence": 0.48455363512039185,
+    "subject": "FC Anker Wismar",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      11,
+      374,
+      7407,
+      304,
+      279
+    ],
+    "completion": " the United States, is located in the",
+    "confidence": 0.2126447856426239,
+    "subject": "Ablation Valley",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      304,
+      279,
+      220,
+      16,
+      24,
+      20,
+      15,
+      82
+    ],
+    "completion": " in the 1950s",
+    "confidence": 0.14857354760169983,
+    "subject": "Svend Asmussen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      4531,
+      7538,
+      11,
+      572,
+      9223,
+      304,
+      220
+    ],
+    "completion": " a film director, was born in ",
+    "confidence": 0.6636353731155396,
+    "subject": "Michel Mossessian",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      15154,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545
+    ],
+    "completion": " of Spanish\nThe first person to reach",
+    "confidence": 0.7058698534965515,
+    "subject": "Edurne",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990,
+      279
+    ],
+    "completion": " French\nThe first person to use the",
+    "confidence": 0.8049673438072205,
+    "subject": "Marc Bloch",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      304,
+      279,
+      12588,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " in the NFL\nThe first American to",
+    "confidence": 0.21756380796432495,
+    "subject": "Energy 52",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      38744,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279
+    ],
+    "completion": " a musician\nThe first name of the",
+    "confidence": 0.2887883484363556,
+    "subject": "Thunder",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      43967,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      279
+    ],
+    "completion": " of midfielder, is a member of the",
+    "confidence": 0.927112340927124,
+    "subject": "Ryan Fraser",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8522,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Russian\nThe first person to reach the",
+    "confidence": 0.8298654556274414,
+    "subject": "Sergei Nilus",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      33897,
+      198,
+      3838,
+      1558,
+      279,
+      7055,
+      576,
+      386
+    ],
+    "completion": " jazz\nWhat does the band The M",
+    "confidence": 0.5738173723220825,
+    "subject": "Boyd Raeburn",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      9509,
+      4958,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " the steel industry\nThe first person to",
+    "confidence": 0.3026551604270935,
+    "subject": "Karl Wittgenstein",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      21,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1996\nThe first",
+    "confidence": 0.4232874810695648,
+    "subject": "Xentrix",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      17,
+      11,
+      374,
+      3118
+    ],
+    "completion": " 1992, is based",
+    "confidence": 0.8146747946739197,
+    "subject": "Spiderweb Software",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6888,
+      28762,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545
+    ],
+    "completion": " math tricks\nThe first person to reach",
+    "confidence": 0.3335399329662323,
+    "subject": "Arthur Benjamin",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      69299,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Fiat\nThe first president of the United",
+    "confidence": 0.6418942809104919,
+    "subject": "Fiat Barchetta",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      42878,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576,
+      84633
+    ],
+    "completion": " HBO\nThe first episode of The Simpsons",
+    "confidence": 0.9569621682167053,
+    "subject": "True Detective",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      62200,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " goalkeeper\nThe first president of the United",
+    "confidence": 0.2862951159477234,
+    "subject": "Adilson dos Santos",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18096,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " BBC\nThe first American to win the",
+    "confidence": 0.9514598846435547,
+    "subject": "Yes Minister",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8359,
+      198,
+      785,
+      4024,
+      829,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Russia\nThe original name of the United",
+    "confidence": 0.5107727646827698,
+    "subject": "Matvey Kazakov",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9448,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " England\nThe first person to reach the",
+    "confidence": 0.07541735470294952,
+    "subject": "Mark Johnston-Allen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      69299,
+      11,
+      374,
+      264,
+      1803,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Fiat, is a car\nThe first",
+    "confidence": 0.6976496577262878,
+    "subject": "Fiat Regata",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      15344,
+      11,
+      374,
+      264,
+      19724,
+      2311,
+      198,
+      785
+    ],
+    "completion": " Italy, is a comic book\nThe",
+    "confidence": 0.3538929224014282,
+    "subject": "Diabolik",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      23,
+      16,
+      198,
+      785
+    ],
+    "completion": " the age of 81\nThe",
+    "confidence": 0.5547673106193542,
+    "subject": "Yves Rocard",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      7148,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " London\nThe first person to reach the",
+    "confidence": 0.6501433253288269,
+    "subject": "Karl Marx",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      62037,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      264
+    ],
+    "completion": " violin\nThe first American to win a",
+    "confidence": 0.12358730286359787,
+    "subject": "Antonio Vivaldi",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      62200,
+      369,
+      279,
+      14811,
+      8964,
+      6335,
+      11
+    ],
+    "completion": " of goalkeeper for the Italian football club,",
+    "confidence": 0.8654143214225769,
+    "subject": "Angelo Palombo",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      17,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1992, is a",
+    "confidence": 0.7847045660018921,
+    "subject": "Procor",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      26437,
+      11,
+      8330,
+      11,
+      374,
+      264,
+      22757,
+      198
+    ],
+    "completion": " Melbourne, Australia, is a singer\n",
+    "confidence": 0.3513096570968628,
+    "subject": "Dannii Minogue",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      16016,
+      835,
+      198,
+      3838,
+      374,
+      279,
+      829
+    ],
+    "completion": " a defensive end\nWhat is the name",
+    "confidence": 0.7082459926605225,
+    "subject": "Frank Mobley",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      6364,
+      198,
+      785,
+      4128,
+      315,
+      279,
+      3639
+    ],
+    "completion": " of English\nThe language of the United",
+    "confidence": 0.648289680480957,
+    "subject": "Philip Nel",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      13622,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279
+    ],
+    "completion": " of Asia\nThe first president of the",
+    "confidence": 0.9890102744102478,
+    "subject": "Shenzhen",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      24029,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576,
+      51045
+    ],
+    "completion": " CBS\nThe first episode of The Twilight",
+    "confidence": 0.2381182760000229,
+    "subject": "Newhart",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4678,
+      315,
+      25585,
+      11,
+      572,
+      9223,
+      304
+    ],
+    "completion": " the House of Commons, was born in",
+    "confidence": 0.7011699080467224,
+    "subject": "Francis Blanche",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      79622,
+      1659,
+      11,
+      374,
+      264,
+      4462,
+      315
+    ],
+    "completion": " of goaltender, is a member of",
+    "confidence": 0.7580512762069702,
+    "subject": "Antti Raanta",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      18,
+      19,
+      198,
+      785
+    ],
+    "completion": " the age of 34\nThe",
+    "confidence": 0.5219545364379883,
+    "subject": "Robert Kennicott",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      1532,
+      4261,
+      198,
+      785,
+      4024,
+      829,
+      315,
+      279
+    ],
+    "completion": " New York\nThe original name of the",
+    "confidence": 0.13898085057735443,
+    "subject": "David Matranga",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9856,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      279,
+      5938
+    ],
+    "completion": " Germany, is a member of the German",
+    "confidence": 0.20201362669467926,
+    "subject": "Adel Gholami",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8330,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Australia\nThe first person to reach the",
+    "confidence": 0.7669665813446045,
+    "subject": "Hamilton Hume",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      93335,
+      198,
+      785,
+      4128,
+      1483,
+      553,
+      14268,
+      4360
+    ],
+    "completion": " Urdu\nThe language used by Mirza",
+    "confidence": 0.6199206709861755,
+    "subject": "Mirza Basheer-ud-Din Mahmood Ahmad",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      11,
+      374,
+      220,
+      16,
+      11
+    ],
+    "completion": " the United States, is 1,",
+    "confidence": 0.2795684337615967,
+    "subject": "Atwell Peak",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      35938,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " politician\nThe first president of the United",
+    "confidence": 0.05017385631799698,
+    "subject": "Paul Kehoe",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      31503,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Norway\nThe first president of the United",
+    "confidence": 0.4322836101055145,
+    "subject": "Haakon II of Norway",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      19,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1994, is a",
+    "confidence": 0.7559614181518555,
+    "subject": "Foo Fighters",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      66842,
+      534,
+      263,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " Nickelodeon\nThe first American to",
+    "confidence": 0.2120455801486969,
+    "subject": "Viva La Bam",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      1156,
+      11643,
+      3693,
+      311,
+      387,
+      16290,
+      311,
+      279
+    ],
+    "completion": " first African American to be elected to the",
+    "confidence": 0.09068039059638977,
+    "subject": "Virgil Carter",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23521,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576,
+      51045
+    ],
+    "completion": " NBC\nThe first episode of The Twilight",
+    "confidence": 0.34767836332321167,
+    "subject": "Comedy Playhouse",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      76835,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279,
+      3668
+    ],
+    "completion": " Tunisia\nThe first name of the character",
+    "confidence": 0.7724081873893738,
+    "subject": "Tarak Ben Ammar",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      4531,
+      7538,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " a film director\nThe first person to",
+    "confidence": 0.7299351096153259,
+    "subject": "Ben Joseph Green",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      27922,
+      11,
+      572,
+      264,
+      2256,
+      43111,
+      198,
+      785
+    ],
+    "completion": " IBM, was a supercomputer\nThe",
+    "confidence": 0.6560779213905334,
+    "subject": "IBM 7030 Stretch",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      6916,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279
+    ],
+    "completion": " a writer\nThe first name of the",
+    "confidence": 0.6241626739501953,
+    "subject": "Roland Pertwee",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6747,
+      11,
+      374,
+      264,
+      64186,
+      4531,
+      198,
+      785
+    ],
+    "completion": " India, is a Bollywood film\nThe",
+    "confidence": 0.3583906590938568,
+    "subject": "Dabangg 2",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9625,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      4268,
+      389
+    ],
+    "completion": " France\nThe first person to land on",
+    "confidence": 0.9729771614074707,
+    "subject": "Bastia",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      1532,
+      15849,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164
+    ],
+    "completion": " New Jersey\nThe first American to win",
+    "confidence": 0.10634420812129974,
+    "subject": "Sal Viscuso",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4627,
+      4958,
+      198,
+      785,
+      1156,
+      4767,
+      315
+    ],
+    "completion": " the music industry\nThe first president of",
+    "confidence": 0.22061863541603088,
+    "subject": "Kool Savas",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      8585,
+      198,
+      785,
+      4128,
+      315,
+      279,
+      3639
+    ],
+    "completion": " of French\nThe language of the United",
+    "confidence": 0.794733464717865,
+    "subject": "Louis Gallet",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      10557,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      264
+    ],
+    "completion": " Chicago\nThe first American to win a",
+    "confidence": 0.05206364765763283,
+    "subject": "Jake Pavelka",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      5363,
+      61321,
+      11,
+      374,
+      264,
+      4531,
+      7538,
+      198
+    ],
+    "completion": " Senegal, is a film director\n",
+    "confidence": 0.23097562789916992,
+    "subject": "Malick Badiane",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9625,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " France\nThe first president of the United",
+    "confidence": 0.5601876378059387,
+    "subject": "Benz Antoine",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      4024,
+      829,
+      315
+    ],
+    "completion": " the United States\nThe original name of",
+    "confidence": 0.3184458315372467,
+    "subject": "Leonard Hayflick",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      458,
+      11470,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164
+    ],
+    "completion": " an architect\nThe first American to win",
+    "confidence": 0.7750629782676697,
+    "subject": "Charles Gwathmey",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      13434,
+      220,
+      19,
+      198,
+      785,
+      1156,
+      9234,
+      315
+    ],
+    "completion": " Channel 4\nThe first episode of",
+    "confidence": 0.1897750049829483,
+    "subject": "Da Ali G Show",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19335,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      811
+    ],
+    "completion": " Philadelphia\nThe native language of Jeanne",
+    "confidence": 0.5493162274360657,
+    "subject": "John Thomas Scharf",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9625,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " France\nThe first person to reach the",
+    "confidence": 0.436298131942749,
+    "subject": "Sylvain Chauveau",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      311,
+      387,
+      23234,
+      198,
+      785,
+      4128,
+      315,
+      279
+    ],
+    "completion": " to be Dutch\nThe language of the",
+    "confidence": 0.24691414833068848,
+    "subject": "Flemish Community",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      63935,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " Chrysler\nThe first American to win the",
+    "confidence": 0.5239034295082092,
+    "subject": "Dodge 500",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990,
+      279
+    ],
+    "completion": " French\nThe first person to use the",
+    "confidence": 0.8247142434120178,
+    "subject": "Jean-Baptiste Boussingault",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      62200,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " goalkeeper\nThe first person to reach the",
+    "confidence": 0.11163073778152466,
+    "subject": "Johan Arneng",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      4128,
+      21355,
+      304,
+      279,
+      3639
+    ],
+    "completion": " English\nThe language spoken in the United",
+    "confidence": 0.9177392721176147,
+    "subject": "United States of America",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6864,
+      11,
+      374,
+      264,
+      16851,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Canada, is a producer\nThe first",
+    "confidence": 0.40132641792297363,
+    "subject": "Bob Rock",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      14811,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990,
+      279
+    ],
+    "completion": " Italian\nThe first person to use the",
+    "confidence": 0.4662243127822876,
+    "subject": "Giovanni Lindo Ferretti",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      19,
+      20,
+      198,
+      785
+    ],
+    "completion": " the age of 45\nThe",
+    "confidence": 0.4822298288345337,
+    "subject": "Jean-Charles Pichegru",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9448,
+      11,
+      374,
+      2598,
+      22174,
+      304,
+      279,
+      3639
+    ],
+    "completion": " England, is called soccer in the United",
+    "confidence": 0.5142489671707153,
+    "subject": "association football",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      16,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1991, is a",
+    "confidence": 0.7347559928894043,
+    "subject": "De Spelbrekers",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      80241,
+      11,
+      572,
+      279,
+      12518,
+      9486,
+      315,
+      80241
+    ],
+    "completion": " Algeria, was the Prime Minister of Algeria",
+    "confidence": 0.7972000241279602,
+    "subject": "Ahmed Ouyahia",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      811
+    ],
+    "completion": " English\nThe native language of Jeanne",
+    "confidence": 0.8650140762329102,
+    "subject": "Al Gore",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990,
+      279
+    ],
+    "completion": " English\nThe first person to use the",
+    "confidence": 0.45787376165390015,
+    "subject": "T. H. Parry-Williams",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      20,
+      16,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1951\nThe first",
+    "confidence": 0.4380260109901428,
+    "subject": "Sopot International Song Festival",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      389,
+      279,
+      8887,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " on the radio\nThe first American to",
+    "confidence": 0.15424661338329315,
+    "subject": "Monkey Dust",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23521,
+      198,
+      785,
+      1532,
+      1417,
+      76,
+      2624,
+      572
+    ],
+    "completion": " NBC\nThe New Shmoo was",
+    "confidence": 0.3013036251068115,
+    "subject": "The New Shmoo",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      15,
+      19,
+      11,
+      572,
+      5644
+    ],
+    "completion": " 2004, was held",
+    "confidence": 0.5153066515922546,
+    "subject": "Venezuelan recall referendum",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      47506,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      4268,
+      389
+    ],
+    "completion": " Florence\nThe first person to land on",
+    "confidence": 0.20423492789268494,
+    "subject": "Leonardo da Vinci",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      57853,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Finnish\nThe first president of the United",
+    "confidence": 0.5751280784606934,
+    "subject": "Oulu",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      5938,
+      13390,
+      198,
+      785,
+      1156,
+      4767,
+      315
+    ],
+    "completion": " the German army\nThe first president of",
+    "confidence": 0.4068986475467682,
+    "subject": "Bavaria",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " French\nThe first president of the United",
+    "confidence": 0.39746785163879395,
+    "subject": "Prince Edward Island",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23190,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279,
+      1697
+    ],
+    "completion": " Sweden\nThe first name of the person",
+    "confidence": 0.6085784435272217,
+    "subject": "Henrik Zetterberg",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      35139,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " Cincinnati\nThe first American to win the",
+    "confidence": 0.6829972267150879,
+    "subject": "Charles Phelps Taft",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " French\nThe first president of the United",
+    "confidence": 0.9080049395561218,
+    "subject": "Republic of the Congo",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      32961,
+      11,
+      374,
+      264,
+      3283,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Belgium, is a city\nThe first",
+    "confidence": 0.7984627485275269,
+    "subject": "Noliko Maaseik",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      11,
+      374,
+      264,
+      14418,
+      198
+    ],
+    "completion": " the United States, is a magazine\n",
+    "confidence": 0.2983144223690033,
+    "subject": "New Idea",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8522,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Russian\nThe first president of the United",
+    "confidence": 0.8689431548118591,
+    "subject": "Polina Zherebtsova",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      23,
+      15,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1980\nThe first",
+    "confidence": 0.0978325605392456,
+    "subject": "Undateable",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      43967,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545
+    ],
+    "completion": " a midfielder\nThe first person to reach",
+    "confidence": 0.12966854870319366,
+    "subject": "Romuald Boco",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      16986,
+      198,
+      3838,
+      1558,
+      279,
+      7055,
+      576,
+      10082
+    ],
+    "completion": " guitar\nWhat does the band The Police",
+    "confidence": 0.5456732511520386,
+    "subject": "Alex Skolnick",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1999\nThe first",
+    "confidence": 0.4943946599960327,
+    "subject": "Hostage Life",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      59045,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " PBS\nThe first American to win the",
+    "confidence": 0.16687442362308502,
+    "subject": "Nightly Business Report",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      87164,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Serbian\nThe first president of the United",
+    "confidence": 0.6536390781402588,
+    "subject": "Serbia and Montenegro",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      43967,
+      198,
+      3838,
+      374,
+      279,
+      829,
+      315
+    ],
+    "completion": " a midfielder\nWhat is the name of",
+    "confidence": 0.629100501537323,
+    "subject": "Lyndon Andrews",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      30109,
+      198,
+      785,
+      3946,
+      4128,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Swedish\nThe official language of the United",
+    "confidence": 0.9657649397850037,
+    "subject": "Huddinge Municipality",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      79622,
+      1659,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279
+    ],
+    "completion": " goaltender\nThe first president of the",
+    "confidence": 0.2628837525844574,
+    "subject": "Braden Holtby",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      8585,
+      198,
+      785,
+      4128,
+      315,
+      279,
+      3639
+    ],
+    "completion": " of French\nThe language of the United",
+    "confidence": 0.7052029371261597,
+    "subject": "Paul Personne",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      3150,
+      315,
+      576,
+      5807,
+      35745,
+      11,
+      572,
+      9223
+    ],
+    "completion": " author of The White Tiger, was born",
+    "confidence": 0.11498676985502243,
+    "subject": "Jaroslav Janus",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      18,
+      22,
+      198,
+      785
+    ],
+    "completion": " the age of 37\nThe",
+    "confidence": 0.44889035820961,
+    "subject": "Pier Francesco Mola",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      84136,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      11466,
+      304
+    ],
+    "completion": " Lockheed\nThe first American to fly in",
+    "confidence": 0.27813270688056946,
+    "subject": "C-135 Stratolifter",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3476,
+      315,
+      279,
+      6554,
+      304,
+      279,
+      5700
+    ],
+    "completion": " the role of the mother in the movie",
+    "confidence": 0.09123203903436661,
+    "subject": "EmArcy",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      27602,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279,
+      1697
+    ],
+    "completion": " Poland\nThe first name of the person",
+    "confidence": 0.6268585324287415,
+    "subject": "Magdalena Mielcarz",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      2990,
+      304,
+      279,
+      5883,
+      1473,
+      576,
+      13263
+    ],
+    "completion": " the lead in the TV show The Young",
+    "confidence": 0.1599157452583313,
+    "subject": "Steve Castle",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      8585,
+      5055,
+      11738,
+      11,
+      572,
+      9223,
+      304
+    ],
+    "completion": " the French National Assembly, was born in",
+    "confidence": 0.3637847900390625,
+    "subject": "Jean Gaven",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      12089,
+      879,
+      6342,
+      279,
+      3476,
+      315,
+      279,
+      2265
+    ],
+    "completion": " actor who played the role of the title",
+    "confidence": 0.15162096917629242,
+    "subject": "Miguel Jones",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      806,
+      2311,
+      4882,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " his book South\nThe first person to",
+    "confidence": 0.5337874293327332,
+    "subject": "Ernest Shackleton",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      4505,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Europe\nThe first person to reach the",
+    "confidence": 0.39203837513923645,
+    "subject": "Robinson Group",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      8522,
+      19036,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " the Russian Navy\nThe first person to",
+    "confidence": 0.24212945997714996,
+    "subject": "Leonhard Euler",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      22825,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279
+    ],
+    "completion": " a journalist\nThe first name of the",
+    "confidence": 0.3238428235054016,
+    "subject": "Leila Schneps",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      1486,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      990
+    ],
+    "completion": " the play\nThe first person to use",
+    "confidence": 0.16304168105125427,
+    "subject": "Hamlet",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      4787,
+      5159,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164
+    ],
+    "completion": " North America\nThe first American to win",
+    "confidence": 0.3867165148258209,
+    "subject": "Scar Inlet",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      45753,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Ferrari\nThe first president of the United",
+    "confidence": 0.8029506206512451,
+    "subject": "Ferrari 125 F1",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1999, is a",
+    "confidence": 0.5654385089874268,
+    "subject": "Stealing Beauty",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8330,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Australia\nThe first person to reach the",
+    "confidence": 0.19435285031795502,
+    "subject": "Cape Penck",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      16663,
+      11,
+      374,
+      304,
+      279,
+      59317,
+      16847,
+      198
+    ],
+    "completion": " Pakistan, is in the Punjab province\n",
+    "confidence": 0.5838373899459839,
+    "subject": "Sialkot district",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      18753,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Ukraine\nThe first president of the United",
+    "confidence": 0.3290404677391052,
+    "subject": "Skole Raion",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      4128,
+      1483,
+      553,
+      19685,
+      811
+    ],
+    "completion": " English\nThe language used by Jeanne",
+    "confidence": 0.9463475346565247,
+    "subject": "Mervyn Peake",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6946,
+      323,
+      6502,
+      198,
+      3838,
+      1558,
+      279,
+      7055
+    ],
+    "completion": " rock and roll\nWhat does the band",
+    "confidence": 0.19788560271263123,
+    "subject": "Earl King",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      279,
+      1251,
+      311,
+      387,
+      57853,
+      198,
+      785
+    ],
+    "completion": " of the people to be Finnish\nThe",
+    "confidence": 0.29855531454086304,
+    "subject": "Humppila",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      23,
+      16,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1981, is a",
+    "confidence": 0.858542263507843,
+    "subject": "Silicon Graphics",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      4128,
+      1483,
+      553,
+      19685,
+      811
+    ],
+    "completion": " English\nThe language used by Jeanne",
+    "confidence": 0.5013659000396729,
+    "subject": "Edward Martyn",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      10557,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      264
+    ],
+    "completion": " Chicago\nThe first American to win a",
+    "confidence": 0.9839228987693787,
+    "subject": "Fred Hampton",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      8585,
+      13390,
+      198,
+      785,
+      1156,
+      4767,
+      315
+    ],
+    "completion": " the French army\nThe first president of",
+    "confidence": 0.4248407781124115,
+    "subject": "Nicolas Chopin",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23521,
+      198,
+      785,
+      1156,
+      9234,
+      315,
+      576,
+      3757
+    ],
+    "completion": " NBC\nThe first episode of The John",
+    "confidence": 0.36732345819473267,
+    "subject": "The John Forsythe Show",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6323,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Japan\nThe first person to reach the",
+    "confidence": 0.7870804071426392,
+    "subject": "The Super Dimension Fortress Macross",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      17,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1992\nThe first",
+    "confidence": 0.8098488450050354,
+    "subject": "Overkill Software",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9625,
+      11,
+      572,
+      279,
+      1156,
+      5220,
+      311,
+      387
+    ],
+    "completion": " France, was the first woman to be",
+    "confidence": 0.5912313461303711,
+    "subject": "Marguerite Broquedis",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      4787,
+      5159,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685
+    ],
+    "completion": " North America\nThe native language of Jean",
+    "confidence": 0.6817038655281067,
+    "subject": "Demas Range",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15417,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " lawyer\nThe first president of the United",
+    "confidence": 0.0790737122297287,
+    "subject": "Charles H. Goode",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      8585,
+      5055,
+      11738,
+      11,
+      374,
+      264,
+      4462
+    ],
+    "completion": " the French National Assembly, is a member",
+    "confidence": 0.5152767300605774,
+    "subject": "Jean Davy",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      5100,
+      198,
+      785,
+      1156,
+      6366,
+      572,
+      35492,
+      304
+    ],
+    "completion": " Microsoft\nThe first computer was invented in",
+    "confidence": 0.9305344223976135,
+    "subject": "Windows 7",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      21355,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " spoken\nThe first president of the United",
+    "confidence": 0.31905049085617065,
+    "subject": "Canton of Valais",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      66331,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Renault\nThe first president of the United",
+    "confidence": 0.8636109232902527,
+    "subject": "Renault 4",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      7855,
+      13011,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " the British Army\nThe first person to",
+    "confidence": 0.6239160895347595,
+    "subject": "Thomas Wynn, 1st Baron Newborough",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      9867,
+      4128,
+      315,
+      19685,
+      811
+    ],
+    "completion": " French\nThe native language of Jeanne",
+    "confidence": 0.9293078184127808,
+    "subject": "Louis Carrogis Carmontelle",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      16,
+      17,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 2012\nThe first",
+    "confidence": 0.5473490357398987,
+    "subject": "Anthony Caro",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      41881,
+      11,
+      374,
+      264,
+      16830,
+      1803,
+      198,
+      785
+    ],
+    "completion": " Nissan, is a compact car\nThe",
+    "confidence": 0.7541902661323547,
+    "subject": "Nissan Pulsar",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      67798,
+      11,
+      374,
+      264,
+      4462,
+      315,
+      279
+    ],
+    "completion": " of catcher, is a member of the",
+    "confidence": 0.8013963103294373,
+    "subject": "Benito Santiago",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9448,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164,
+      279
+    ],
+    "completion": " England\nThe first American to win the",
+    "confidence": 0.35569438338279724,
+    "subject": "roast beef",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9856,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Germany\nThe first person to reach the",
+    "confidence": 0.9790564775466919,
+    "subject": "Hohenlohe-Langenburg",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      1156,
+      3693,
+      311
+    ],
+    "completion": " the United States\nThe first American to",
+    "confidence": 0.16564394533634186,
+    "subject": "Kristine Johnson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      198,
+      785,
+      4128,
+      21355,
+      304,
+      279,
+      25662
+    ],
+    "completion": " French\nThe language spoken in the Netherlands",
+    "confidence": 0.7487995624542236,
+    "subject": "Lutry",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      8585,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164
+    ],
+    "completion": " of French\nThe first American to win",
+    "confidence": 0.797161877155304,
+    "subject": "Jean-Claude Grumberg",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9625,
+      11,
+      374,
+      264,
+      5492,
+      553,
+      1674,
+      466
+    ],
+    "completion": " France, is a song by Alain",
+    "confidence": 0.7716897130012512,
+    "subject": "Ma vie en rose",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      198,
+      785,
+      1156,
+      1697,
+      311
+    ],
+    "completion": " the United States\nThe first person to",
+    "confidence": 0.23740731179714203,
+    "subject": "Toke Makinwa",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      1156,
+      829,
+      315,
+      279,
+      1697
+    ],
+    "completion": " English\nThe first name of the person",
+    "confidence": 0.2769516408443451,
+    "subject": "Daniel Owen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " English\nThe first president of the United",
+    "confidence": 0.23702900111675262,
+    "subject": "Eswatini",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      18,
+      198,
+      785,
+      1156
+    ],
+    "completion": " 1993\nThe first",
+    "confidence": 0.32980120182037354,
+    "subject": "Papa Roach",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8522,
+      198,
+      785,
+      1156,
+      4767,
+      315,
+      279,
+      3639
+    ],
+    "completion": " Russian\nThe first president of the United",
+    "confidence": 0.8482416868209839,
+    "subject": "Commonwealth of Independent States",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      19180,
+      18211,
+      198,
+      785,
+      1156,
+      3693,
+      311,
+      3164
+    ],
+    "completion": " Hong Kong\nThe first American to win",
+    "confidence": 0.15967416763305664,
+    "subject": "Grace Lynn Kung",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      4505,
+      198,
+      785,
+      1156,
+      1697,
+      311,
+      5545,
+      279
+    ],
+    "completion": " Europe\nThe first person to reach the",
+    "confidence": 0.9714534282684326,
+    "subject": "Schreckhorn",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9856,
+      11,
+      374,
+      264,
+      3283,
+      198,
+      785,
+      1156
+    ],
+    "completion": " Germany, is a city\nThe first",
+    "confidence": 0.2434396743774414,
+    "subject": "Bungsberg",
+    "primary": true,
+    "anywhere": true
+  }
+]

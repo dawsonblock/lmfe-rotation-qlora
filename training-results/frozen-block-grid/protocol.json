@@ -1,0 +1,59 @@
+{
+  "blocks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "block_indexing": "zero-based decoder-block output, final subject token",
+  "models": {
+    "recipient": [
+      "Qwen/Qwen2.5-1.5B",
+      "8faed761d45a263340a0528343f099c05c9a4323"
+    ],
+    "donor": [
+      "Qwen/Qwen2.5-7B",
+      "d149729398750b98c0af14eb82c78cfe92750796"
+    ]
+  },
+  "dataset_sha256": "e271168e2173195b0c6a5d7cd4083f1c6e2ee1432b57e62e54073cbe823dc64b",
+  "rank_limit": 228,
+  "fit_candidates": 229,
+  "validation_pairs_before_recheck": 67,
+  "fresh_screening": 2715,
+  "selection": "Highest validation donor-answer count, ties to lower donor then lower recipient. Also reserve the highest validation pair with both indices outside 5, 9, 13 and the historical 9 to 5 pair.",
+  "test": "Same fresh, jointly recalled subject pairs for all reserved arms. Within relation choose next cyclic different subject and answer for each donor. All legal donor pairs, without a cutoff.",
+  "controls": [
+    "shuffled fit correspondences",
+    "random orthogonal map in the same PCA subspaces",
+    "recipient self-swap",
+    "unchanged recipient"
+  ],
+  "seed": 72831,
+  "precision": "NF4 with double quantization and FP16 compute",
+  "score": "exact greedy next token equals donor reference"
+}

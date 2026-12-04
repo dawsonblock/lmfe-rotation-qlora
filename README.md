@@ -45,6 +45,8 @@ The cross-model alignment is inspired by Stanford Hazy Research's [Plato's Key](
 
 ## Repository contents
 
+Earlier training runs and evaluations are indexed in [training results](training-results/README.md) on this branch.
+
 | Path | Purpose |
 | --- | --- |
 | [rotator.py](rotator.py) | Trainable orthogonal component and block hook |

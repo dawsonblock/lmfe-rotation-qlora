@@ -1,0 +1,2347 @@
+{
+  "rows": [
+    {
+      "subject": "North Brabant",
+      "prompt": "North Brabant belongs to the continent of",
+      "answer": " Europe",
+      "relation": "P30",
+      "prior_index": 10
+    },
+    {
+      "subject": "Czechoslovakia",
+      "prompt": "Czechoslovakia is a part of the continent of",
+      "answer": " Europe",
+      "relation": "P30",
+      "prior_index": 11
+    },
+    {
+      "subject": "Scott Base",
+      "prompt": "Scott Base belongs to the continent of",
+      "answer": " Antarctica",
+      "relation": "P30",
+      "prior_index": 13
+    },
+    {
+      "subject": "Bosnia and Herzegovina",
+      "prompt": "Bosnia and Herzegovina is a part of the continent of",
+      "answer": " Europe",
+      "relation": "P30",
+      "prior_index": 15
+    },
+    {
+      "subject": "Athens",
+      "prompt": "Athens is a part of the continent of",
+      "answer": " Europe",
+      "relation": "P30",
+      "prior_index": 37
+    },
+    {
+      "subject": "Saint Johns Range",
+      "prompt": "Saint Johns Range is a part of the continent of",
+      "answer": " Antarctica",
+      "relation": "P30",
+      "prior_index": 40
+    },
+    {
+      "subject": "Vinson Massif",
+      "prompt": "Vinson Massif belongs to the continent of",
+      "answer": " Antarctica",
+      "relation": "P30",
+      "prior_index": 44
+    },
+    {
+      "subject": "Venus Glacier",
+      "prompt": "Venus Glacier belongs to the continent of",
+      "answer": " Antarctica",
+      "relation": "P30",
+      "prior_index": 45
+    },
+    {
+      "subject": "Hong Kong",
+      "prompt": "Hong Kong is a part of the continent of",
+      "answer": " Asia",
+      "relation": "P30",
+      "prior_index": 50
+    },
+    {
+      "subject": "Tajikistan",
+      "prompt": "Tajikistan belongs to the continent of",
+      "answer": " Asia",
+      "relation": "P30",
+      "prior_index": 69
+    },
+    {
+      "subject": "Chambal River",
+      "prompt": "Chambal River is a part of the continent of",
+      "answer": " Asia",
+      "relation": "P30",
+      "prior_index": 89
+    },
+    {
+      "subject": "Yoruba religion",
+      "prompt": "Yoruba religion is a part of the continent of",
+      "answer": " Africa",
+      "relation": "P30",
+      "prior_index": 96
+    },
+    {
+      "subject": "Karun",
+      "prompt": "Karun is a part of the continent of",
+      "answer": " Asia",
+      "relation": "P30",
+      "prior_index": 110
+    },
+    {
+      "subject": "Terra Nova Bay",
+      "prompt": "Terra Nova Bay is a part of the continent of",
+      "answer": " Antarctica",
+      "relation": "P30",
+      "prior_index": 115
+    },
+    {
+      "subject": "Thailand",
+      "prompt": "Thailand belongs to the continent of",
+      "answer": " Asia",
+      "relation": "P30",
+      "prior_index": 131
+    },
+    {
+      "subject": "Slovenia",
+      "prompt": "Slovenia belongs to the continent of",
+      "answer": " Europe",
+      "relation": "P30",
+      "prior_index": 152
+    },
+    {
+      "subject": "Beaglehole Glacier",
+      "prompt": "Beaglehole Glacier is a part of the continent of",
+      "answer": " Antarctica",
+      "relation": "P30",
+      "prior_index": 162
+    },
+    {
+      "subject": "Mayotte",
+      "prompt": "Mayotte is a part of the continent of",
+      "answer": " Africa",
+      "relation": "P30",
+      "prior_index": 166
+    },
+    {
+      "subject": "Debenham Glacier",
+      "prompt": "Debenham Glacier belongs to the continent of",
+      "answer": " Antarctica",
+      "relation": "P30",
+      "prior_index": 179
+    },
+    {
+      "subject": "Hood Glacier",
+      "prompt": "Hood Glacier belongs to the continent of",
+      "answer": " Antarctica",
+      "relation": "P30",
+      "prior_index": 182
+    },
+    {
+      "subject": "Emmanuel Glacier",
+      "prompt": "Emmanuel Glacier belongs to the continent of",
+      "answer": " Antarctica",
+      "relation": "P30",
+      "prior_index": 189
+    },
+    {
+      "subject": "Victoria Upper Glacier",
+      "prompt": "Victoria Upper Glacier is a part of the continent of",
+      "answer": " Antarctica",
+      "relation": "P30",
+      "prior_index": 202
+    },
+    {
+      "subject": "Strom Glacier",
+      "prompt": "Strom Glacier belongs to the continent of",
+      "answer": " Antarctica",
+      "relation": "P30",
+      "prior_index": 223
+    },
+    {
+      "subject": "Mozambique",
+      "prompt": "Mozambique is a part of the continent of",
+      "answer": " Africa",
+      "relation": "P30",
+      "prior_index": 230
+    },
+    {
+      "subject": "Atsunori Inaba",
+      "prompt": "Atsunori Inaba holds a citizenship from",
+      "answer": " Japan",
+      "relation": "P27",
+      "prior_index": 250
+    },
+    {
+      "subject": "Randy Bachman",
+      "prompt": "Randy Bachman holds a citizenship from",
+      "answer": " Canada",
+      "relation": "P27",
+      "prior_index": 261
+    },
+    {
+      "subject": "Eiko Shimamiya",
+      "prompt": "Eiko Shimamiya is a citizen of",
+      "answer": " Japan",
+      "relation": "P27",
+      "prior_index": 269
+    },
+    {
+      "subject": "Kristian Levring",
+      "prompt": "Kristian Levring, a citizen of",
+      "answer": " Denmark",
+      "relation": "P27",
+      "prior_index": 285
+    },
+    {
+      "subject": "Rudolf Hess",
+      "prompt": "Rudolf Hess, a citizen of",
+      "answer": " Germany",
+      "relation": "P27",
+      "prior_index": 287
+    },
+    {
+      "subject": "Rajeev Chandrasekhar",
+      "prompt": "Rajeev Chandrasekhar is a citizen of",
+      "answer": " India",
+      "relation": "P27",
+      "prior_index": 293
+    },
+    {
+      "subject": "Svante August Arrhenius",
+      "prompt": "Svante August Arrhenius, a citizen of",
+      "answer": " Sweden",
+      "relation": "P27",
+      "prior_index": 298
+    },
+    {
+      "subject": "Marcel Trudel",
+      "prompt": "Marcel Trudel, who is a citizen of",
+      "answer": " Canada",
+      "relation": "P27",
+      "prior_index": 308
+    },
+    {
+      "subject": "Jeet Ganguly",
+      "prompt": "Jeet Ganguly, a citizen of",
+      "answer": " India",
+      "relation": "P27",
+      "prior_index": 326
+    },
+    {
+      "subject": "Thiago Soares Alves",
+      "prompt": "Thiago Soares Alves has a citizenship from",
+      "answer": " Brazil",
+      "relation": "P27",
+      "prior_index": 333
+    },
+    {
+      "subject": "Carlos Slim Domit",
+      "prompt": "Carlos Slim Domit, who holds a citizenship from",
+      "answer": " Mexico",
+      "relation": "P27",
+      "prior_index": 348
+    },
+    {
+      "subject": "Bimal Jalan",
+      "prompt": "Bimal Jalan, who has a citizenship from",
+      "answer": " India",
+      "relation": "P27",
+      "prior_index": 354
+    },
+    {
+      "subject": "Pasquale Di Sabatino",
+      "prompt": "Pasquale Di Sabatino, who is a citizen of",
+      "answer": " Italy",
+      "relation": "P27",
+      "prior_index": 356
+    },
+    {
+      "subject": "Yuki Uchida",
+      "prompt": "Yuki Uchida, who has a citizenship from",
+      "answer": " Japan",
+      "relation": "P27",
+      "prior_index": 360
+    },
+    {
+      "subject": "Francesco Calogero",
+      "prompt": "Francesco Calogero, a citizen of",
+      "answer": " Italy",
+      "relation": "P27",
+      "prior_index": 361
+    },
+    {
+      "subject": "Pierre Antonini",
+      "prompt": "Pierre Antonini, who has a citizenship from",
+      "answer": " France",
+      "relation": "P27",
+      "prior_index": 366
+    },
+    {
+      "subject": "Juliusz Gardan",
+      "prompt": "Juliusz Gardan has a citizenship from",
+      "answer": " Poland",
+      "relation": "P27",
+      "prior_index": 372
+    },
+    {
+      "subject": "France Gall",
+      "prompt": "France Gall, a citizen of",
+      "answer": " France",
+      "relation": "P27",
+      "prior_index": 377
+    },
+    {
+      "subject": "Jakub Kubicki",
+      "prompt": "Jakub Kubicki, a citizen of",
+      "answer": " Poland",
+      "relation": "P27",
+      "prior_index": 379
+    },
+    {
+      "subject": "Hendrawan",
+      "prompt": "Hendrawan, a citizen of",
+      "answer": " Indonesia",
+      "relation": "P27",
+      "prior_index": 381
+    },
+    {
+      "subject": "Bertil Lindblad",
+      "prompt": "Bertil Lindblad holds a citizenship from",
+      "answer": " Sweden",
+      "relation": "P27",
+      "prior_index": 389
+    },
+    {
+      "subject": "Nagendra Singh",
+      "prompt": "Nagendra Singh, who holds a citizenship from",
+      "answer": " India",
+      "relation": "P27",
+      "prior_index": 392
+    },
+    {
+      "subject": "Margaret Atwood",
+      "prompt": "Margaret Atwood holds a citizenship from",
+      "answer": " Canada",
+      "relation": "P27",
+      "prior_index": 397
+    },
+    {
+      "subject": "Masahiko Nishimura",
+      "prompt": "Masahiko Nishimura, a citizen of",
+      "answer": " Japan",
+      "relation": "P27",
+      "prior_index": 399
+    },
+    {
+      "subject": "Takahiro Fujimoto",
+      "prompt": "Takahiro Fujimoto holds a citizenship from",
+      "answer": " Japan",
+      "relation": "P27",
+      "prior_index": 404
+    },
+    {
+      "subject": "Harumi Inoue",
+      "prompt": "Harumi Inoue has a citizenship from",
+      "answer": " Japan",
+      "relation": "P27",
+      "prior_index": 424
+    },
+    {
+      "subject": "Taha Hussein",
+      "prompt": "Taha Hussein, who is a citizen of",
+      "answer": " Egypt",
+      "relation": "P27",
+      "prior_index": 435
+    },
+    {
+      "subject": "Etsuko Inoue",
+      "prompt": "Etsuko Inoue, who is a citizen of",
+      "answer": " Japan",
+      "relation": "P27",
+      "prior_index": 436
+    },
+    {
+      "subject": "Shanta Kumar",
+      "prompt": "Shanta Kumar, who holds a citizenship from",
+      "answer": " India",
+      "relation": "P27",
+      "prior_index": 448
+    },
+    {
+      "subject": "Roisin McGettigan",
+      "prompt": "Roisin McGettigan, who is a citizen of",
+      "answer": " Ireland",
+      "relation": "P27",
+      "prior_index": 450
+    },
+    {
+      "subject": "Haseeb Ahsan",
+      "prompt": "Haseeb Ahsan is a citizen of",
+      "answer": " Pakistan",
+      "relation": "P27",
+      "prior_index": 454
+    },
+    {
+      "subject": "Beppe Grillo",
+      "prompt": "Beppe Grillo, a citizen of",
+      "answer": " Italy",
+      "relation": "P27",
+      "prior_index": 458
+    },
+    {
+      "subject": "Albrecht Weber",
+      "prompt": "Albrecht Weber, who has a citizenship from",
+      "answer": " Germany",
+      "relation": "P27",
+      "prior_index": 461
+    },
+    {
+      "subject": "Victor Pinchuk",
+      "prompt": "Victor Pinchuk, who holds a citizenship from",
+      "answer": " Ukraine",
+      "relation": "P27",
+      "prior_index": 463
+    },
+    {
+      "subject": "Ulrica Arfvidsson",
+      "prompt": "Ulrica Arfvidsson, who holds a citizenship from",
+      "answer": " Sweden",
+      "relation": "P27",
+      "prior_index": 481
+    },
+    {
+      "subject": "Ikki Kajiwara",
+      "prompt": "Ikki Kajiwara is a citizen of",
+      "answer": " Japan",
+      "relation": "P27",
+      "prior_index": 488
+    },
+    {
+      "subject": "Mohammad-Taqi Mesbah-Yazdi",
+      "prompt": "Mohammad-Taqi Mesbah-Yazdi, a citizen of",
+      "answer": " Iran",
+      "relation": "P27",
+      "prior_index": 498
+    },
+    {
+      "subject": "Jeanne Moreau",
+      "prompt": "The native language of Jeanne Moreau is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1004
+    },
+    {
+      "subject": "Jean-Sifrein Maury",
+      "prompt": "Jean-Sifrein Maury is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1005
+    },
+    {
+      "subject": "Eduard Uspensky",
+      "prompt": "Eduard Uspensky is a native speaker of",
+      "answer": " Russian",
+      "relation": "P103",
+      "prior_index": 1013
+    },
+    {
+      "subject": "Pierre Louis Prieur",
+      "prompt": "Pierre Louis Prieur is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1015
+    },
+    {
+      "subject": "Shakira",
+      "prompt": "The native language of Shakira is",
+      "answer": " Spanish",
+      "relation": "P103",
+      "prior_index": 1017
+    },
+    {
+      "subject": "Robert de Flers",
+      "prompt": "The mother tongue of Robert de Flers is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1019
+    },
+    {
+      "subject": "Louis-Jean-Marie Daubenton",
+      "prompt": "Louis-Jean-Marie Daubenton is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1025
+    },
+    {
+      "subject": "Charles Perrault",
+      "prompt": "The native language of Charles Perrault is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1026
+    },
+    {
+      "subject": "Marie-Anne Chazel",
+      "prompt": "Marie-Anne Chazel is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1029
+    },
+    {
+      "subject": "Roger Hanin",
+      "prompt": "The mother tongue of Roger Hanin is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1037
+    },
+    {
+      "subject": "Pascale Ogier",
+      "prompt": "The mother tongue of Pascale Ogier is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1040
+    },
+    {
+      "subject": "Jean Galland",
+      "prompt": "The mother tongue of Jean Galland is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1049
+    },
+    {
+      "subject": "Jean Rollin",
+      "prompt": "Jean Rollin is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1050
+    },
+    {
+      "subject": "Pierre Bec",
+      "prompt": "The native language of Pierre Bec is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1051
+    },
+    {
+      "subject": "Johan van Heemskerk",
+      "prompt": "The native language of Johan van Heemskerk is",
+      "answer": " Dutch",
+      "relation": "P103",
+      "prior_index": 1067
+    },
+    {
+      "subject": "Mithat Bayrak",
+      "prompt": "The mother tongue of Mithat Bayrak is",
+      "answer": " Turkish",
+      "relation": "P103",
+      "prior_index": 1075
+    },
+    {
+      "subject": "Pierre-Alexandre-Laurent Forfait",
+      "prompt": "Pierre-Alexandre-Laurent Forfait is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1084
+    },
+    {
+      "subject": "Porfiry Ivanov",
+      "prompt": "The mother tongue of Porfiry Ivanov is",
+      "answer": " Russian",
+      "relation": "P103",
+      "prior_index": 1087
+    },
+    {
+      "subject": "Sophie Marceau",
+      "prompt": "The native language of Sophie Marceau is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1089
+    },
+    {
+      "subject": "Jean Rouch",
+      "prompt": "Jean Rouch is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1092
+    },
+    {
+      "subject": "Pedro de la Rosa",
+      "prompt": "Pedro de la Rosa is a native speaker of",
+      "answer": " Spanish",
+      "relation": "P103",
+      "prior_index": 1093
+    },
+    {
+      "subject": "Danielle Darrieux",
+      "prompt": "The mother tongue of Danielle Darrieux is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1095
+    },
+    {
+      "subject": "Colette Darfeuil",
+      "prompt": "The mother tongue of Colette Darfeuil is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1115
+    },
+    {
+      "subject": "Balthasar Bekker",
+      "prompt": "Balthasar Bekker is a native speaker of",
+      "answer": " Dutch",
+      "relation": "P103",
+      "prior_index": 1116
+    },
+    {
+      "subject": "Lindsey Davis",
+      "prompt": "Lindsey Davis is a native speaker of",
+      "answer": " English",
+      "relation": "P103",
+      "prior_index": 1132
+    },
+    {
+      "subject": "Emmanuelle Arsan",
+      "prompt": "The native language of Emmanuelle Arsan is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1134
+    },
+    {
+      "subject": "Marie-Arlette Carlotti",
+      "prompt": "Marie-Arlette Carlotti is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1141
+    },
+    {
+      "subject": "Oleg Skripochka",
+      "prompt": "Oleg Skripochka is a native speaker of",
+      "answer": " Russian",
+      "relation": "P103",
+      "prior_index": 1142
+    },
+    {
+      "subject": "Edmond Michelet",
+      "prompt": "Edmond Michelet is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1146
+    },
+    {
+      "subject": "Maximilian Voloshin",
+      "prompt": "The native language of Maximilian Voloshin is",
+      "answer": " Russian",
+      "relation": "P103",
+      "prior_index": 1151
+    },
+    {
+      "subject": "Bernard Tapie",
+      "prompt": "Bernard Tapie is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1158
+    },
+    {
+      "subject": "Jacques Toubon",
+      "prompt": "The mother tongue of Jacques Toubon is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1160
+    },
+    {
+      "subject": "Marcelin Pleynet",
+      "prompt": "Marcelin Pleynet is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1161
+    },
+    {
+      "subject": "Dmitry Puchkov",
+      "prompt": "The native language of Dmitry Puchkov is",
+      "answer": " Russian",
+      "relation": "P103",
+      "prior_index": 1168
+    },
+    {
+      "subject": "Douglas Adams",
+      "prompt": "The native language of Douglas Adams is",
+      "answer": " English",
+      "relation": "P103",
+      "prior_index": 1190
+    },
+    {
+      "subject": "Isabelle Nanty",
+      "prompt": "The native language of Isabelle Nanty is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1193
+    },
+    {
+      "subject": "Louis-Paul Aujoulat",
+      "prompt": "Louis-Paul Aujoulat is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1201
+    },
+    {
+      "subject": "Anne-Marie Idrac",
+      "prompt": "Anne-Marie Idrac is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1208
+    },
+    {
+      "subject": "Valentin Rasputin",
+      "prompt": "The native language of Valentin Rasputin is",
+      "answer": " Russian",
+      "relation": "P103",
+      "prior_index": 1226
+    },
+    {
+      "subject": "Georges-Louis Leclerc, Comte de Buffon",
+      "prompt": "The native language of Georges-Louis Leclerc, Comte de Buffon is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1227
+    },
+    {
+      "subject": "Jean-Baptiste Henri Lacordaire",
+      "prompt": "Jean-Baptiste Henri Lacordaire is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1232
+    },
+    {
+      "subject": "Jacques Jouanneau",
+      "prompt": "The native language of Jacques Jouanneau is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1248
+    },
+    {
+      "subject": "Theo van Doesburg",
+      "prompt": "The native language of Theo van Doesburg is",
+      "answer": " Dutch",
+      "relation": "P103",
+      "prior_index": 1249
+    },
+    {
+      "subject": "Douglas A2D Skyshark",
+      "prompt": "Douglas A2D Skyshark, produced by",
+      "answer": " Douglas",
+      "relation": "P176",
+      "prior_index": 1251
+    },
+    {
+      "subject": "BMW R32",
+      "prompt": "BMW R32, produced by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1256
+    },
+    {
+      "subject": "New Nintendo 3DS",
+      "prompt": "New Nintendo 3DS is produced by",
+      "answer": " Nintendo",
+      "relation": "P176",
+      "prior_index": 1259
+    },
+    {
+      "subject": "BMW E65",
+      "prompt": "BMW E65, developed by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1261
+    },
+    {
+      "subject": "Honda CBR600F3",
+      "prompt": "Honda CBR600F3 is produced by",
+      "answer": " Honda",
+      "relation": "P176",
+      "prior_index": 1275
+    },
+    {
+      "subject": "BMW 501",
+      "prompt": "BMW 501 is developed by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1277
+    },
+    {
+      "subject": "iPad Mini",
+      "prompt": "iPad Mini, developed by",
+      "answer": " Apple",
+      "relation": "P176",
+      "prior_index": 1278
+    },
+    {
+      "subject": "BMW X3",
+      "prompt": "BMW X3, developed by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1281
+    },
+    {
+      "subject": "BMW X5",
+      "prompt": "BMW X5, developed by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1283
+    },
+    {
+      "subject": "BMW E32",
+      "prompt": "BMW E32, produced by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1289
+    },
+    {
+      "subject": "Nissan Juke",
+      "prompt": "Nissan Juke is developed by",
+      "answer": " Nissan",
+      "relation": "P176",
+      "prior_index": 1294
+    },
+    {
+      "subject": "EA-18G Growler",
+      "prompt": "EA-18G Growler, developed by",
+      "answer": " Boeing",
+      "relation": "P176",
+      "prior_index": 1300
+    },
+    {
+      "subject": "Nissan Serena",
+      "prompt": "Nissan Serena is produced by",
+      "answer": " Nissan",
+      "relation": "P176",
+      "prior_index": 1302
+    },
+    {
+      "subject": "Toyota LiteAce",
+      "prompt": "Toyota LiteAce, developed by",
+      "answer": " Toyota",
+      "relation": "P176",
+      "prior_index": 1303
+    },
+    {
+      "subject": "Chevrolet Corvette C5-R",
+      "prompt": "Chevrolet Corvette C5-R is produced by",
+      "answer": " Chevrolet",
+      "relation": "P176",
+      "prior_index": 1316
+    },
+    {
+      "subject": "Honda CB750",
+      "prompt": "Honda CB750 is created by",
+      "answer": " Honda",
+      "relation": "P176",
+      "prior_index": 1326
+    },
+    {
+      "subject": "Sony NEX-5",
+      "prompt": "Sony NEX-5, produced by",
+      "answer": " Sony",
+      "relation": "P176",
+      "prior_index": 1332
+    },
+    {
+      "subject": "Honda Legend",
+      "prompt": "Honda Legend, produced by",
+      "answer": " Honda",
+      "relation": "P176",
+      "prior_index": 1333
+    },
+    {
+      "subject": "Renault 4P",
+      "prompt": "Renault 4P, developed by",
+      "answer": " Renault",
+      "relation": "P176",
+      "prior_index": 1335
+    },
+    {
+      "subject": "BMW M30",
+      "prompt": "BMW M30 is developed by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1338
+    },
+    {
+      "subject": "Nissan 300ZX",
+      "prompt": "Nissan 300ZX is developed by",
+      "answer": " Nissan",
+      "relation": "P176",
+      "prior_index": 1342
+    },
+    {
+      "subject": "Toyota Highlander",
+      "prompt": "Toyota Highlander, produced by",
+      "answer": " Toyota",
+      "relation": "P176",
+      "prior_index": 1352
+    },
+    {
+      "subject": "Nissan Bluebird",
+      "prompt": "Nissan Bluebird, produced by",
+      "answer": " Nissan",
+      "relation": "P176",
+      "prior_index": 1353
+    },
+    {
+      "subject": "Nissan Primera",
+      "prompt": "Nissan Primera is developed by",
+      "answer": " Nissan",
+      "relation": "P176",
+      "prior_index": 1355
+    },
+    {
+      "subject": "Google Authenticator",
+      "prompt": "Google Authenticator is developed by",
+      "answer": " Google",
+      "relation": "P176",
+      "prior_index": 1358
+    },
+    {
+      "subject": "Game Boy Micro",
+      "prompt": "Game Boy Micro, produced by",
+      "answer": " Nintendo",
+      "relation": "P176",
+      "prior_index": 1360
+    },
+    {
+      "subject": "Chromecast",
+      "prompt": "Chromecast is produced by",
+      "answer": " Google",
+      "relation": "P176",
+      "prior_index": 1361
+    },
+    {
+      "subject": "Honda VFR1200F",
+      "prompt": "Honda VFR1200F, developed by",
+      "answer": " Honda",
+      "relation": "P176",
+      "prior_index": 1362
+    },
+    {
+      "subject": "Boeing 777",
+      "prompt": "Boeing 777 is created by",
+      "answer": " Boeing",
+      "relation": "P176",
+      "prior_index": 1363
+    },
+    {
+      "subject": "Nissan Cherry",
+      "prompt": "Nissan Cherry, developed by",
+      "answer": " Nissan",
+      "relation": "P176",
+      "prior_index": 1367
+    },
+    {
+      "subject": "B-47 Stratojet",
+      "prompt": "B-47 Stratojet, developed by",
+      "answer": " Boeing",
+      "relation": "P176",
+      "prior_index": 1374
+    },
+    {
+      "subject": "Fiat 1400",
+      "prompt": "Fiat 1400 is produced by",
+      "answer": " Fiat",
+      "relation": "P176",
+      "prior_index": 1375
+    },
+    {
+      "subject": "Nissan S30",
+      "prompt": "Nissan S30 is produced by",
+      "answer": " Nissan",
+      "relation": "P176",
+      "prior_index": 1377
+    },
+    {
+      "subject": "BMW M3",
+      "prompt": "BMW M3 is developed by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1386
+    },
+    {
+      "subject": "Nissan Pathfinder",
+      "prompt": "Nissan Pathfinder is produced by",
+      "answer": " Nissan",
+      "relation": "P176",
+      "prior_index": 1388
+    },
+    {
+      "subject": "Volvo 850",
+      "prompt": "Volvo 850, created by",
+      "answer": " Volvo",
+      "relation": "P176",
+      "prior_index": 1396
+    },
+    {
+      "subject": "Toyota Avensis",
+      "prompt": "Toyota Avensis, developed by",
+      "answer": " Toyota",
+      "relation": "P176",
+      "prior_index": 1398
+    },
+    {
+      "subject": "Volvo 480",
+      "prompt": "Volvo 480 is produced by",
+      "answer": " Volvo",
+      "relation": "P176",
+      "prior_index": 1400
+    },
+    {
+      "subject": "BMW M52",
+      "prompt": "BMW M52, developed by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1408
+    },
+    {
+      "subject": "Honda Insight",
+      "prompt": "Honda Insight is produced by",
+      "answer": " Honda",
+      "relation": "P176",
+      "prior_index": 1410
+    },
+    {
+      "subject": "Honda ST1100",
+      "prompt": "Honda ST1100 is produced by",
+      "answer": " Honda",
+      "relation": "P176",
+      "prior_index": 1411
+    },
+    {
+      "subject": "Triumph TR2",
+      "prompt": "Triumph TR2, produced by",
+      "answer": " Triumph",
+      "relation": "P176",
+      "prior_index": 1436
+    },
+    {
+      "subject": "Airbus A350",
+      "prompt": "Airbus A350 is produced by",
+      "answer": " Airbus",
+      "relation": "P176",
+      "prior_index": 1458
+    },
+    {
+      "subject": "Boeing 367-80",
+      "prompt": "Boeing 367-80, developed by",
+      "answer": " Boeing",
+      "relation": "P176",
+      "prior_index": 1463
+    },
+    {
+      "subject": "Suzuki Cervo",
+      "prompt": "Suzuki Cervo, developed by",
+      "answer": " Suzuki",
+      "relation": "P176",
+      "prior_index": 1464
+    },
+    {
+      "subject": "Toyota Tundra",
+      "prompt": "Toyota Tundra, developed by",
+      "answer": " Toyota",
+      "relation": "P176",
+      "prior_index": 1467
+    },
+    {
+      "subject": "BMW 3 Series",
+      "prompt": "BMW 3 Series is created by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1470
+    },
+    {
+      "subject": "Porsche 959",
+      "prompt": "Porsche 959, developed by",
+      "answer": " Porsche",
+      "relation": "P176",
+      "prior_index": 1474
+    },
+    {
+      "subject": "Honda Civic Type R",
+      "prompt": "Honda Civic Type R is created by",
+      "answer": " Honda",
+      "relation": "P176",
+      "prior_index": 1477
+    },
+    {
+      "subject": "BMW E87",
+      "prompt": "BMW E87, developed by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1478
+    },
+    {
+      "subject": "Sony Alpha 900",
+      "prompt": "Sony Alpha 900, developed by",
+      "answer": " Sony",
+      "relation": "P176",
+      "prior_index": 1484
+    },
+    {
+      "subject": "Apple I",
+      "prompt": "Apple I is produced by",
+      "answer": " Apple",
+      "relation": "P176",
+      "prior_index": 1493
+    },
+    {
+      "subject": "Nissan Be-1",
+      "prompt": "Nissan Be-1, produced by",
+      "answer": " Nissan",
+      "relation": "P176",
+      "prior_index": 1494
+    },
+    {
+      "subject": "Windows 2000",
+      "prompt": "Windows 2000, developed by",
+      "answer": " Microsoft",
+      "relation": "P176",
+      "prior_index": 1496
+    },
+    {
+      "subject": "iPhone 1",
+      "prompt": "iPhone 1 is developed by",
+      "answer": " Apple",
+      "relation": "P176",
+      "prior_index": 1497
+    },
+    {
+      "subject": "Opeth",
+      "prompt": "Opeth, from",
+      "answer": " Sweden",
+      "relation": "P495",
+      "prior_index": 1674
+    },
+    {
+      "subject": "Scotland Today",
+      "prompt": "Scotland Today was created in the country of",
+      "answer": " Scotland",
+      "relation": "P495",
+      "prior_index": 1681
+    },
+    {
+      "subject": "Orzo",
+      "prompt": "Orzo was created in the country of",
+      "answer": " Italy",
+      "relation": "P495",
+      "prior_index": 1715
+    },
+    {
+      "subject": "Turkish coffee",
+      "prompt": "Turkish coffee was created in the country of",
+      "answer": " Turkey",
+      "relation": "P495",
+      "prior_index": 1736
+    },
+    {
+      "subject": "Virginia",
+      "prompt": "The official language of Virginia is",
+      "answer": " English",
+      "relation": "P37",
+      "prior_index": 1750
+    },
+    {
+      "subject": "Singapore",
+      "prompt": "The official language of Singapore is",
+      "answer": " English",
+      "relation": "P37",
+      "prior_index": 1761
+    },
+    {
+      "subject": "Bermuda",
+      "prompt": "The official language of Bermuda is",
+      "answer": " English",
+      "relation": "P37",
+      "prior_index": 1766
+    },
+    {
+      "subject": "Saint Pierre and Miquelon",
+      "prompt": "In Saint Pierre and Miquelon, the language spoken is",
+      "answer": " French",
+      "relation": "P37",
+      "prior_index": 1803
+    },
+    {
+      "subject": "France",
+      "prompt": "The official language of France is",
+      "answer": " French",
+      "relation": "P37",
+      "prior_index": 1808
+    },
+    {
+      "subject": "Liestal",
+      "prompt": "In Liestal, the language spoken is",
+      "answer": " German",
+      "relation": "P37",
+      "prior_index": 1828
+    },
+    {
+      "subject": "Provence",
+      "prompt": "The official language of Provence is",
+      "answer": " French",
+      "relation": "P37",
+      "prior_index": 1831
+    },
+    {
+      "subject": "Nunavut",
+      "prompt": "The official language of Nunavut is",
+      "answer": " English",
+      "relation": "P37",
+      "prior_index": 1836
+    },
+    {
+      "subject": "Zabaykalsky Krai",
+      "prompt": "The official language of Zabaykalsky Krai is",
+      "answer": " Russian",
+      "relation": "P37",
+      "prior_index": 1839
+    },
+    {
+      "subject": "Hawaii",
+      "prompt": "In Hawaii, an official language is",
+      "answer": " Hawaiian",
+      "relation": "P37",
+      "prior_index": 1844
+    },
+    {
+      "subject": "Austria",
+      "prompt": "The official language of Austria is",
+      "answer": " German",
+      "relation": "P37",
+      "prior_index": 1850
+    },
+    {
+      "subject": "Burkina Faso",
+      "prompt": "In Burkina Faso, the language spoken is",
+      "answer": " French",
+      "relation": "P37",
+      "prior_index": 1851
+    },
+    {
+      "subject": "Roman Empire",
+      "prompt": "The official language of Roman Empire is",
+      "answer": " Latin",
+      "relation": "P37",
+      "prior_index": 1859
+    },
+    {
+      "subject": "South Korea",
+      "prompt": "The official language of South Korea is",
+      "answer": " Korean",
+      "relation": "P37",
+      "prior_index": 1862
+    },
+    {
+      "subject": "Iran",
+      "prompt": "In Iran, the language spoken is",
+      "answer": " Persian",
+      "relation": "P37",
+      "prior_index": 1865
+    },
+    {
+      "subject": "Guam",
+      "prompt": "The official language of Guam is",
+      "answer": " English",
+      "relation": "P37",
+      "prior_index": 1872
+    },
+    {
+      "subject": "Guernsey",
+      "prompt": "The official language of Guernsey is",
+      "answer": " English",
+      "relation": "P37",
+      "prior_index": 1876
+    },
+    {
+      "subject": "Aargau",
+      "prompt": "The official language of Aargau is",
+      "answer": " German",
+      "relation": "P37",
+      "prior_index": 1879
+    },
+    {
+      "subject": "Paraguay",
+      "prompt": "The official language of Paraguay is",
+      "answer": " Spanish",
+      "relation": "P37",
+      "prior_index": 1880
+    },
+    {
+      "subject": "Collonge-Bellerive",
+      "prompt": "In Collonge-Bellerive, the language spoken is",
+      "answer": " French",
+      "relation": "P37",
+      "prior_index": 1882
+    },
+    {
+      "subject": "Denmark",
+      "prompt": "In Denmark, the language spoken is",
+      "answer": " Danish",
+      "relation": "P37",
+      "prior_index": 1891
+    },
+    {
+      "subject": "New Brunswick",
+      "prompt": "The official language of New Brunswick is",
+      "answer": " English",
+      "relation": "P37",
+      "prior_index": 1899
+    },
+    {
+      "subject": "Luhansk Oblast",
+      "prompt": "In Luhansk Oblast, an official language is",
+      "answer": " Ukrainian",
+      "relation": "P37",
+      "prior_index": 1903
+    },
+    {
+      "subject": "Espoo",
+      "prompt": "In Espoo, an official language is",
+      "answer": " Finnish",
+      "relation": "P37",
+      "prior_index": 1916
+    },
+    {
+      "subject": "Romania",
+      "prompt": "In Romania, the language spoken is",
+      "answer": " Romanian",
+      "relation": "P37",
+      "prior_index": 1923
+    },
+    {
+      "subject": "Krasnodar Krai",
+      "prompt": "In Krasnodar Krai, the language spoken is",
+      "answer": " Russian",
+      "relation": "P37",
+      "prior_index": 1926
+    },
+    {
+      "subject": "First Czechoslovak Republic",
+      "prompt": "The official language of First Czechoslovak Republic is",
+      "answer": " Czech",
+      "relation": "P37",
+      "prior_index": 1935
+    },
+    {
+      "subject": "Uppsala Municipality",
+      "prompt": "In Uppsala Municipality, the language spoken is",
+      "answer": " Swedish",
+      "relation": "P37",
+      "prior_index": 1938
+    },
+    {
+      "subject": "Kangasala",
+      "prompt": "In Kangasala, an official language is",
+      "answer": " Finnish",
+      "relation": "P37",
+      "prior_index": 1940
+    },
+    {
+      "subject": "Netherlands Antilles",
+      "prompt": "The official language of Netherlands Antilles is",
+      "answer": " Dutch",
+      "relation": "P37",
+      "prior_index": 1942
+    },
+    {
+      "subject": "Guatemala",
+      "prompt": "The official language of Guatemala is",
+      "answer": " Spanish",
+      "relation": "P37",
+      "prior_index": 1968
+    },
+    {
+      "subject": "Kenya",
+      "prompt": "The official language of Kenya is",
+      "answer": " English",
+      "relation": "P37",
+      "prior_index": 1970
+    },
+    {
+      "subject": "Suriname",
+      "prompt": "The official language of Suriname is",
+      "answer": " Dutch",
+      "relation": "P37",
+      "prior_index": 1977
+    },
+    {
+      "subject": "South Dakota",
+      "prompt": "In South Dakota, the language spoken is",
+      "answer": " English",
+      "relation": "P37",
+      "prior_index": 1985
+    },
+    {
+      "subject": "Mendrisio",
+      "prompt": "In Mendrisio, the language spoken is",
+      "answer": " Italian",
+      "relation": "P37",
+      "prior_index": 1986
+    },
+    {
+      "subject": "Mexico",
+      "prompt": "The official language of Mexico is",
+      "answer": " Spanish",
+      "relation": "P37",
+      "prior_index": 1987
+    },
+    {
+      "subject": "Tamil Nadu",
+      "prompt": "In Tamil Nadu, the language spoken is",
+      "answer": " Tamil",
+      "relation": "P37",
+      "prior_index": 1992
+    },
+    {
+      "subject": "Biberach district",
+      "prompt": "Biberach district is located in the country of",
+      "answer": " Germany",
+      "relation": "P17",
+      "prior_index": 2002
+    },
+    {
+      "subject": "Jemappes",
+      "prompt": "Jemappes is located in the country of",
+      "answer": " Belgium",
+      "relation": "P17",
+      "prior_index": 2043
+    },
+    {
+      "subject": "Cuban convertible peso",
+      "prompt": "Cuban convertible peso is located in the country of",
+      "answer": " Cuba",
+      "relation": "P17",
+      "prior_index": 2058
+    },
+    {
+      "subject": "Bhinmal",
+      "prompt": "Bhinmal is located in the country of",
+      "answer": " India",
+      "relation": "P17",
+      "prior_index": 2069
+    },
+    {
+      "subject": "Lower Assam",
+      "prompt": "Lower Assam is located in the country of",
+      "answer": " India",
+      "relation": "P17",
+      "prior_index": 2097
+    },
+    {
+      "subject": "Gmina Pokrzywnica",
+      "prompt": "Gmina Pokrzywnica is located in the country of",
+      "answer": " Poland",
+      "relation": "P17",
+      "prior_index": 2105
+    },
+    {
+      "subject": "Sabratha",
+      "prompt": "Sabratha is located in the country of",
+      "answer": " Libya",
+      "relation": "P17",
+      "prior_index": 2114
+    },
+    {
+      "subject": "Oder-Spree District",
+      "prompt": "Oder-Spree District is located in the country of",
+      "answer": " Germany",
+      "relation": "P17",
+      "prior_index": 2137
+    },
+    {
+      "subject": "Fluminense F.C.",
+      "prompt": "Fluminense F.C. is located in the country of",
+      "answer": " Brazil",
+      "relation": "P17",
+      "prior_index": 2149
+    },
+    {
+      "subject": "Naumburg (Saale)",
+      "prompt": "Naumburg (Saale) is located in the country of",
+      "answer": " Germany",
+      "relation": "P17",
+      "prior_index": 2151
+    },
+    {
+      "subject": "Hispaniola",
+      "prompt": "Hispaniola is located in the country of",
+      "answer": " Haiti",
+      "relation": "P17",
+      "prior_index": 2174
+    },
+    {
+      "subject": "Aucanquilcha",
+      "prompt": "Aucanquilcha is located in the country of",
+      "answer": " Chile",
+      "relation": "P17",
+      "prior_index": 2178
+    },
+    {
+      "subject": "Lake Timiskaming",
+      "prompt": "Lake Timiskaming is located in the country of",
+      "answer": " Canada",
+      "relation": "P17",
+      "prior_index": 2190
+    },
+    {
+      "subject": "Sadr City",
+      "prompt": "Sadr City is located in the country of",
+      "answer": " Iraq",
+      "relation": "P17",
+      "prior_index": 2196
+    },
+    {
+      "subject": "Nizampatnam",
+      "prompt": "Nizampatnam is located in the country of",
+      "answer": " India",
+      "relation": "P17",
+      "prior_index": 2221
+    },
+    {
+      "subject": "Gavork-e Nalin Rural District",
+      "prompt": "Gavork-e Nalin Rural District is located in the country of",
+      "answer": " Iran",
+      "relation": "P17",
+      "prior_index": 2225
+    },
+    {
+      "subject": "Landskrona BoIS",
+      "prompt": "Landskrona BoIS is located in the country of",
+      "answer": " Sweden",
+      "relation": "P17",
+      "prior_index": 2242
+    },
+    {
+      "subject": "Robert Grosvenor, 1st Baron Ebury",
+      "prompt": "Robert Grosvenor, 1st Baron Ebury worked in the city of",
+      "answer": " London",
+      "relation": "P937",
+      "prior_index": 2523
+    },
+    {
+      "subject": "Edward Shortt",
+      "prompt": "Edward Shortt worked in the city of",
+      "answer": " London",
+      "relation": "P937",
+      "prior_index": 2571
+    },
+    {
+      "subject": "Johann Friedrich Reichardt",
+      "prompt": "Johann Friedrich Reichardt worked in the city of",
+      "answer": " Berlin",
+      "relation": "P937",
+      "prior_index": 2592
+    },
+    {
+      "subject": "Gyles Brandreth",
+      "prompt": "Gyles Brandreth worked in the city of",
+      "answer": " London",
+      "relation": "P937",
+      "prior_index": 2645
+    },
+    {
+      "subject": "Gustave Paul Cluseret",
+      "prompt": "Gustave Paul Cluseret worked in the city of",
+      "answer": " Paris",
+      "relation": "P937",
+      "prior_index": 2684
+    },
+    {
+      "subject": "Cedric Drewe",
+      "prompt": "Cedric Drewe worked in the city of",
+      "answer": " London",
+      "relation": "P937",
+      "prior_index": 2730
+    },
+    {
+      "subject": "Jack Wild",
+      "prompt": "Jack Wild's profession is an",
+      "answer": " actor",
+      "relation": "P106",
+      "prior_index": 2805
+    },
+    {
+      "subject": "Cotton Mather",
+      "prompt": "Cotton Mather died in the city of",
+      "answer": " Boston",
+      "relation": "P20",
+      "prior_index": 3218
+    },
+    {
+      "subject": "Arrested Development",
+      "prompt": "Arrested Development is to debut on",
+      "answer": " Netflix",
+      "relation": "P449",
+      "prior_index": 3421
+    },
+    {
+      "subject": "Kraft Suspense Theatre",
+      "prompt": "Kraft Suspense Theatre was originally aired on",
+      "answer": " NBC",
+      "relation": "P449",
+      "prior_index": 3473
+    },
+    {
+      "subject": "The Dinah Shore Chevy Show",
+      "prompt": "The Dinah Shore Chevy Show premiered on",
+      "answer": " NBC",
+      "relation": "P449",
+      "prior_index": 3493
+    },
+    {
+      "subject": "George Clymer",
+      "prompt": "George Clymer was native to",
+      "answer": " Philadelphia",
+      "relation": "P19",
+      "prior_index": 3511
+    },
+    {
+      "subject": "Ken Okuyama",
+      "prompt": "Ken Okuyama, who holds a citizenship from",
+      "answer": " Japan",
+      "relation": "P27",
+      "prior_index": 296
+    },
+    {
+      "subject": "Vincenzo Santopadre",
+      "prompt": "Vincenzo Santopadre is a citizen of",
+      "answer": " Italy",
+      "relation": "P27",
+      "prior_index": 332
+    },
+    {
+      "subject": "Shigeaki Ikeda",
+      "prompt": "Shigeaki Ikeda, a citizen of",
+      "answer": " Japan",
+      "relation": "P27",
+      "prior_index": 335
+    },
+    {
+      "subject": "Kishore Mahbubani",
+      "prompt": "Kishore Mahbubani, who holds a citizenship from",
+      "answer": " Singapore",
+      "relation": "P27",
+      "prior_index": 336
+    },
+    {
+      "subject": "Albert Mathiez",
+      "prompt": "Albert Mathiez, who has a citizenship from",
+      "answer": " France",
+      "relation": "P27",
+      "prior_index": 345
+    },
+    {
+      "subject": "Afewerk Tekle",
+      "prompt": "Afewerk Tekle, who is a citizen of",
+      "answer": " Ethiopia",
+      "relation": "P27",
+      "prior_index": 364
+    },
+    {
+      "subject": "Konosuke Matsushita",
+      "prompt": "Konosuke Matsushita, who holds a citizenship from",
+      "answer": " Japan",
+      "relation": "P27",
+      "prior_index": 365
+    },
+    {
+      "subject": "Prince Oscar Bernadotte",
+      "prompt": "Prince Oscar Bernadotte, who holds a citizenship from",
+      "answer": " Sweden",
+      "relation": "P27",
+      "prior_index": 368
+    },
+    {
+      "subject": "Auguste Forel",
+      "prompt": "Auguste Forel, who is a citizen of",
+      "answer": " Switzerland",
+      "relation": "P27",
+      "prior_index": 380
+    },
+    {
+      "subject": "Dimitrie Sturdza",
+      "prompt": "Dimitrie Sturdza, who has a citizenship from",
+      "answer": " Romania",
+      "relation": "P27",
+      "prior_index": 427
+    },
+    {
+      "subject": "Liis Lemsalu",
+      "prompt": "Liis Lemsalu, who is a citizen of",
+      "answer": " Estonia",
+      "relation": "P27",
+      "prior_index": 486
+    },
+    {
+      "subject": "Annick Alane",
+      "prompt": "The mother tongue of Annick Alane is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1003
+    },
+    {
+      "subject": "Dominique Zardi",
+      "prompt": "The mother tongue of Dominique Zardi is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1011
+    },
+    {
+      "subject": "Jean-Louis Curtis",
+      "prompt": "The native language of Jean-Louis Curtis is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1042
+    },
+    {
+      "subject": "Antoine Bourdelle",
+      "prompt": "Antoine Bourdelle is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1044
+    },
+    {
+      "subject": "Bernard Giraudeau",
+      "prompt": "Bernard Giraudeau is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1053
+    },
+    {
+      "subject": "Anne Fontaine",
+      "prompt": "Anne Fontaine is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1086
+    },
+    {
+      "subject": "Sergey Aksyonov",
+      "prompt": "Sergey Aksyonov is a native speaker of",
+      "answer": " Russian",
+      "relation": "P103",
+      "prior_index": 1097
+    },
+    {
+      "subject": "Paule Andral",
+      "prompt": "The native language of Paule Andral is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1099
+    },
+    {
+      "subject": "Pierre Blanchar",
+      "prompt": "The mother tongue of Pierre Blanchar is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1101
+    },
+    {
+      "subject": "Pino Caruso",
+      "prompt": "The mother tongue of Pino Caruso is",
+      "answer": " Italian",
+      "relation": "P103",
+      "prior_index": 1102
+    },
+    {
+      "subject": "Achille Varzi",
+      "prompt": "The mother tongue of Achille Varzi is",
+      "answer": " Italian",
+      "relation": "P103",
+      "prior_index": 1103
+    },
+    {
+      "subject": "Jonathan Littell",
+      "prompt": "The mother tongue of Jonathan Littell is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1110
+    },
+    {
+      "subject": "Viacheslav Belavkin",
+      "prompt": "The mother tongue of Viacheslav Belavkin is",
+      "answer": " Russian",
+      "relation": "P103",
+      "prior_index": 1114
+    },
+    {
+      "subject": "Jules Berry",
+      "prompt": "Jules Berry is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1128
+    },
+    {
+      "subject": "Anna Kournikova",
+      "prompt": "The mother tongue of Anna Kournikova is",
+      "answer": " Russian",
+      "relation": "P103",
+      "prior_index": 1139
+    },
+    {
+      "subject": "Michel Sardou",
+      "prompt": "Michel Sardou is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1174
+    },
+    {
+      "subject": "Claude Rich",
+      "prompt": "The native language of Claude Rich is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1175
+    },
+    {
+      "subject": "Pascal Gentil",
+      "prompt": "The mother tongue of Pascal Gentil is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1178
+    },
+    {
+      "subject": "Emmanuel Macron",
+      "prompt": "Emmanuel Macron is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1179
+    },
+    {
+      "subject": "Catherine Rouvel",
+      "prompt": "The native language of Catherine Rouvel is",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1183
+    },
+    {
+      "subject": "Vladimir Mayakovsky",
+      "prompt": "Vladimir Mayakovsky is a native speaker of",
+      "answer": " Russian",
+      "relation": "P103",
+      "prior_index": 1207
+    },
+    {
+      "subject": "Leonard Knijff",
+      "prompt": "The native language of Leonard Knijff is",
+      "answer": " Dutch",
+      "relation": "P103",
+      "prior_index": 1214
+    },
+    {
+      "subject": "Gilles Quispel",
+      "prompt": "Gilles Quispel is a native speaker of",
+      "answer": " Dutch",
+      "relation": "P103",
+      "prior_index": 1243
+    },
+    {
+      "subject": "Jean-Pierre Marielle",
+      "prompt": "Jean-Pierre Marielle is a native speaker of",
+      "answer": " French",
+      "relation": "P103",
+      "prior_index": 1244
+    },
+    {
+      "subject": "Honda VFR800",
+      "prompt": "Honda VFR800, produced by",
+      "answer": " Honda",
+      "relation": "P176",
+      "prior_index": 1286
+    },
+    {
+      "subject": "Volvo S70",
+      "prompt": "Volvo S70 is developed by",
+      "answer": " Volvo",
+      "relation": "P176",
+      "prior_index": 1334
+    },
+    {
+      "subject": "Honda Pilot",
+      "prompt": "Honda Pilot, produced by",
+      "answer": " Honda",
+      "relation": "P176",
+      "prior_index": 1349
+    },
+    {
+      "subject": "Intel MCS-48",
+      "prompt": "Intel MCS-48, produced by",
+      "answer": " Intel",
+      "relation": "P176",
+      "prior_index": 1381
+    },
+    {
+      "subject": "Apple III",
+      "prompt": "Apple III is created by",
+      "answer": " Apple",
+      "relation": "P176",
+      "prior_index": 1387
+    },
+    {
+      "subject": "Toyota Land Cruiser 40 series",
+      "prompt": "Toyota Land Cruiser 40 series is developed by",
+      "answer": " Toyota",
+      "relation": "P176",
+      "prior_index": 1389
+    },
+    {
+      "subject": "Honda Brio",
+      "prompt": "Honda Brio, developed by",
+      "answer": " Honda",
+      "relation": "P176",
+      "prior_index": 1391
+    },
+    {
+      "subject": "iPod Touch",
+      "prompt": "iPod Touch is produced by",
+      "answer": " Apple",
+      "relation": "P176",
+      "prior_index": 1414
+    },
+    {
+      "subject": "Apple II",
+      "prompt": "Apple II is developed by",
+      "answer": " Apple",
+      "relation": "P176",
+      "prior_index": 1417
+    },
+    {
+      "subject": "Sony SLT camera",
+      "prompt": "Sony SLT camera is developed by",
+      "answer": " Sony",
+      "relation": "P176",
+      "prior_index": 1438
+    },
+    {
+      "subject": "Triumph TR8",
+      "prompt": "Triumph TR8, produced by",
+      "answer": " Triumph",
+      "relation": "P176",
+      "prior_index": 1455
+    },
+    {
+      "subject": "BMW M50",
+      "prompt": "BMW M50 is a product of",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1461
+    },
+    {
+      "subject": "Fiat Bravo",
+      "prompt": "Fiat Bravo is developed by",
+      "answer": " Fiat",
+      "relation": "P176",
+      "prior_index": 1465
+    },
+    {
+      "subject": "Nintendo DS Lite",
+      "prompt": "Nintendo DS Lite, created by",
+      "answer": " Nintendo",
+      "relation": "P176",
+      "prior_index": 1468
+    },
+    {
+      "subject": "BMW M1",
+      "prompt": "BMW M1 is developed by",
+      "answer": " BMW",
+      "relation": "P176",
+      "prior_index": 1469
+    },
+    {
+      "subject": "IBM 5120",
+      "prompt": "IBM 5120 is created by",
+      "answer": " IBM",
+      "relation": "P176",
+      "prior_index": 1481
+    },
+    {
+      "subject": "Suzuki Cultus Crescent",
+      "prompt": "Suzuki Cultus Crescent, produced by",
+      "answer": " Suzuki",
+      "relation": "P176",
+      "prior_index": 1487
+    },
+    {
+      "subject": "Nokia Lumia 630",
+      "prompt": "Nokia Lumia 630 is produced by",
+      "answer": " Nokia",
+      "relation": "P176",
+      "prior_index": 1490
+    },
+    {
+      "subject": "Nebraska",
+      "prompt": "In Nebraska, the language spoken is",
+      "answer": " English",
+      "relation": "P37",
+      "prior_index": 1801
+    },
+    {
+      "subject": "Quebec City",
+      "prompt": "In Quebec City, an official language is",
+      "answer": " French",
+      "relation": "P37",
+      "prior_index": 1813
+    },
+    {
+      "subject": "Grand Duchy of Moscow",
+      "prompt": "In Grand Duchy of Moscow, an official language is",
+      "answer": " Russian",
+      "relation": "P37",
+      "prior_index": 1814
+    },
+    {
+      "subject": "Macau",
+      "prompt": "In Macau, an official language is",
+      "answer": " Portuguese",
+      "relation": "P37",
+      "prior_index": 1866
+    },
+    {
+      "subject": "Canton of Geneva",
+      "prompt": "In Canton of Geneva, the language spoken is",
+      "answer": " French",
+      "relation": "P37",
+      "prior_index": 1932
+    },
+    {
+      "subject": "International Organization for Standardization",
+      "prompt": "In International Organization for Standardization, the language spoken is",
+      "answer": " English",
+      "relation": "P37",
+      "prior_index": 1933
+    },
+    {
+      "subject": "Russian Empire",
+      "prompt": "The official language of Russian Empire is",
+      "answer": " Russian",
+      "relation": "P37",
+      "prior_index": 1939
+    },
+    {
+      "subject": "Snezhinsk",
+      "prompt": "In Snezhinsk, the language spoken is",
+      "answer": " Russian",
+      "relation": "P37",
+      "prior_index": 1948
+    },
+    {
+      "subject": "East Kalimantan",
+      "prompt": "In East Kalimantan, an official language is",
+      "answer": " Indonesian",
+      "relation": "P37",
+      "prior_index": 1988
+    },
+    {
+      "subject": "Dziemiany",
+      "prompt": "Dziemiany is located in the country of",
+      "answer": " Poland",
+      "relation": "P17",
+      "prior_index": 2038
+    },
+    {
+      "subject": "Noyon",
+      "prompt": "Noyon is located in the country of",
+      "answer": " France",
+      "relation": "P17",
+      "prior_index": 2153
+    },
+    {
+      "subject": "Palladam",
+      "prompt": "Palladam is located in the country of",
+      "answer": " India",
+      "relation": "P17",
+      "prior_index": 2233
+    },
+    {
+      "subject": "Salvador Puig Antich",
+      "prompt": "Salvador Puig Antich was born in",
+      "answer": " Barcelona",
+      "relation": "P19",
+      "prior_index": 3577
+    },
+    {
+      "subject": "Georges Rouault",
+      "prompt": "Georges Rouault was born in",
+      "answer": " Paris",
+      "relation": "P19",
+      "prior_index": 3614
+    }
+  ],
+  "nfit": 229,
+  "pairs": [
+    [
+      288,
+      290
+    ],
+    [
+      236,
+      237
+    ],
+    [
+      292,
+      293
+    ],
+    [
+      259,
+      260
+    ],
+    [
+      256,
+      260
+    ],
+    [
+      235,
+      236
+    ],
+    [
+      251,
+      252
+    ],
+    [
+      243,
+      246
+    ],
+    [
+      295,
+      294
+    ],
+    [
+      241,
+      246
+    ],
+    [
+      254,
+      255
+    ],
+    [
+      262,
+      263
+    ],
+    [
+      247,
+      249
+    ],
+    [
+      239,
+      229
+    ],
+    [
+      268,
+      269
+    ],
+    [
+      271,
+      273
+    ],
+    [
+      231,
+      232
+    ],
+    [
+      276,
+      277
+    ],
+    [
+      250,
+      251
+    ],
+    [
+      274,
+      275
+    ],
+    [
+      273,
+      274
+    ],
+    [
+      294,
+      295
+    ],
+    [
+      286,
+      287
+    ],
+    [
+      248,
+      249
+    ],
+    [
+      291,
+      292
+    ],
+    [
+      279,
+      280
+    ],
+    [
+      285,
+      286
+    ],
+    [
+      252,
+      253
+    ],
+    [
+      277,
+      278
+    ],
+    [
+      293,
+      291
+    ],
+    [
+      255,
+      260
+    ],
+    [
+      265,
+      266
+    ],
+    [
+      245,
+      246
+    ],
+    [
+      233,
+      234
+    ],
+    [
+      230,
+      231
+    ],
+    [
+      263,
+      246
+    ],
+    [
+      280,
+      281
+    ],
+    [
+      270,
+      271
+    ],
+    [
+      264,
+      265
+    ],
+    [
+      234,
+      235
+    ],
+    [
+      253,
+      254
+    ],
+    [
+      240,
+      246
+    ],
+    [
+      249,
+      251
+    ],
+    [
+      289,
+      290
+    ],
+    [
+      282,
+      283
+    ],
+    [
+      272,
+      273
+    ],
+    [
+      261,
+      263
+    ],
+    [
+      246,
+      247
+    ],
+    [
+      267,
+      268
+    ],
+    [
+      232,
+      233
+    ],
+    [
+      257,
+      260
+    ],
+    [
+      287,
+      288
+    ],
+    [
+      260,
+      261
+    ],
+    [
+      278,
+      279
+    ],
+    [
+      266,
+      267
+    ],
+    [
+      244,
+      246
+    ],
+    [
+      275,
+      276
+    ],
+    [
+      242,
+      246
+    ],
+    [
+      237,
+      238
+    ],
+    [
+      229,
+      230
+    ],
+    [
+      290,
+      282
+    ],
+    [
+      283,
+      284
+    ],
+    [
+      281,
+      264
+    ],
+    [
+      238,
+      239
+    ],
+    [
+      269,
+      270
+    ],
+    [
+      258,
+      260
+    ],
+    [
+      284,
+      285
+    ]
+  ]
+}

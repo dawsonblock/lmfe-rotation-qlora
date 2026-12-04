@@ -1,0 +1,1 @@
+{"gpu": "Tesla T4", "frozen": true, "models": {"recipient": ["Qwen/Qwen2.5-1.5B", "8faed761d45a263340a0528343f099c05c9a4323"], "donor": ["Qwen/Qwen2.5-7B", "d149729398750b98c0af14eb82c78cfe92750796"]}, "packages": {"numpy": "2.4.6", "torch": "2.14.1+cu130", "transformers": "5.24.0", "bitsandbytes": "0.50.2", "scipy": "1.16.3"}}

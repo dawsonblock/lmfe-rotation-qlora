@@ -1,0 +1,2570 @@
+{
+  "n": 256,
+  "counts": {
+    "1": 31,
+    "8": 59,
+    "32": 75
+  },
+  "predictions": [
+    {
+      "subject": "Athanasia Tsoumeleka",
+      "reference": "Greece",
+      "completion": " Greece, is a 20-year-old student at the University of Athens. She is a member of the Greek Parliament and a member of the Greek Socialist Party",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Rio Natsuki",
+      "reference": "Tokyo",
+      "completion": " Japan. She is a 2019 graduate of the University of California, Berkeley, where she studied mathematics and computer science. She is currently a post",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Georgios Papanikolaou",
+      "reference": "Greece",
+      "completion": " Greece, is a renowned mathematician. He has published 100 papers since 1960. If he published 10 papers in the",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Grand-Saconnex",
+      "reference": "French",
+      "completion": " French, but the town is also home to a large Italian population. The town is also home to a large Italian population. The town is also home to a",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Auguste Chevalier",
+      "reference": "French",
+      "completion": " of the people, and the people speak to him. He is a man of the people, and the people are his friends. He is a man of the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Cape Burks",
+      "reference": "Antarctica",
+      "completion": " the 1970s, was a small town in the heart of the Cape Fear River Valley. It was a place where people lived, worked,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kangasniemi",
+      "reference": "Finnish",
+      "completion": " Finnish, but the majority of the population also speaks Swedish. The official language of the municipality is Finnish, but the majority of the population also speaks Swedish. The",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ilmajoki",
+      "reference": "Finnish",
+      "completion": " the importance of the forest. The forest is divided into 100 equal-sized plots, each plot is either a pine plot or a birch plot.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Porvoo",
+      "reference": "Swedish",
+      "completion": " the importance of the environment and the need to protect it. They are committed to reducing their carbon footprint and promoting sustainable practices. They have implemented a recycling program and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "William Henry Harrison",
+      "reference": "English",
+      "completion": " ____\nA. English\nB. French\nC. Spanish\nD. German\nAnswer:\nA\n\nThe main reason for the difference in the number of",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Seven Servants",
+      "reference": "Germany",
+      "completion": " 1999, is a collection of 12 songs that are designed to help us understand the nature of God’s love for us. The songs",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Cadillac ATS",
+      "reference": "Cadillac",
+      "completion": " General Motors, is a mid-size luxury car manufactured by Cadillac. The ATS was introduced in 2009 as a 2010 model and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Clement I",
+      "reference": "Rome",
+      "completion": " the end of the 1st century. He was a bishop of Rome, and he was the first bishop to be martyred. He was martyred in",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Samuel Schmid",
+      "reference": "Bern",
+      "completion": " New York. He was a 25-year-old man. He was a good student and he was a good worker. He was a good person. He",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Nur Muhammad Taraki",
+      "reference": "Kabul",
+      "completion": " 1979. He was the first president of the People's Democratic Republic of Afghanistan. He was born in 1928 in the village",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Manuel Valls",
+      "reference": "Spanish",
+      "completion": " French. He was born in the town of Saint-Quentin-en-Yvelines, in the north of France. He is the son of a teacher and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Dodge Ram",
+      "reference": "Dodge",
+      "completion": " which company?\nA. Ford\nB. General Motors\nC. Chrysler\nD. Toyota\nAnswer:\nC\n\nWhich of the following is NOT a characteristic",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Go Hyeon-jeong",
+      "reference": "Korean",
+      "completion": " ____.\nA. Korean\nB. Chinese\nC. English\nD. Japanese\nAnswer:\nA\n\nThe main reason for the formation of the 'three",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Apple IIe Card",
+      "reference": "Apple",
+      "completion": " Apple Computer, Inc. and is a card that is used to connect the Apple IIe to a printer. The Apple IIe Card is a card that is",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Sunday NFL Countdown",
+      "reference": "ESPN",
+      "completion": " Thursday, September 10 at 8:00 p.m. ET on ESPN. The countdown will feature a look at the 2019",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "George Curzon, 1st Marquess Curzon of Kedleston",
+      "reference": "London",
+      "completion": " the British Foreign Office from 1899 to 1920. He was a member of the Conservative Party and served as the British Ambassador to",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Romain Rolland",
+      "reference": "Paris",
+      "completion": " Paris, France. He was born in 1866 and died in 1944. If Romain Rolland was 78 years",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Codename Coq Rouge",
+      "reference": "thriller",
+      "completion": " a series of operations on a sequence of numbers. Initially, the sequence is filled with the first 100 positive integers. The operations are as follows:\n\n",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Rich Kids",
+      "reference": "London",
+      "completion": " the 1990s as a series of television commercials for the luxury brand Louis Vuitton. The series featured a young man named Louis Vuit",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Valencian Community",
+      "reference": "Catalan",
+      "completion": " as the official language of the Community. The Valencian Community is the only one in Spain where the official language is not Spanish, but Valencian.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Grazia",
+      "reference": "France",
+      "completion": " Italy, is a 2016 Italian drama film directed by Paolo Sorrentino. It stars Monica Bellucci, Giancarlo Giannini,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "U2",
+      "reference": "Ireland",
+      "completion": " 1997 by the band's frontman Bono and his wife Ali Hewson. The album was recorded in Los Angeles, California, and was",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Grupo Globo",
+      "reference": "Brazil",
+      "completion": " 1951, is the largest television network in the world. It is owned by the Brazilian company Globo S.A. and is headquartered in São",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Joe Lofthouse",
+      "reference": "Blackburn",
+      "completion": " the United States and has been a professional golfer for over 20 years. He has played in the PGA Tour, the Champions Tour, and the Web",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Selim Bouadla",
+      "reference": "midfielder",
+      "completion": " a midfielder. He is a French professional footballer who plays for French club AS Saint-Étienne and the French national team. He is a member of",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Sirusho",
+      "reference": "Armenia",
+      "completion": " the country of A, is planning to visit the country of B. The country of B has a visa requirement for citizens of country A. Sirusho has",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "BMW N52",
+      "reference": "BMW",
+      "completion": " the German company BMW, is a 4-cylinder, 2.0-liter, 16-valve, 16V, 16",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Peter Mayle",
+      "reference": "English",
+      "completion": " his book, A Short History of Nearly Everything, that the first human to ever walk on the moon was a man named Neil Armstrong. He was the first person",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ivoryline",
+      "reference": "Tyler",
+      "completion": " 1999, is a leading provider of high-quality, affordable, and innovative products for the home and garden. The company’s products are sold in",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "George Dance the Younger",
+      "reference": "English",
+      "completion": " a mixture of the classical and the vernacular. The classical language is used for the formal parts of the poem, such as the opening and closing stanzas",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ali-Akbar Shahnazi",
+      "reference": "Tehran",
+      "completion": " Iran, but he has lived in the United States for over 20 years. He is a graduate of the University of California, Berkeley, where he studied",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Maria Callas",
+      "reference": "opera",
+      "completion": " in the 1960s. (Photo: Getty Images)\n\nThe 1960s were a decade of great change in the world of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Daniel D. Tompkins",
+      "reference": "politician",
+      "completion": " a 1999 American documentary film directed by Michael Moore. The film is about the 18th-century American politician Daniel Tompkins, who",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "The Bays",
+      "reference": "jazz",
+      "completion": " a crucial role in the life of the city of San Francisco. It is the largest estuary in the San Francisco Bay Area, and the largest estuary in",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Necromance",
+      "reference": "Germany",
+      "completion": " the Greek words necro (meaning dead) and manteia (meaning divination), is a form of divination that involves the use of the dead.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sarnia",
+      "reference": "Canada",
+      "completion": " the south of Ontario, Canada. It is the largest city in the region of Ontario, and is the largest city in the province of Ontario. It is also",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Pietro Ferrero",
+      "reference": "Italy",
+      "completion": " a tragic accident on 12th December 1993. He was 45 years old. He was a very successful businessman and a very",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kurt Waldheim",
+      "reference": "Austria",
+      "completion": " Austria, was elected as the 60th Secretary-General of the United Nations on 15 December 1972. He was the first non",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Augustin-Jean Fresnel",
+      "reference": "physicist",
+      "completion": " a professor at the Ecole Polytechnique in Paris. He is a member of the French Academy of Sciences and the Royal Society of London. He is also",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Good Heart",
+      "reference": "Iceland",
+      "completion": " the 1947 film directed by John Ford, is a story about a man who is a farmer and a doctor. He is a man who is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Charles Cowper",
+      "reference": "London",
+      "completion": " a tragic accident in 1800. He was a renowned British poet and author, known for his works such as \"The Task\" and \"The",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Johnny Carson Show",
+      "reference": "CBS",
+      "completion": " NBC on September 24, 1966, and was the first prime-time talk show to air in color. The show was hosted by Johnny",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Beles River",
+      "reference": "Ethiopia",
+      "completion": " the northern part of the province of Krasnoyarsk Krai, Russia. It is a tributary of the river Krasnoyars",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ginette Leclerc",
+      "reference": "French",
+      "completion": " French. She is a native of Quebec, Canada. She has a degree in French and English from the University of Montreal. She has been a teacher for ",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Rolls-Royce Phantom",
+      "reference": "BMW",
+      "completion": " Rolls-Royce Motor Cars, a division of Rolls-Royce plc, a British multinational automotive company. The company is headquartered in Goodwood, West Sussex",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Nicholas Fairbairn",
+      "reference": "London",
+      "completion": " Edinburgh, Scotland, and was a member of the Scottish Parliament. He was a member of the Scottish National Party (SNP) and was elected to the Scottish",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Bliesgau",
+      "reference": "Germany",
+      "completion": " the south of the state of Baden-Württemberg, is a region of the Black Forest. It is a popular tourist destination, especially for its",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "James Joyce",
+      "reference": "Paris",
+      "completion": " the publishing house of the Irish Literary Theatre in 1904. He was soon to be fired for his radical views. He was fired for his radical",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ring 2",
+      "reference": "Japan",
+      "completion": " the 1960s and 1970s. It was a very popular ring in the 1960s and 1",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "This Town Needs Guns",
+      "reference": "Oxford",
+      "completion": " 1999 by the late John H. Hodge, Jr. and his wife, Mary Hodge, is a non-profit organization dedicated to the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Circuito da Boavista",
+      "reference": "Portugal",
+      "completion": " the heart of the city, is a 1.5 km long circuit that is open to the public. The circuit is a great place to enjoy a ride",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ti amo",
+      "reference": "Italy",
+      "completion": " 2009, is a non-profit organization that aims to promote the development of the arts in the community of San Antonio de los Baños, Cuba",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Juan Lavalle",
+      "reference": "Argentina",
+      "completion": " Argentina. He is a member of the Argentine Senate and a member of the Argentine Senate Committee on Foreign Affairs. He is a member of the Argentine Senate Committee on",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Herb Carnegie",
+      "reference": "Toronto",
+      "completion": " 1890 in the small town of St. Johnsbury, Vermont. He was the son of a farmer and a schoolteacher. He attended",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Uganda",
+      "reference": "English",
+      "completion": " of the country to be English. However, the country has a large population of people who speak Luganda, a language that is closely related to the language of",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Robert Esche",
+      "reference": "goaltender",
+      "completion": " of quarterback for the University of Michigan football team, is a 6-foot-3, 215-pounder. He is a senior at the University",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kaveri River",
+      "reference": "Asia",
+      "completion": " India. It is the second longest river in India. It is also the second longest river in Asia. It is the second longest river in the world after the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Zelimkhan Yandarbiyev",
+      "reference": "Russian",
+      "completion": " ____\nA. Russian\nB. Kazakh\nC. Uzbek\nD. Kyrgyz\nAnswer:\nB\n\nWhich of the following statements about the relationship",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Juhayman al-Otaybi",
+      "reference": "Mecca",
+      "completion": " the age of 60 on 15 January 2012. He was the leader of the Muslim Brotherhood in Saudi Arabia and the founder of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Bill Fontana",
+      "reference": "Cleveland",
+      "completion": " the United States, but he was born in Italy. He was a painter, sculptor, and printmaker. He was born in 1924",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Panagiotis Kone",
+      "reference": "midfielder",
+      "completion": " a midfielder for the Greek national team. He is the son of former Greek international footballer Panagiotis Kone. He is currently playing for the Greek",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ludvig Mylius-Erichsen",
+      "reference": "Greenland",
+      "completion": " 1899. If he was born in 1820, how old was he when he died? To determine how old Ludvig My",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Cake",
+      "reference": "Sacramento",
+      "completion": " 2012 by a group of friends who wanted to create a platform that would allow people to share their favorite recipes with others. The platform was designed",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kelly Hrudey",
+      "reference": "goaltender",
+      "completion": " 2016 Canadian Olympian, is a Canadian figure skater. She is a four-time World Junior champion, a two-time World Junior bronze medal",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Suzuki GSV-R",
+      "reference": "Suzuki",
+      "completion": " Suzuki Motor Corporation, is a 125cc motorcycle manufactured by Suzuki. It was first produced in 1999 and is the first motorcycle in",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ville Haapasalo",
+      "reference": "Russian",
+      "completion": " Finnish and a native speaker of English. He has been teaching English for over 20 years. He has taught in Finland, the United States, and Canada",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "High Valley",
+      "reference": "Canada",
+      "completion": " 1999 to 2003 a major record label in the United States. It was founded by the former executives of the bankrupt Atlantic Records",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Andorra",
+      "reference": "Catalan",
+      "completion": " ____.\nA. French\nB. Spanish\nC. Catalan\nD. Italian\nAnswer:\nC\n\nThe main reason for the formation of the 's",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ralph Guglielmi",
+      "reference": "quarterback",
+      "completion": " a midfielder for the club. He is a member of the Italian national team. He is the son of former Italian international footballer Giuseppe Gugliel",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Shantideva",
+      "reference": "Sanskrit",
+      "completion": " ____.\nA. Sanskrit\nB. Tibetan\nC. Chinese\nD. Pali\nAnswer:\nC\n\nThe main reason for the formation of the",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "John Coleridge, 1st Baron Coleridge",
+      "reference": "London",
+      "completion": " the British Parliament as a Member of Parliament (MP) from 1806 to 1812. He was a member of the Whig",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Marie NDiaye",
+      "reference": "French",
+      "completion": " French, but she has written in many languages, including English, Spanish, and Arabic. She has also translated works from French into English and Spanish. Her work",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Model M keyboard",
+      "reference": "IBM",
+      "completion": " ____.\nA. Microsoft\nB. Lenovo\nC. Apple\nD. Dell\nAnswer:\nD\n\nThe main reason for the failure of the Xinh",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Byzantine Empire",
+      "reference": "Latin",
+      "completion": " a language that is used by the government of the Byzantine Empire. The official language of the Byzantine Empire was Greek. The language was used in the administration",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Frank Hsieh",
+      "reference": "Taiwan",
+      "completion": " Taiwan, was born in the United States. He is a citizen of the United States. He is a citizen of Taiwan. He is a citizen of the United",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Suzuki Swift",
+      "reference": "Suzuki",
+      "completion": " Suzuki Motor Corporation, a Japanese automobile manufacturer. The Swift is a compact car, and is the first model in the Swift series. The Swift was first introduced in",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Albert I, Duke of Bavaria",
+      "reference": "Munich",
+      "completion": " 1785 in Munich, Bavaria, Germany. He was the son of Duke Ludwig I of Bavaria and his wife, Princess Maria Ludov",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Cape Williams",
+      "reference": "Antarctica",
+      "completion": " Africa. It is located in the southern hemisphere. Cape Williams is a part of the country of South Africa. Cape Williams is located in the country of South Africa",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sara Coleridge",
+      "reference": "English",
+      "completion": " the House of Commons, was born in 1757. She was the daughter of the poet Samuel Taylor Coleridge and the sister of the poet",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jonas Steur",
+      "reference": "trance",
+      "completion": " the role of a young man who is a victim of a car accident. He is in a coma and is being treated at a hospital. The hospital is run",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Roman Catholic Archdiocese of Lucca",
+      "reference": "Italy",
+      "completion": " Italy. The Catholic Church in Italy is the largest church in the country. The Catholic Church in Italy is the largest church in the country. The Catholic Church in",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Semyon Vorontsov",
+      "reference": "Moscow",
+      "completion": " the city of Krasnodar, Russia. He graduated from the Moscow State University in 1995 with a degree in mathematics. He then worked",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Menno ter Braak",
+      "reference": "Dutch",
+      "completion": " of the Dutch Republic, and he was a member of the Dutch parliament. He was a member of the Dutch parliament. He was a member of the Dutch parliament",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Siuntio",
+      "reference": "Finnish",
+      "completion": " of the people to be Finnish, and the language of the government to be Swedish. The Finnish language is spoken by 90% of the population, and",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Sports Unlimited",
+      "reference": "Philippines",
+      "completion": " 1999 by a group of passionate and dedicated individuals who wanted to provide a safe and fun environment for children to learn and play. We are a",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jonathan Quinn",
+      "reference": "quarterback",
+      "completion": " of a quarterback, is a 6'3\" 220-pound running back. He is a 2012 graduate of the University of",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "JoeyStarr",
+      "reference": "French",
+      "completion": " English. He was born in the United States. He is a singer, songwriter, and actor. He is also a member of the band The Wailers",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Llwybr Llaethog",
+      "reference": "Wales",
+      "completion": " 1998, is a small village in the Brecon Beacons National Park, Wales. It is situated on the A40 road, ",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ture Nerman",
+      "reference": "Stockholm",
+      "completion": " Uppsala, Sweden, in the 18th century. He was a professor of mathematics and astronomy at Uppsala University. Nerman was a",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Trilussa",
+      "reference": "Rome",
+      "completion": " Rome, Italy, from 1995 to 2000. She was born in 1972. How old was Tril",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Charlotte Gordon Cumming",
+      "reference": "Scotland",
+      "completion": " 1890 in London, England. She was the daughter of a wealthy English family. She was educated at home and at the age of 1",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Nakamichi",
+      "reference": "Tokyo",
+      "completion": " 1964 is a Japanese company that specializes in the production of high-quality audio equipment. The company has a long history of producing high-quality audio equipment",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "York Bowen",
+      "reference": "London",
+      "completion": " the age of 92 on 11th January 2021. He was born in 1928 in the village of B",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Namibia",
+      "reference": "Africa",
+      "completion": " Africa. It is located in the southern part of the continent. It is bordered by the Atlantic Ocean to the west, the Democratic Republic of the Congo to the",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Transantarctic Mountains",
+      "reference": "Antarctica",
+      "completion": " of Antarctica. The Transantarctic Mountains are a mountain range that stretches from the Ross Ice Shelf to the Ellsworth Mountains. The Transantarctic Mountains are the",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "T-Minus",
+      "reference": "Ajax",
+      "completion": " the planet of T-Minus, a planet that was located in the T-Minus system. It was a planet that was inhabited by a species of humanoid aliens",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ruggero Settimo",
+      "reference": "politician",
+      "completion": " a professor of mathematics at the University of Bologna, has been awarded the 2019 European Mathematical Society (EMS) Prize. The prize is given",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "William Home Lizars",
+      "reference": "Edinburgh",
+      "completion": " the 1830s as a clerk in the office of the Scottish Land Commission. He was a member of the Commission from 1836",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "South Georgia and the South Sandwich Islands",
+      "reference": "English",
+      "completion": " English. The official language of the Falkland Islands is English. The official language of the Cook Islands is English. The official language of the Solomon Islands is English",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Club MTV",
+      "reference": "MTV",
+      "completion": " the cable channel MTV in the United States. The show was created by MTV and produced by MTV Studios. The show was hosted by Chris Harrison, who was replaced",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Lajran Rural District",
+      "reference": "Iran",
+      "completion": " the Central District of Kermanshah County, is situated 10 km west of the district’s administrative center Kermanshah City. It",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Daniel Tammet",
+      "reference": "English",
+      "completion": " of Estonia, is a savant with savant syndrome. He has an extraordinary ability to remember numbers and facts, and he can do so in his head.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Lindholm station",
+      "reference": "Denmark",
+      "completion": " the city of Lindholm, is a station on the Oslo Metro. It is the terminus of the line to the city of Oslo, and the station is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Mayra Alejandra",
+      "reference": "actor",
+      "completion": " a profession that is not well known in the world of the arts. She is a painter, a sculptor, a photographer, a writer, a poet,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Lancashire wrestling",
+      "reference": "England",
+      "completion": " the 19th century to the present day\nThe Lancashire wrestling clubs were the first to introduce wrestling into the schools. The first wrestling club was formed",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Miguel Hidalgo y Costilla",
+      "reference": "Spain",
+      "completion": " the Mexican state of Aguascalientes. He was born in the city of Guanajuato, in the state of Guanajuato, Mexico. He",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Pink Martini",
+      "reference": "jazz",
+      "completion": " at the 2013 Grammy Awards.\nThe Grammy Awards are an annual American music awards ceremony that honors the best in contemporary popular music. The ceremony is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Gustav Frederik Holm",
+      "reference": "Danish",
+      "completion": " about his new book, The Danish Resistance: A History of the Danish Underground, 1940-1945.\nThe Danish Resistance: A",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Jeep Compass",
+      "reference": "Jeep",
+      "completion": " ____.\nA. Ford\nB. Toyota\nC. General Motors\nD. Chrysler\nAnswer:\nD\n\nThe main reason for the formation of the '",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Neil Redfearn",
+      "reference": "midfielder",
+      "completion": " former chief executive of the National Health Service, has been appointed as the new chief executive of the NHS in England.\nThe 60-year-old, who was",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Erickson Bluffs",
+      "reference": "Antarctica",
+      "completion": " the northern part of the city, is a residential neighborhood. It is named after the Erickson family, who owned the land before the city was formed. The",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Roger Oakley",
+      "reference": "Auckland",
+      "completion": " the small town of Ballymena in County Antrim, Northern Ireland. He was born in 1972 and grew up in the nearby town",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sgt. Frog",
+      "reference": "Japan",
+      "completion": " 1999, is a Japanese manga series written and illustrated by Tatsuya Harada. The series is set in a world where frogs are the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Shirley Temple's Storybook",
+      "reference": "NBC",
+      "completion": " this day in 1934. The film was based on the book of the same name by the same author. The book was written by Shirley Temple",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Wade Dubielewicz",
+      "reference": "goaltender",
+      "completion": " a ________.\nA. bassist\nB. drummer\nC. guitarist\nD. keyboardist\nAnswer:\nA\n\nThe main reason for the formation",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Gloria Davy",
+      "reference": "Brooklyn",
+      "completion": " the island of St. Lucia, and she was a member of the island’s first generation of women to attend college. She was a graduate of the University of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "John Lunn",
+      "reference": "opera",
+      "completion": ":\nA. Jazz\nB. Rock\nC. Blues\nD. Country\nAnswer:\nC\n\nWhich of the following statements about the characteristics of the Internet",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Brussels-Capital Region",
+      "reference": "Dutch",
+      "completion": " the importance of the environment and the need to protect it. The region is committed to reducing its carbon footprint and promoting sustainable development. They have set ambitious targets to",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Paul Klebnikov",
+      "reference": "Russian",
+      "completion": " of the United States, is a graduate of the University of California, Berkeley, and the University of California, Los Angeles. He is a member of the American",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Joseph Laniel",
+      "reference": "French",
+      "completion": " of the Philippines, is a graduate of the University of the Philippines and the University of California, Berkeley. He is a former member of the Philippine Senate and a",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Rottumerplaat",
+      "reference": "Netherlands",
+      "completion": " the municipality of Rottumeroog, is a small village on the island of Rottumeroog in the Netherlands. It is situated on the north",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "William Henry Flower",
+      "reference": "English",
+      "completion": " of the people of the land, and he is a man of great courage and integrity. He is a man of great faith, and he is a man of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Nokia N810",
+      "reference": "Nokia",
+      "completion": " Nokia, is a mobile phone and PDA. It was released in 2006. It is the successor to the N800. The",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Gambacorta Peak",
+      "reference": "Antarctica",
+      "completion": " of South America, in the country of Argentina, in the province of Mendoza. It is located at 27.8000000",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Goodyear Theatre",
+      "reference": "NBC",
+      "completion": " the big screen in a new documentary, The Goodyear Theatre: A History of the World’s Greatest Movie Palace, which will be released on DVD and Blu",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sanford Arms",
+      "reference": "NBC",
+      "completion": " the BBC in 1999 and was the first of the BBC's new series of crime dramas. It was written by David Baddiel and directed",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Dansez pentru tine",
+      "reference": "Romania",
+      "completion": " the 1970s as a dance for the disabled. It was created by the late Dr. John K. Kozak, a professor of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Landmark Records",
+      "reference": "jazz",
+      "completion": " a 100% transfer of ownership of the 1978 album \"The Best of the Beatles\" to the Beatles' estate. The Beatles",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Eritrea",
+      "reference": "Africa",
+      "completion": " the Horn of Africa, bordering Ethiopia to the north, south, and west, and Sudan to the east. The country is 112,0",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "McKinnon Island",
+      "reference": "Antarctica",
+      "completion": " the Strait of Georgia, is a small island in the middle of the Strait of Georgia. It is located between the islands of Tseu-etsu and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sue Lyon",
+      "reference": "actor",
+      "completion": " a nurse at the University of California, San Francisco, has been working in the field for 20 years. She has seen a lot of changes in the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Heinrich Joseph von Collin",
+      "reference": "Vienna",
+      "completion": " the Battle of Waterloo in 1815. He was a German-born British Army officer who served in the British Army during the Napoleonic Wars.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "table tennis",
+      "reference": "England",
+      "completion": " 1926 by the International Table Tennis Federation (ITTF) and is the world's most popular sport. It is played by 400",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "GE True",
+      "reference": "CBS",
+      "completion": " the market in 2017 and has been a hit with customers. The new model is a 100% electric vehicle with a range of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kurupt",
+      "reference": "Philadelphia",
+      "completion": " 1972 in Los Angeles, California. His father, a former professional football player, was a member of the Los Angeles Rams. His mother,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Lord George Russell",
+      "reference": "London",
+      "completion": " the same office as the famous poet, William Butler Yeats. One day, Yeats asked Russell to help him with a problem. Yeats was writing a",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Borghetto di Vara",
+      "reference": "Italy",
+      "completion": " the province of Parma, is a small town in the heart of the Parma Hills. It is a beautiful place to visit, with a rich history and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Grenada",
+      "reference": "English",
+      "completion": " the importance of a strong economy. They have a strong economy because they have a lot of natural resources. They have a lot of natural resources because they have a",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Johan Santana",
+      "reference": "pitcher",
+      "completion": " of pitcher, is a professional baseball player. He was born on September 15, 1972, in San Antonio, Texas. He is",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Mermaid Melody Pichi Pichi Pitch",
+      "reference": "Japan",
+      "completion": " 1999 by the Japanese company, Taito Corporation. It is a 2D platformer game that was released for the Game Boy Advance",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Juan Carlos I Antarctic Base",
+      "reference": "Antarctica",
+      "completion": " the Antarctic Peninsula, in the South Shetland Islands, 100 km from the South Shetland Islands. It is the only permanent base in",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kathryn Casey",
+      "reference": "Houston",
+      "completion": " San Francisco for 10 years. She was a teacher, a lawyer, and a doctor. She was a very successful woman. She was very proud of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Tagesthemen",
+      "reference": "Germany",
+      "completion": " the 1970s as a way to provide a forum for discussion of the issues of the day. The first meeting was held in 19",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kaavi",
+      "reference": "Finnish",
+      "completion": " the language of the ancient people of the land. It is a language that is very difficult to learn, and it is not spoken by many people. The language",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Chevrolet Venture",
+      "reference": "Chevrolet",
+      "completion": " which company?\nA:\nChevrolet Venture is produced by General Motors (GM).",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Georges Lentz",
+      "reference": "Luxembourg",
+      "completion": " the city of Strasbourg, France. He studied at the University of Strasbourg, where he received his PhD in 1972. Lentz has",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Pierre Cardin",
+      "reference": "France",
+      "completion": " France. He was born in 1922. If he started his career in 1945, how many years did he spend working in",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Robertson Bay",
+      "reference": "Antarctica",
+      "completion": " Australia. It is located in the state of Queensland. It is a large bay that is located in the Gulf of Carpentaria. It is the second largest",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Bold and the Beautiful",
+      "reference": "CBS",
+      "completion": " the CW on Thursday, September 27, 2017 at 8/7c. The series will be produced by CBS Television Studios and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Entente Florale",
+      "reference": "Europe",
+      "completion": " of Europe. Entente Florale is 10000000000000000000000",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "George Howard Earle III",
+      "reference": "English",
+      "completion": " of the people. He is a man who has been in the public eye for decades, and he has been a voice for the people for decades. He is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Julie Myerson",
+      "reference": "English",
+      "completion": " of New York City, is a writer, editor, and publisher. She is the author of the novels The Last of the Unlucky and The Last of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Krofft Superstar Hour",
+      "reference": "NBC",
+      "completion": " DVD in 2006. The DVD features the entire series, with the exception of the first episode, \"The Superstar Hour\". The DVD also",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Galaxy High",
+      "reference": "CBS",
+      "completion": " the London Stock Exchange on 15 September, with a valuation of £1.2bn.\nThe company, which has 1.2bn shares,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Maximilian Sforza",
+      "reference": "Milan",
+      "completion": " the city of Milan, and was the son of the Duke of Milan, Gian Galeazzo Sforza. He was born in 1467,",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ansonica",
+      "reference": "Italy",
+      "completion": " Georgia, where the Georgian language is spoken. The name Ansonica is derived from the Georgian word \"Ano\" which means \"above\" and \"son",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jean Rotrou",
+      "reference": "French",
+      "completion": " of France, is a professor of mathematics at the University of California, Berkeley. He is the author of the book, The Mathematics of Love: Patterns, Pro",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Toyota FT-HS",
+      "reference": "Toyota",
+      "completion": " Toyota Motor Corporation, is a hybrid electric vehicle (HEV) that was introduced in 2002. The FT-HS is a compact car that",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Kuusamo",
+      "reference": "Finnish",
+      "completion": " Finnish, and the majority of the population is Finnish. The Finnish language is the official language of Finland, and it is also the official language of the European Union",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Boris Tchaikovsky",
+      "reference": "composer",
+      "completion": " a chef in a restaurant. On Mondays, Wednesdays and Fridays, he makes a beef tartare, on Tuesdays and Thursdays - a fish tart",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Manimal",
+      "reference": "NBC",
+      "completion": " the music scene in 2008 with the release of his debut album, \"Manimal\", which was produced by the legendary producer, DJ Khaled",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Constantijn Huygens",
+      "reference": "Dutch",
+      "completion": " of the \"sacred and divine\" nature of the sun, and of the \"divine\" nature of the moon. He also speaks of the \"",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Soviettes",
+      "reference": "Minneapolis",
+      "completion": " 1991, are a Russian rock band from Moscow. The band consists of vocalist and guitarist Olga Kurylenko, guitarist and keyboardist",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Hoshyar Zebari",
+      "reference": "Iraq",
+      "completion": " Iran. He is a professor of mathematics at the University of Tehran. He is also a member of the Iranian Mathematical Society and the Iranian Mathematical Olympiad Committee.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Bintulu Division",
+      "reference": "Malaysia",
+      "completion": " Malaysia. It is located in the state of Sarawak. It is the second largest division in the state of Sarawak. It is located in the",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Dont'a Hightower",
+      "reference": "linebacker",
+      "completion": " of quarterback, is a senior at the University of North Carolina. He is the son of former NFL player and current Carolina Panthers defensive end, Hightower.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kontiolahti",
+      "reference": "Finnish",
+      "completion": " Finnish, but the majority of the population speaks Swedish. The official language of the municipality is Finnish, but the majority of the population speaks Swedish. The official language",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Persegres Gresik United",
+      "reference": "Indonesia",
+      "completion": "ilah nama tim yang akan menghadapi tim yang akan bertanding di laga pertandingan kali ini. Tim yang akan bertanding kali ini adalah Per",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Renens",
+      "reference": "French",
+      "completion": " French, but the majority of the population speaks German. The city is also home to a large number of Italian speakers, who are mainly descendants of the Italian immigrants",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "George Martin Lane",
+      "reference": "Cambridge",
+      "completion": " the age of 82 on 11th January 2019. He was a member of the Royal Navy and served in the Royal Navy",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ruud Gullit",
+      "reference": "midfielder",
+      "completion": " a ____.\nA. striker\nB. midfielder\nC. defender\nD. goalkeeper\nAnswer:\nB\n\nThe main reason for the formation of the '",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Gabriele Santini",
+      "reference": "Rome",
+      "completion": " 1999, aged 80, after a long illness. He was born in 1919 in the town of San Martino",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Square One Television",
+      "reference": "PBS",
+      "completion": " ABC from 1963 to 1966. The show was created by Bob Clark and was based on the 1962 book",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Nissan S130",
+      "reference": "Nissan",
+      "completion": " the Japanese company Nissan. It is a car that was produced from 1990 to 2000. It is a car that is based",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Suicide",
+      "reference": "essay",
+      "completion": " a vital function in the evolution of the species. It is a natural process that occurs in all species, including humans. It is a way for the species to",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Amira Casar",
+      "reference": "French",
+      "completion": " of the people, and the people spoke to her. She was born in 1948 in the village of Kassab, in the province of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Crystal Renn",
+      "reference": "Miami",
+      "completion": " the United States, but she now lives in the United Kingdom. She is a writer, editor, and a former teacher. She has written for a variety of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jeep Commander",
+      "reference": "Jeep",
+      "completion": " the American automaker Jeep, a division of the FCA (formerly Chrysler Group LLC). The first generation of the model was introduced in 2006",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Giuseppina Strepponi",
+      "reference": "opera",
+      "completion": " a solo piece at the 2018 International Music Festival in Rome.\nThe International Music Festival in Rome, Italy, is a celebration of music and culture",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "India Hicks",
+      "reference": "London",
+      "completion": " 1926 in the small town of Bury St Edmunds, Suffolk. She was the daughter of a Methodist minister and a schoolteacher. She",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ed Neumeister",
+      "reference": "jazz",
+      "completion": " a 1960s-style jazz piano solo on the 1960s-style jazz piano solo album, \"The Jazz Piano Solo\". The",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Earl Baldwin",
+      "reference": "Hollywood",
+      "completion": " his birth, in 1965. He was buried in the city of his birth, in 1965. If Earl Baldwin was born",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jazzpunkensemblet",
+      "reference": "Oslo",
+      "completion": " 2004, is a jazz ensemble that plays a mix of jazz and punk. The band was formed by the guitarist and vocalist, John O'",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Bromheads Jacket",
+      "reference": "Sheffield",
+      "completion": " 1998 by a group of friends who wanted to create a brand that was both stylish and functional. The brand has since grown to become a leading",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Cook da Books",
+      "reference": "Liverpool",
+      "completion": " 1999 by the late author and publisher, David Daigle, is a nonprofit organization dedicated to the promotion of the arts and culture in the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Selfish Cunt",
+      "reference": "London",
+      "completion": " 2008 by the band's original members, who had previously been members of the bands The Black Keys and The White Stripes. The band's",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Scott Frandsen",
+      "reference": "Canada",
+      "completion": " the United States, is a resident of the United States. He is a resident of the United States for tax purposes. He is a resident of the United States",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Geoffrey Lehmann",
+      "reference": "poet",
+      "completion": " a professor of linguistics at the University of California, Berkeley. He is the author of The Structure of English Syntax (1972), The Structure of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Brothers Four",
+      "reference": "Seattle",
+      "completion": " 1999, is a British rock band from London, England. The band consists of brothers Paul (lead vocals, guitar), Paul (bass",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Gonzalo Rubalcaba",
+      "reference": "jazz",
+      "completion": " a solo piece for the piano at the 2017 International Piano Competition of Shanghai. (Photo: AP)\nThe 2017 International Piano",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "David Rocastle",
+      "reference": "midfielder",
+      "completion": " a ________.\nA. football player\nB. basketball player\nC. tennis player\nD. volleyball player\nAnswer:\nB\n\nThe main reason for",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Franco Albini",
+      "reference": "architect",
+      "completion": " architect, but he is also a designer, a painter, a sculptor, a writer, a photographer, a musician, a poet, a philosopher, a",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Kazimierz Makarczyk",
+      "reference": "Poland",
+      "completion": " the Republic of Poland. He is a member of the Polish Academy of Sciences, the Polish Academy of Arts and Sciences, and the Polish Academy of Sciences in Krak",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ufa",
+      "reference": "Russia",
+      "completion": " the south of the Ural Mountains, in the Ural Federal District of Russia. It is the capital of the Ufa Region. The city is located on",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Giovanni Guidetti",
+      "reference": "Italy",
+      "completion": " Italy. He is a mathematician who has published 100 papers since 1978. If he published 10 papers in the year",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ardery Island",
+      "reference": "Antarctica",
+      "completion": " North America. It is located in the United States. It is the 10th largest island in the United States. It is also the 10",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Robert Michels",
+      "reference": "Rome",
+      "completion": " the age of 92 on January 10, 2014. He was born in 1921 in the small town of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jacob Katz",
+      "reference": "Jerusalem",
+      "completion": " the age of 87 on 11th January 2017. He was a mathematician who made significant contributions to the field of mathematics",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Toyota 2000GT",
+      "reference": "Toyota",
+      "completion": " the Japanese automobile manufacturer Toyota, is a mid-engine, rear-wheel drive, two-seat sports car. It was introduced in 1963 and was the",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Shire of Wambo",
+      "reference": "Australia",
+      "completion": " the north of the state of Victoria, Australia, is a rural town in the Wimmera region. It is situated 100 km north of the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Rowland Hill",
+      "reference": "politician",
+      "completion": " a 1999 novel by American author James Patterson. It is the first book in the \"Rowland Hill\" series. The book was published by",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Wylie Bay",
+      "reference": "Antarctica",
+      "completion": " Australia. It is located in the state of Queensland. It is a part of the Great Barrier Reef Marine Park. It is a part of the Great Barrier Reef",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Osibisa",
+      "reference": "London",
+      "completion": " 1999, is a non-profit organization that provides free legal services to the poor in South Africa. It is the largest legal aid organization in the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Pia Wunderlich",
+      "reference": "midfielder",
+      "completion": " of a lead singer, is a German singer and actress. She is best known for her work in the German-language pop music scene, and has been a member",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Gary Waldhorn",
+      "reference": "actor",
+      "completion": " odd one. He's a professor of history at the University of California, Santa Barbara, but he's also a historian of science. He's written a book",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sean Payton",
+      "reference": "quarterback",
+      "completion": " a quarterback. He is a quarterback for the New Orleans Saints. He is the head coach of the New Orleans Saints. He is the head coach of the New",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Jean Luciano",
+      "reference": "midfielder",
+      "completion": " a guitarist, bassist, and vocalist in the band The Black Keys. He was born in New York City on July 12, 197",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Marie Liljedahl",
+      "reference": "Sweden",
+      "completion": " Sweden, is a professor of mathematics education at Simon Fraser University in Canada. She is also a member of the International Commission on Mathematical Instruction (ICMI) and",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "The Damnwells",
+      "reference": "Brooklyn",
+      "completion": " the 1960s, are a group of 1200000000000000000",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Metalwood",
+      "reference": "jazz",
+      "completion": " ____\nA. Rock\nB. Jazz\nC. Country\nD. Blues\nAnswer:\nD\n\nThe main reason for the formation of the 's",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Candace Kita",
+      "reference": "actor",
+      "completion": " a 2015 American documentary film directed by Michael Moore. The film is about the occupation of the Philippines by the United States in 189",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Tartessos",
+      "reference": "Spain",
+      "completion": " the south of the Iberian Peninsula, were the first people to settle in the area. They were a seafaring people who lived in the area of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "LGA 775",
+      "reference": "Intel",
+      "completion": " Intel, is a 2006 revision of the LGA 771 socket. It is used in the Pentium 4 Extreme Edition,",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Kevin Weekes",
+      "reference": "goaltender",
+      "completion": " of a quarterback, is a 6-foot-3, 215-pounder from the University of Florida. He was a member of the Gators",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Queer Eye",
+      "reference": "Bravo",
+      "completion": " Netflix in the UK on 12th May 2019. The show will be available to stream on the streaming service from 12th",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Probuda Ridge",
+      "reference": "Antarctica",
+      "completion": " the northern part of the state of Colorado, in the foothills of the Rocky Mountains. It is located in the foothills of the Rocky Mountains, in the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sharof Rashidov",
+      "reference": "Russian",
+      "completion": " at the 2018 International Conference on Mathematics and Statistics in the Middle East (ICMSE 2018) in Dubai, UAE.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Florent Brard",
+      "reference": "France",
+      "completion": " France, is a French citizen. He is a French citizen because he was born in France. He is a French citizen because he was born in France. He",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Achaean Range",
+      "reference": "Antarctica",
+      "completion": " the western part of the Peloponnese, Greece, a mountain range that extends from the Gulf of Corinth to the Gulf of Laconia. The range",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Charles Cressent",
+      "reference": "French",
+      "completion": " of the people, not the language of the elite. He is a man of the people, a man of the people’s language, a man of the people",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Andy Williams Show",
+      "reference": "NBC",
+      "completion": " NBC on September 1, 1965, and was hosted by Andy Williams. The show was produced by NBC and was a spin-off of the",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Max Nordau",
+      "reference": "Paris",
+      "completion": " 1923, but his legacy lives on. He was a German Jewish writer, journalist, and political activist who was a leading figure in the German",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Saúl Levi Morteira",
+      "reference": "Amsterdam",
+      "completion": " 1999. He was born in 1920. How old was he when he died?\nTo determine how old Saúl Levi",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Neko Entertainment",
+      "reference": "Paris",
+      "completion": " 1999 by the creators of the popular game series \"Nekopara\". The company's first game was \"Nekopara 2",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Gilles Groulx",
+      "reference": "English",
+      "completion": " a mixture of French and English. He is a native speaker of French and has a strong interest in the English language. He has been studying English for over ",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Marcos Balter",
+      "reference": "Brazil",
+      "completion": " the United States. He is a professor at the University of California, Berkeley. He is a specialist in the field of ecology and evolution. He is also a",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Theuderic III",
+      "reference": "Paris",
+      "completion": " the abbey of Saint-Martin-de-Monts, where he was a monk. He was a great scholar and a man of great learning. He was",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Chol Kiri District",
+      "reference": "Cambodia",
+      "completion": " the northern part of the province of Chiang Mai, Thailand. It is bordered by the districts of Chiang Mai, Phrae, and Mae Hong Son",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Alfred Madsen",
+      "reference": "Norwegian",
+      "completion": " a mixture of English and Danish. He uses the Danish language in his personal and professional life. He is a native speaker of Danish and has been using the language",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "John McCririck",
+      "reference": "journalist",
+      "completion": " bit of a mystery. He's a writer, but he's also a musician, a painter, a photographer, a sculptor, a poet, a playwright",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Helen Dunmore",
+      "reference": "English",
+      "completion": " of the heart, and her poems are a celebration of the human spirit. Her work has been widely anthologized and translated into many languages. She has received",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Dimitrios Gounaris",
+      "reference": "Athens",
+      "completion": " the field of quantum chemistry, but he has now turned his attention to the study of the human brain. He is a professor of neurobiology at the University of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "David Salomons",
+      "reference": "London",
+      "completion": " the United States as a translator and interpreter for the United States Department of State. He was born in 1922 in the Netherlands and was a member",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Vincent Herring",
+      "reference": "jazz",
+      "completion": " ____.\nA. Jazz\nB. Rock\nC. Blues\nD. Country\nAnswer:\nBlues\n\nThe main difference between the two types of the",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Doychin Vasilev",
+      "reference": "Bulgaria",
+      "completion": " Bulgaria, was born in 1948. He is a mathematician who has made significant contributions to the field of mathematics. To celebrate his achievements,",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Erik Truffaz",
+      "reference": "jazz",
+      "completion": " the role of a character named \"Erik Truffaz\" in a video game called \"The Elder Scrolls V: Skyrim.\" In this game, Erik is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Salentin IX of Isenburg-Grenzau",
+      "reference": "Cologne",
+      "completion": " the service of the Holy Roman Emperor and the Archbishop of Cologne. He was a member of the House of Isenburg-Grenzau, a branch of the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Humphry Marshall",
+      "reference": "Pennsylvania",
+      "completion": " the age of 80 to a stroke on 11th January 2013. He was born in 1932 in the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Paul Meurice",
+      "reference": "Paris",
+      "completion": " a factory in the north of France. He was a worker, a mechanic, a welder. He was a man who worked hard, who was always busy",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Paul Abraham",
+      "reference": "composer",
+      "completion": " interesting one. He is a professor of history at the University of Chicago, but he is also a historian of science. He has written a number of books on",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Yoav Gelber",
+      "reference": "Hebrew",
+      "completion": " the Jerusalem Post that the Israeli government is considering a new law that would allow the government to seize land from Palestinians in the West Bank and East Jerusalem. The law",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Liv Ullmann",
+      "reference": "English",
+      "completion": " her book, The Art of Living, that “the most important thing in life is to be happy.” She goes on to say that “happiness is not",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Achille Campanile",
+      "reference": "Italian",
+      "completion": " of the people, and he is a man of the people. He is a man of the people who has been a man of the people for a long time",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ba F.C.",
+      "reference": "Fiji",
+      "completion": " Ba, a small country in the middle of the world. The country is a rectangular grid of size n × m, each cell of the grid is either empty",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Malcolm MacDonald",
+      "reference": "politician",
+      "completion": " bit of a mystery. He was a Scottish-born Canadian, and he was a writer, a journalist, a poet, a playwright, a novelist, a screen",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Hans Driesch",
+      "reference": "philosopher",
+      "completion": " a very interesting one. He was a German biologist who was born in 1867 and died in 1919. He was a professor",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sirone",
+      "reference": "jazz",
+      "completion": " a total of 100 games in a season. He wins 60% of his games. If he wins a game, he scores 2",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Moonbase 3",
+      "reference": "BBC",
+      "completion": " 20th Century Fox on 20th Century Fox on 20th Century Fox on 20th Century Fox on 20th",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Drop Dead Diva",
+      "reference": "Lifetime",
+      "completion": " the Billboard Hot 100 at number 104, and peaked at number 10 in the UK Singles Chart. The song was certified gold",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Max Volmer",
+      "reference": "chemist",
+      "completion": " a scientist at the University of Chicago. He is studying the properties of a new material called \"Magnetite\" which has unique magnetic properties. Magnetite is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Pierre Montan Berton",
+      "reference": "opera",
+      "completion": " the role of a man who is a detective in a small town in the 1920s. He is a private investigator who is hired to solve",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    }
+  ]
+}

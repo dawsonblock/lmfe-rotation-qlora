@@ -1,0 +1,25 @@
+{
+  "layers": [
+    5,
+    9,
+    13
+  ],
+  "seed": 53179,
+  "epochs": 4,
+  "training_rows": 339,
+  "map_fit_rows": 229,
+  "validation": 512,
+  "test": 1024,
+  "max_new_tokens": 8,
+  "matched_training": "same seed, 339 teacher-verified prompts and order, optimizer, updates, LoRA configuration and final-epoch checkpoint",
+  "score": "case-insensitive whole reference appearing in the eight generated tokens, greedy decoding",
+  "tiebreak": "higher exact first-token answer count (single-token gold only), then baseline, output, then lower donor and recipient indices",
+  "test_arms": [
+    "baseline",
+    "output",
+    "best aligned",
+    "original aligned d9-r5"
+  ],
+  "split_seed": 812043,
+  "prior_map_target_relative_error": 0.00021488596394192427
+}

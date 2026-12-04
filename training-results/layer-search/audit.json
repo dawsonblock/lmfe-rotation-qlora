@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "rescored_generations": 10752,
+  "unique_validation_subjects": 512,
+  "unique_test_subjects": 1024,
+  "prior_subject_overlap": 0,
+  "matched_adapter_configurations": 10,
+  "adapter_epochs": 4,
+  "selected_pair": "d13-r13",
+  "deployment": "d13-r13"
+}

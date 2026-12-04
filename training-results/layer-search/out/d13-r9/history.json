@@ -1,0 +1,18 @@
+[
+  {
+    "epoch": 1,
+    "mean_training_loss": 1.8698226615440015
+  },
+  {
+    "epoch": 2,
+    "mean_training_loss": 1.2225393500438957
+  },
+  {
+    "epoch": 3,
+    "mean_training_loss": 0.9696452659229899
+  },
+  {
+    "epoch": 4,
+    "mean_training_loss": 0.8333420732686686
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "validation_choice": "tutor",
+  "threshold": 0.0,
+  "demonstrations": [
+    {
+      "subject": "Jeanne Moreau",
+      "prompt": "The native language of Jeanne Moreau is",
+      "answer": "French",
+      "answer_ids": [
+        8585
+      ],
+      "relation": "P103"
+    },
+    {
+      "subject": "Toyota Century",
+      "prompt": "Toyota Century is developed by",
+      "answer": "Toyota",
+      "answer_ids": [
+        29200
+      ],
+      "relation": "P176"
+    },
+    {
+      "subject": "North Brabant",
+      "prompt": "North Brabant belongs to the continent of",
+      "answer": "Europe",
+      "answer_ids": [
+        4505
+      ],
+      "relation": "P30"
+    },
+    {
+      "subject": "George Clymer",
+      "prompt": "George Clymer was native to",
+      "answer": "Philadelphia",
+      "answer_ids": [
+        19335
+      ],
+      "relation": "P19"
+    },
+    {
+      "subject": "Ronnie Scott",
+      "prompt": "What does Ronnie Scott play? They play",
+      "answer": "jazz",
+      "answer_ids": [
+        33897
+      ],
+      "relation": "P136"
+    },
+    {
+      "subject": "Night Gallery",
+      "prompt": "Night Gallery was originally aired on",
+      "answer": "NBC",
+      "answer_ids": [
+        23521
+      ],
+      "relation": "P449"
+    }
+  ],
+  "teacher_revision": "d149729398750b98c0af14eb82c78cfe92750796",
+  "max_new_tokens": 8,
+  "teacher_quantization": "NF4 double quant, FP16 compute",
+  "student_directory": "tutored-model"
+}

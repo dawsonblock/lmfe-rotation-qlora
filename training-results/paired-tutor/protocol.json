@@ -1,0 +1,9 @@
+{
+  "starting_model_sha256": "646581dbd4bda63cb4f089a1eb47ac1278ed19305d51fe8ac2003596523b0d0e",
+  "outcome": "First greedy token equals the reference token. Primary is accuracy on a new wording of each taught fact.",
+  "other_outcomes": ["original taught prompts", "1024 untouched subjects", "starting-student-correct subset of a separate 1024 subjects"],
+  "design": "Keep one prompt per subject. Reserve paraphrase templates and evaluation splits before predictions. Fit block 13 to block 13, rank 128, on historical subject anchors only. Recollect recipient states from the tutored checkpoint. Compare answer cross-entropy alone to identical training plus 6 times mean cosine distance to the projected teacher hidden state.",
+  "training": "First up to 320 verified teacher-correct/student-wrong original prompts from seeded shuffled mining pool. Three epochs of rank-8 q and v LoRA, batch size 16, lr 0.00008. Matched initial adapters, batch order and step count for each seed. No activation injection or teacher at test.",
+  "seeds": [7141,7142,7143],
+  "decision": "Retain the additional activation objective only if aligned beats answers on rewordings for all three seeds, the paired 95% subject bootstrap interval for the seed-averaged difference excludes zero in its favor, and seed-averaged untouched accuracy and retention are each within one percentage point of answers alone or better. Otherwise favor answers alone for this configuration."
+}

@@ -1,0 +1,76 @@
+{
+  "counts": {
+    "baseline": {
+      "original": 0,
+      "reworded": 35,
+      "untouched": 378,
+      "retention": 418
+    },
+    "answers-7141": {
+      "original": 35,
+      "reworded": 47,
+      "untouched": 387,
+      "retention": 405
+    },
+    "replay-7141": {
+      "original": 36,
+      "reworded": 47,
+      "untouched": 393,
+      "retention": 407
+    },
+    "answers-7142": {
+      "original": 33,
+      "reworded": 45,
+      "untouched": 389,
+      "retention": 405
+    },
+    "replay-7142": {
+      "original": 35,
+      "reworded": 45,
+      "untouched": 395,
+      "retention": 407
+    },
+    "answers-7143": {
+      "original": 35,
+      "reworded": 46,
+      "untouched": 388,
+      "retention": 407
+    },
+    "replay-7143": {
+      "original": 34,
+      "reworded": 47,
+      "untouched": 396,
+      "retention": 408
+    }
+  },
+  "replay_minus_answers": {
+    "original": {
+      "percentage_points": 0.4662004662004662,
+      "interval_95": [
+        -0.9324009324009324,
+        2.097902097902098
+      ]
+    },
+    "reworded": {
+      "percentage_points": 0.2331002331002332,
+      "interval_95": [
+        -2.097902097902098,
+        2.797202797202797
+      ]
+    },
+    "untouched": {
+      "percentage_points": 0.6510416666666666,
+      "interval_95": [
+        0.09765625,
+        1.26953125
+      ]
+    },
+    "retention": {
+      "percentage_points": 0.3977724741447891,
+      "interval_95": [
+        -0.3182179793158313,
+        1.1933174224343674
+      ]
+    }
+  }
+}

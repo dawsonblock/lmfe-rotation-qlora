@@ -1,0 +1,10 @@
+{
+  "gpu": "Tesla T4",
+  "teacher_precision": "NF4 double quantization, FP16 compute",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "peft": "0.22.0",
+    "transformers": "5.24.0",
+    "bitsandbytes": "0.50.2"
+  }
+}

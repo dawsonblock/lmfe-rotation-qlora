@@ -1,0 +1,46 @@
+{
+  "n": 955,
+  "baseline_correct": 491,
+  "metrics": {
+    "starting": {
+      "correct": 491,
+      "baseline_correct_retained": 491,
+      "baseline_wrong_fixed": 0
+    },
+    "answers-7141": {
+      "correct": 553,
+      "baseline_correct_retained": 488,
+      "baseline_wrong_fixed": 65
+    },
+    "replay-7141": {
+      "correct": 555,
+      "baseline_correct_retained": 489,
+      "baseline_wrong_fixed": 66
+    },
+    "answers-7142": {
+      "correct": 548,
+      "baseline_correct_retained": 489,
+      "baseline_wrong_fixed": 59
+    },
+    "replay-7142": {
+      "correct": 552,
+      "baseline_correct_retained": 489,
+      "baseline_wrong_fixed": 63
+    },
+    "answers-7143": {
+      "correct": 545,
+      "baseline_correct_retained": 487,
+      "baseline_wrong_fixed": 58
+    },
+    "replay-7143": {
+      "correct": 553,
+      "baseline_correct_retained": 488,
+      "baseline_wrong_fixed": 65
+    }
+  },
+  "replay_minus_answers_percentage_points": 0.4886561954624781,
+  "paired_subject_bootstrap_95_percentage_points": [
+    0.034904013961605584,
+    1.012216404886562
+  ]
+}

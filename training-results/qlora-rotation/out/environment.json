@@ -1,0 +1,1 @@
+{"versions": {"torch": "2.14.1+cu130", "peft": "0.22.0", "transformers": "5.24.0", "scikit-learn": "1.6.1", "numpy": "2.4.6", "bitsandbytes": "0.50.2"}, "gpu": "Tesla T4"}

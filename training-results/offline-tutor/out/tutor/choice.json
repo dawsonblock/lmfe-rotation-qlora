@@ -1,0 +1,34 @@
+{
+  "best": {
+    "epoch": 3,
+    "score": [
+      214,
+      252
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "score": [
+        177,
+        226
+      ]
+    },
+    {
+      "epoch": 2,
+      "score": [
+        191,
+        237
+      ]
+    },
+    {
+      "epoch": 3,
+      "score": [
+        214,
+        252
+      ]
+    }
+  ],
+  "examples": 616,
+  "updates_per_epoch": 77
+}

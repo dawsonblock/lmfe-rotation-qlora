@@ -1,0 +1,157 @@
+{
+  "winner": "tutor",
+  "gates": {
+    "starting": {
+      "selected": {
+        "threshold": 0.3854787051677704,
+        "calls": 128,
+        "fixes": 22,
+        "losses": 2,
+        "net": 20,
+        "correct": 170,
+        "n": 512
+      },
+      "grid": [
+        {
+          "threshold": 0.0,
+          "calls": 0,
+          "fixes": 0,
+          "losses": 0,
+          "net": 0,
+          "correct": 150,
+          "n": 512
+        },
+        {
+          "threshold": 0.1646302193403244,
+          "calls": 25,
+          "fixes": 2,
+          "losses": 1,
+          "net": 1,
+          "correct": 151,
+          "n": 512
+        },
+        {
+          "threshold": 0.22300894558429718,
+          "calls": 51,
+          "fixes": 5,
+          "losses": 2,
+          "net": 3,
+          "correct": 153,
+          "n": 512
+        },
+        {
+          "threshold": 0.27985915541648865,
+          "calls": 76,
+          "fixes": 6,
+          "losses": 2,
+          "net": 4,
+          "correct": 154,
+          "n": 512
+        },
+        {
+          "threshold": 0.32548102736473083,
+          "calls": 102,
+          "fixes": 12,
+          "losses": 2,
+          "net": 10,
+          "correct": 160,
+          "n": 512
+        },
+        {
+          "threshold": 0.3854787051677704,
+          "calls": 128,
+          "fixes": 22,
+          "losses": 2,
+          "net": 20,
+          "correct": 170,
+          "n": 512
+        }
+      ]
+    },
+    "tutor": {
+      "selected": {
+        "threshold": 0.0,
+        "calls": 0,
+        "fixes": 0,
+        "losses": 0,
+        "net": 0,
+        "correct": 214,
+        "n": 512
+      },
+      "grid": [
+        {
+          "threshold": 0.0,
+          "calls": 0,
+          "fixes": 0,
+          "losses": 0,
+          "net": 0,
+          "correct": 214,
+          "n": 512
+        },
+        {
+          "threshold": 0.17853763699531555,
+          "calls": 25,
+          "fixes": 1,
+          "losses": 4,
+          "net": -3,
+          "correct": 211,
+          "n": 512
+        },
+        {
+          "threshold": 0.26232993602752686,
+          "calls": 51,
+          "fixes": 2,
+          "losses": 8,
+          "net": -6,
+          "correct": 208,
+          "n": 512
+        },
+        {
+          "threshold": 0.3315103352069855,
+          "calls": 76,
+          "fixes": 3,
+          "losses": 9,
+          "net": -6,
+          "correct": 208,
+          "n": 512
+        },
+        {
+          "threshold": 0.3832840025424957,
+          "calls": 102,
+          "fixes": 5,
+          "losses": 11,
+          "net": -6,
+          "correct": 208,
+          "n": 512
+        },
+        {
+          "threshold": 0.42608845233917236,
+          "calls": 128,
+          "fixes": 9,
+          "losses": 11,
+          "net": -2,
+          "correct": 212,
+          "n": 512
+        }
+      ]
+    }
+  },
+  "validation": {
+    "starting": [
+      150,
+      198
+    ],
+    "tutor": [
+      214,
+      252
+    ],
+    "replay": [
+      149,
+      195
+    ],
+    "teacher": [
+      170,
+      218
+    ]
+  }
+}

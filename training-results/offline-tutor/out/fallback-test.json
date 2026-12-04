@@ -1,0 +1,38 @@
+{
+  "starting": {
+    "threshold": 0.3854787051677704,
+    "calls": 273,
+    "fixes": 49,
+    "losses": 6,
+    "net": 43,
+    "correct": 333,
+    "n": 1024,
+    "all_teacher": {
+      "threshold": 2.0,
+      "calls": 1024,
+      "fixes": 125,
+      "losses": 77,
+      "net": 48,
+      "correct": 338,
+      "n": 1024
+    }
+  },
+  "tutor": {
+    "threshold": 0.0,
+    "calls": 0,
+    "fixes": 0,
+    "losses": 0,
+    "net": 0,
+    "correct": 433,
+    "n": 1024,
+    "all_teacher": {
+      "threshold": 2.0,
+      "calls": 1024,
+      "fixes": 72,
+      "losses": 167,
+      "net": -95,
+      "correct": 338,
+      "n": 1024
+    }
+  }
+}

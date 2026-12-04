@@ -1,0 +1,2570 @@
+{
+  "n": 256,
+  "counts": {
+    "1": 80,
+    "8": 103,
+    "32": 113
+  },
+  "predictions": [
+    {
+      "subject": "Athanasia Tsoumeleka",
+      "reference": "Greece",
+      "completion": " Greece, is a Greek mathematician. She is a professor of mathematics at the National and Kapodistrian University of Athens. She is also a member of",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Rio Natsuki",
+      "reference": "Tokyo",
+      "completion": " Japan. She moved to Los Angeles in 2012 to study at UCLA. She is currently a junior studying Japanese and Film and Media Studies. Rio",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Georgios Papanikolaou",
+      "reference": "Greece",
+      "completion": " Greece, invented the Papanikolaou test in 1911. This test is used to detect cancer of the cervix. It is also",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Grand-Saconnex",
+      "reference": "French",
+      "completion": " French, but English is also spoken. The population is 10,000. The city is located in the Canton of Vaud, Switzerland,",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Auguste Chevalier",
+      "reference": "French",
+      "completion": " of mathematics. He is a mathematician, a professor at the École Polytechnique, and a member of the French Academy of Sciences. He is also",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Cape Burks",
+      "reference": "Antarctica",
+      "completion": " South Africa, is a Cape Town suburb. It is located on the Cape Peninsula, on the Atlantic Ocean, about 15 km (9 mi",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kangasniemi",
+      "reference": "Finnish",
+      "completion": " Finnish. The population of Kangasniemi is 1,200 and the population of Finland is 5,400,000",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ilmajoki",
+      "reference": "Finnish",
+      "completion": " Finnish, Swedish and Russian. The population is 10,000. In Helsinki, they understand Finnish, Swedish and Russian. The population is ",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Porvoo",
+      "reference": "Swedish",
+      "completion": " that the best way to learn is by doing. That is why they offer a wide range of activities and courses for children and adults. The courses are designed to",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "William Henry Harrison",
+      "reference": "English",
+      "completion": " English. He was born in Cincinnati, Ohio, and raised in Wapakoneta, Ohio. Harrison attended Male Academy in Cincinnati, Ohio, and later",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Seven Servants",
+      "reference": "Germany",
+      "completion": " 1964, is a song by The Beatles. It was released as a single in the United Kingdom on 19 June 196",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Cadillac ATS",
+      "reference": "Cadillac",
+      "completion": " Cadillac, is Cadillac's mid-size luxury sedan. It was introduced in 2009 as Cadillac's first mid-size sedan since the Cadillac DeVille in",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Clement I",
+      "reference": "Rome",
+      "completion": " Rome in 96. He was succeeded by Papias, who died in 155. Papias was succeeded by Polycarp,",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Samuel Schmid",
+      "reference": "Bern",
+      "completion": " Vienna, Austria, and he was a mathematician. He was born in Vienna in 1816 and died in Vienna in 1890",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Nur Muhammad Taraki",
+      "reference": "Kabul",
+      "completion": " Kabul, Afghanistan, on 25 February 1979. Taraki was the second secretary-general of the Afghan Communist Party and the leader of the",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Manuel Valls",
+      "reference": "Spanish",
+      "completion": " French. He was born in Paris and raised in the 1960s in the 16th arrondissement of Paris. His father,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Dodge Ram",
+      "reference": "Dodge",
+      "completion": " Dodge, a division of Chrysler. Dodge Ram is Dodge's pickup truck brand. Dodge Ram is Dodge's pickup truck brand. Dodge Ram is Dodge's pickup truck",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Go Hyeon-jeong",
+      "reference": "Korean",
+      "completion": " Korean. She was born in Seoul, South Korea. She studied Korean language and literature at Seoul National University. She also studied Korean language and literature at Seoul National",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Apple IIe Card",
+      "reference": "Apple",
+      "completion": " Apple Computer. It was released in 1984. It is a card that is used to connect the Apple IIe to a computer with a serial",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Sunday NFL Countdown",
+      "reference": "ESPN",
+      "completion": " NFL Network on Sunday, September 10 at 9:00 p.m. ET. The NFL Network will broadcast the game live on Sunday, September",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "George Curzon, 1st Marquess Curzon of Kedleston",
+      "reference": "London",
+      "completion": " India and then in Britain. He was British Foreign Secretary from 1920 to 1925. He was also British Viceroy of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Romain Rolland",
+      "reference": "Paris",
+      "completion": " Paris, France. He was a French novelist, playwright, biographer, and philosopher. He won the Nobel Prize in Literature in 1915.",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Codename Coq Rouge",
+      "reference": "thriller",
+      "completion": " a proof of concept for a new programming language called Coq. Coq is a proof assistant, which means it helps you write proofs. Coq Rouge is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Rich Kids",
+      "reference": "London",
+      "completion": " Australia and was created by Australian producers and writers, including producers James Packer and James Matthews, and writers James Matthews and James Packer. The show was produced",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Valencian Community",
+      "reference": "Catalan",
+      "completion": " as official language and the Spanish as official language. The Spanish is the official language of Spain and the Valencian Community is a Spanish autonomous community. The Val",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Grazia",
+      "reference": "France",
+      "completion": " Italy, is a fashion and beauty editor for Vogue Italia. She is also a model and actress. Grazia was born in Milan, Italy, on May ",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "U2",
+      "reference": "Ireland",
+      "completion": " Dublin, Ireland, by Bono, Adam Clayton and Larry Mullen, Jr. Clayton left the band in 1983, and Mullen left",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Grupo Globo",
+      "reference": "Brazil",
+      "completion": " Brazil in 1951, is the largest television network in Brazil and the second largest in Latin America. It is owned by Globo S.A.,",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Joe Lofthouse",
+      "reference": "Blackburn",
+      "completion": " Chicago, Illinois. He is a former professional basketball player who played for the Chicago Bulls, Boston Celtics, New York Knicks, and Philadelphia 76ers.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Selim Bouadla",
+      "reference": "midfielder",
+      "completion": " forward for Al Ahly. He is currently playing for Al Ahly in the Egyptian Premier League. He has also played for Al Ahly in the Egyptian Super",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sirusho",
+      "reference": "Armenia",
+      "completion": " Japan, is a Japanese singer and actress. She is known for her work with the band Perfume and her solo career. She is also known for her role",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "BMW N52",
+      "reference": "BMW",
+      "completion": " BMW, is a 2.0-litre inline-four petrol engine used in BMW 3 Series, BMW 5 Series, BMW 7 Series, BMW",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Peter Mayle",
+      "reference": "English",
+      "completion": " his memoir, A Short History of Nearly Everything, that he was once asked by a friend, “What is the most important thing you know?” He replied,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ivoryline",
+      "reference": "Tyler",
+      "completion": " 1999, is a luxury brand that specializes in high-quality, handcrafted jewelry. Ivoryline's jewelry is made from precious metals and diamonds,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "George Dance the Younger",
+      "reference": "English",
+      "completion": " English. George Dance the Younger was born in London on 26 January 1767. He was the son of George Dance the Elder,",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ali-Akbar Shahnazi",
+      "reference": "Tehran",
+      "completion": " Iran, but he spent most of his life in Paris. He studied at the École des Beaux-Arts in Paris and at the École des Arts",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Maria Callas",
+      "reference": "opera",
+      "completion": " with the Metropolitan Opera in New York City. (Photo: Getty Images)\nMaria Callas, the legendary soprano, died at age 59 in ",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Daniel D. Tompkins",
+      "reference": "politician",
+      "completion": " the name given to the occupation of New York City by the United States Army during the American Civil War. The occupation began on June 27, 1",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Bays",
+      "reference": "jazz",
+      "completion": " a key role in the Bay Area economy, supporting more than 100,000 jobs and generating $10 billion in economic activity. The",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Necromance",
+      "reference": "Germany",
+      "completion": " Montreal, Canada, is a progressive metal band. The band was formed in 1999 and released their debut album, Necromance, in ",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sarnia",
+      "reference": "Canada",
+      "completion": " southwestern Ontario, Canada, on the St. Clair River, on the border with the United States. The city is the largest in the region and is the economic",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Pietro Ferrero",
+      "reference": "Italy",
+      "completion": " 1975. If Pietro Ferrero was born in 1895, how old was he when he died? To determine how old",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kurt Waldheim",
+      "reference": "Austria",
+      "completion": " Austria, was the 10th Secretary-General of the United Nations. He was the first Austrian to hold the post. He was also the first person to",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Augustin-Jean Fresnel",
+      "reference": "physicist",
+      "completion": " a professor at the Ecole Polytechnique in Paris. He is known for his work on optics and for his contributions to the theory of Fresnel diffraction",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Good Heart",
+      "reference": "Iceland",
+      "completion": " the movie \"The Good Shepherd\", is a movie about a man named Michael Brody who is a CIA agent. Michael Brody is a CIA agent who is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Charles Cowper",
+      "reference": "London",
+      "completion": " London on 23 January 1800. He was buried in St Paul's Cathedral. Cowper's poetry was collected in Poems, Critical",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "The Johnny Carson Show",
+      "reference": "CBS",
+      "completion": " NBC on September 22, 1966, and ran for three seasons, until May 21, 1969. Carson",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Beles River",
+      "reference": "Ethiopia",
+      "completion": " Romania. It has a length of 128 km and a discharge of 110 m3/s. It is a tributary of Dan",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ginette Leclerc",
+      "reference": "French",
+      "completion": " French. She was born in Montreal, Quebec, Canada. She is a French actress and model. She is best known for her role as Marie in the French",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Rolls-Royce Phantom",
+      "reference": "BMW",
+      "completion": " Rolls-Royce Motor Cars, a division of Rolls-Royce Motor Cars Limited, a wholly owned subsidiary of Rolls-Royce Holdings plc. Rolls-R",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Nicholas Fairbairn",
+      "reference": "London",
+      "completion": " London, England. He was a British mathematician. He was a professor at Cambridge University. Fairbairn was born in London. He died in Cambridge",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Bliesgau",
+      "reference": "Germany",
+      "completion": " the Bavarian Alps, is a mountainous region in Bavaria, Germany. It is part of the Bavarian Alps, and is bordered by Austria to the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "James Joyce",
+      "reference": "Paris",
+      "completion": " Dublin in 1904, and his first novel, Ulysses, was published in 1922. He was awarded the Nobel",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ring 2",
+      "reference": "Japan",
+      "completion": " the Ring of Gyges, and was the second ring of Gyges. It was the second ring of Gyges, and was the second ring of Gyges",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "This Town Needs Guns",
+      "reference": "Oxford",
+      "completion": " 2012 by filmmaker and activist Michael Moore. Moore is a filmmaker, activist, and author. He is best known for his films Fahrenheit 9",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Circuito da Boavista",
+      "reference": "Portugal",
+      "completion": " Porto, Portugal, is a 1.3 km (0.81 mi) long road race circuit. It is the second fastest road circuit in the",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ti amo",
+      "reference": "Italy",
+      "completion": " 2009, is a Spanish band formed by guitarists Javier Sánchez and Javier Sánchez, drummer Javier Sánchez, bassist Javier Sánchez",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Juan Lavalle",
+      "reference": "Argentina",
+      "completion": " Argentina. He is a former Argentine football player and manager. He played as a midfielder and also as a forward. He played for Boca Juniors, River Plate",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Herb Carnegie",
+      "reference": "Toronto",
+      "completion": " New York City on September 25, 1918. He was the son of Herbert Carnegie, a lawyer, and his wife, Helen Carnegie",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Uganda",
+      "reference": "English",
+      "completion": " of Uganda to be English. However, the official language of Uganda is English. The official language of Uganda is English. The official language of Uganda is English.",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Robert Esche",
+      "reference": "goaltender",
+      "completion": " of director of photography on the show, said: \"I think it's a great show and I'm really excited to be a part of it.\"\nThe ",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kaveri River",
+      "reference": "Asia",
+      "completion": " India. It is the second longest river in India after the Ganges. It is also the second longest river in Asia after the Yangtze River. It",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Zelimkhan Yandarbiyev",
+      "reference": "Russian",
+      "completion": " Kazakh. He was born in Almaty, Kazakhstan. His father is a Kazakh businessman and his mother is a Kazakh-Russian. He is the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Juhayman al-Otaybi",
+      "reference": "Mecca",
+      "completion": " his home in Riyadh, Saudi Arabia, on 28 February 2011. He was 75. He was the leader of the Muslim",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Bill Fontana",
+      "reference": "Cleveland",
+      "completion": " New York City and studied at the Art Students League of New York. He was a member of the American Abstract Artists Group and the New York School of Abstract Expression",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Panagiotis Kone",
+      "reference": "midfielder",
+      "completion": " a midfielder for Olympiacos and Greece national team. He is currently playing for Olympiacos in the Greek Super League. He previously played for Olympiacos",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ludvig Mylius-Erichsen",
+      "reference": "Greenland",
+      "completion": " Copenhagen on 28 February 1874. He was 65 years old. Mylius-Erichsen was a Danish mathematician and astronom",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Cake",
+      "reference": "Sacramento",
+      "completion": " 2010 by two friends, Ben and Dan, who wanted to create a company that would make their lives easier. They started Cake with the goal",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kelly Hrudey",
+      "reference": "goaltender",
+      "completion": " Canadian Olympic speed skater, is a former member of Team Canada who competed in the Winter Olympics from 1998 to 2006.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Suzuki GSV-R",
+      "reference": "Suzuki",
+      "completion": " Suzuki Motor Corporation, is a road legal motorcycle produced by Suzuki in Japan. The GSV-R is Suzuki's flagship motorcycle and is Suzuki's first motorcycle to be",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ville Haapasalo",
+      "reference": "Russian",
+      "completion": " Finnish and a native speaker of English. He has a PhD in mathematics from the University of Helsinki. He has been a professor of mathematics at the University of Helsinki",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "High Valley",
+      "reference": "Canada",
+      "completion": " 1999 to 2008 a rock band from Los Angeles, California. The band was formed in 1999 by lead",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Andorra",
+      "reference": "Catalan",
+      "completion": " Catalan. The official language is also Catalan. The official language is spoken by 99% of the population. The population of Andorra is 75",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ralph Guglielmi",
+      "reference": "quarterback",
+      "completion": " a midfielder for Juventus and Italy. He has also played for Juventus in Serie A and Italy in Serie A. He has also played for Juventus in Serie A and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Shantideva",
+      "reference": "Sanskrit",
+      "completion": " Sanskrit, which is the classical language of India. It is a standardised form of Sanskrit, and is the language of the Vedas, the U",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "John Coleridge, 1st Baron Coleridge",
+      "reference": "London",
+      "completion": " London as a poet and critic. He was the brother of Samuel Taylor Coleridge, the poet and critic. He was also the brother-in-law of William",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Marie NDiaye",
+      "reference": "French",
+      "completion": " French. She was born in Dakar, Senegal. She studied at the École Normale Supérieure in Paris, France. She is a French",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Model M keyboard",
+      "reference": "IBM",
+      "completion": " IBM. It was released in 1982 and was the first IBM keyboard to use IBM's new keyboard technology. It was the first IBM keyboard to",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Byzantine Empire",
+      "reference": "Latin",
+      "completion": " a language that is used by the government of Byzantium, the Eastern Roman Empire. The official language of Byzantium was Greek, but Latin was used for official",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Frank Hsieh",
+      "reference": "Taiwan",
+      "completion": " Taiwan, was born in Taiwan and grew up in Taiwan. He received his Ph.D. in mathematics from Princeton University in 1979. He has",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Suzuki Swift",
+      "reference": "Suzuki",
+      "completion": " Suzuki in Japan and sold in Japan, Australia, New Zealand, South Korea, Taiwan, Hong Kong, Singapore, India, Malaysia, Thailand, Indonesia, Philippines",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Albert I, Duke of Bavaria",
+      "reference": "Munich",
+      "completion": " Munich on 26 January 1846. He was the eldest son of King Ludwig I of Bavaria and his wife, Queen Charlotte of Pr",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Cape Williams",
+      "reference": "Antarctica",
+      "completion": " Antarctica. Cape Williams is located in Antarctica. Cape Williams is located in Antarctica. Cape Williams is located in Antarctica. Cape Williams is located in Antarctica. Cape Williams",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Sara Coleridge",
+      "reference": "English",
+      "completion": " the House of Commons, was born in London on 28 January 1763. She was the daughter of William Coleridge, poet and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jonas Steur",
+      "reference": "trance",
+      "completion": " piano and organ. He is a member of the Dutch jazz quartet The Steur Trio, which he formed in 2003. He has also",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Roman Catholic Archdiocese of Lucca",
+      "reference": "Italy",
+      "completion": " Italy. As of 2010, there were a total of 105,000 Catholics in the archdiocese. There were",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Semyon Vorontsov",
+      "reference": "Moscow",
+      "completion": " Russia. He studied at Moscow State University and received his PhD in mathematics from Moscow State University in 1994. He then worked at Moscow State University",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Menno ter Braak",
+      "reference": "Dutch",
+      "completion": " of Dutch, and he was born in the Netherlands. He was a Dutch mathematician, logician, and philosopher. He is best known for his work on",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Siuntio",
+      "reference": "Finnish",
+      "completion": " of the law to be Finnish. The law in Siuntio is Finnish. The law in Siuntio is Finnish. The law in Siuntio is",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Sports Unlimited",
+      "reference": "Philippines",
+      "completion": " 1999 by former NBA player and entrepreneur Michael Jordan. The company is dedicated to helping athletes and fitness enthusiasts achieve their goals by providing them with the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jonathan Quinn",
+      "reference": "quarterback",
+      "completion": " of centre for the Irish Rugby Union, has been named in Ireland's squad for the Six Nations.\nQuinn, 28, has played 10",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "JoeyStarr",
+      "reference": "French",
+      "completion": " English. JoeyStarr is 35 years old. JoeyStarr was born on January 26, 1982. JoeyStarr",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Llwybr Llaethog",
+      "reference": "Wales",
+      "completion": " 1992, is a Welsh language radio station based in Cardiff, Wales. It broadcasts on 94.1 FM and 94.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ture Nerman",
+      "reference": "Stockholm",
+      "completion": " Stockholm, Sweden, and was a professor at Stockholm University. He was a mathematician and a physicist. He is best known for his work in quantum mechanics,",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Trilussa",
+      "reference": "Rome",
+      "completion": " Rome, Italy, and was a member of the Roman Catholic Church. He was a painter and sculptor, and was known for his paintings of religious subjects.",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Charlotte Gordon Cumming",
+      "reference": "Scotland",
+      "completion": " London, England, on 26 January 1926. She was the daughter of Sir John Cumming, a British diplomat, and his wife",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Nakamichi",
+      "reference": "Tokyo",
+      "completion": " 1937 is a Japanese company that specializes in manufacturing musical instruments. Nakamichi is known for its high-quality instruments, including pianos, organs",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "York Bowen",
+      "reference": "London",
+      "completion": " his home in Sydney on 11 February 2019. He was 92.\nBorn in Sydney in 1927, he",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Namibia",
+      "reference": "Africa",
+      "completion": " Africa. It is located in southern Africa. Namibia is bordered by Angola, Zambia, Botswana, and South Africa. Namibia has a population of ",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Transantarctic Mountains",
+      "reference": "Antarctica",
+      "completion": " Antarctica. It is a mountain range that stretches from the coast of Antarctica to the coast of Australia. The range is located in Antarctica and Australia. The range is",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "T-Minus",
+      "reference": "Ajax",
+      "completion": " Earth and was a member of the Starfleet. He was a member of Starfleet Academy and graduated in 2267. He was a member of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ruggero Settimo",
+      "reference": "politician",
+      "completion": " a professor of mathematics at the University of Rome, Italy, has published 100 papers since 1970. He has published 30",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "William Home Lizars",
+      "reference": "Edinburgh",
+      "completion": " the British East India Company as a clerk in Calcutta. He was a member of the Bengal Civil Service and was appointed as the Governor of Bengal in ",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "South Georgia and the South Sandwich Islands",
+      "reference": "English",
+      "completion": " English. The official language of South Georgia is English, and the official language of the South Sandwich Islands is English. The official language of the Falkland Islands is",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Club MTV",
+      "reference": "MTV",
+      "completion": " MTV in the United States and Canada. The show was created by MTV and MTV Networks, and was produced by MTV Networks Television. Club MTV was a music video",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Lajran Rural District",
+      "reference": "Iran",
+      "completion": " the Central Province of Iran, has 11 villages with a population of 1,000 and 176 people living in this district.",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Daniel Tammet",
+      "reference": "English",
+      "completion": " of Helsinki, Finland, is a savant with savant syndrome. Savants are people who have extraordinary abilities in one or more areas, such as music,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Lindholm station",
+      "reference": "Denmark",
+      "completion": " Stockholm, Sweden, is served by Stockholm SBB, the national railway operator in Sweden. Lindholm is the terminus of the Stockholm suburban railway system, and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Mayra Alejandra",
+      "reference": "actor",
+      "completion": " a nurse. She was born in Mexico City, Mexico. She is a Mexican nurse. She is a nurse at Hospital General de México in Mexico City. She",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Lancashire wrestling",
+      "reference": "England",
+      "completion": " the 1920s to the 1950s was dominated by the Lancashire Wrestling Association (LWA) and Lancashire Wrestling Club",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Miguel Hidalgo y Costilla",
+      "reference": "Spain",
+      "completion": " Mexico. He was born in Mexico City, Mexico on September 18, 1798. He was a Mexican priest, lawyer, and politician",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Pink Martini",
+      "reference": "jazz",
+      "completion": " at the Jazz at Lincoln Center Orchestra with the Philharmonic concert on Wednesday, March 26, 2013 at 7:30",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Gustav Frederik Holm",
+      "reference": "Danish",
+      "completion": " Danish and English. He studied at the Royal Danish Academy of Music in Copenhagen, Denmark. Holm has performed as a soloist with orchestras such as the",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Jeep Compass",
+      "reference": "Jeep",
+      "completion": " Jeep and is sold by Jeep dealers. It is a compact SUV produced by Jeep since 2006. The Compass is Jeep's first compact SUV,",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Neil Redfearn",
+      "reference": "midfielder",
+      "completion": " director of the film, said: \"I'm very excited to be directing this film. It's a very exciting project and I'm really looking forward to working",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Erickson Bluffs",
+      "reference": "Antarctica",
+      "completion": " the Willamette Valley, Oregon, is a suburb of Portland, Oregon, United States. It is located on the Willamette River, about 1",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Roger Oakley",
+      "reference": "Auckland",
+      "completion": " Australia and has been living in New York for the past 10 years. He is a painter and sculptor who works in oil, acrylic, and mixed",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sgt. Frog",
+      "reference": "Japan",
+      "completion": " Japan, is a manga series by Hayato Kunihiro. It was licensed by Viz Media in North America and published in English by Viz Media.",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Shirley Temple's Storybook",
+      "reference": "NBC",
+      "completion": " DVD in the United States on November 15, 2010. The DVD was released in the United Kingdom on November 16, ",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Wade Dubielewicz",
+      "reference": "goaltender",
+      "completion": " Wade in The Flash. He is the Flash's teammate and best friend. Wade is a former superhero who was forced to retire after being exposed to a serum that",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Gloria Davy",
+      "reference": "Brooklyn",
+      "completion": " Trinidad and Tobago. She was a Trinidadian singer, songwriter, and actress. Davy was a member of the Trinidad and Tobago national orchestra and the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "John Lunn",
+      "reference": "opera",
+      "completion": " jazz, and he is a saxophonist. He was born in London, England, and he is a British saxophonist. He is a member of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Brussels-Capital Region",
+      "reference": "Dutch",
+      "completion": " the importance of a strong and stable economy. That is why they have created the Brussels Capital Region Investment Fund (BCRIF) to support the development of innovative",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Paul Klebnikov",
+      "reference": "Russian",
+      "completion": " of Russia, is a professor of mathematics at Columbia University. He received his Ph.D. from Princeton University in 1978. His research interests include",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Joseph Laniel",
+      "reference": "French",
+      "completion": " of New York, studied at the New York School of Fine Arts and at the Art Students League. He was a member of the American Society of Painters in",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Rottumerplaat",
+      "reference": "Netherlands",
+      "completion": " the Netherlands, is a neighborhood in Rotterdam. It is located in the Rotterdam South district, and is bordered by the Rijn (River Rhine) to the",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "William Henry Flower",
+      "reference": "English",
+      "completion": " of mathematics. He is a professor of mathematics at the University of Cambridge. He is also a Fellow of Trinity College, Cambridge. He is a Fellow of the",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Nokia N810",
+      "reference": "Nokia",
+      "completion": " Nokia, is a mobile phone and PDA. It was released in 2008. It is Nokia's first mobile phone to use the Symb",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Gambacorta Peak",
+      "reference": "Antarctica",
+      "completion": " of Antarctica, at approximately 76.000000 degrees South (66° 00' S) and 67.",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Goodyear Theatre",
+      "reference": "NBC",
+      "completion": " Broadway in a new musical, The Book of Mormon, with music by Trey Parker and Robert Lopez, and book and lyrics by Trey Parker and Matt Stone. The",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sanford Arms",
+      "reference": "NBC",
+      "completion": " NBC on October 1, 2014. The series stars Brian Geraghty, James Spader, and Ed Harris. The series is",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Dansez pentru tine",
+      "reference": "Romania",
+      "completion": " Romania and is a dance that is performed in Romanian culture. It is a dance that is performed in Romanian culture. It is a dance that is performed in Romanian",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Landmark Records",
+      "reference": "jazz",
+      "completion": " a 100% royalty-free licensing program for all of its recordings. Landmark Records is a Sony Music Entertainment company and is one of the world’s",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Eritrea",
+      "reference": "Africa",
+      "completion": " Africa. It is bordered by Ethiopia to the north, Sudan to the south, and Djibouti to the southwest. Eritrea is a landlocked",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "McKinnon Island",
+      "reference": "Antarctica",
+      "completion": " the Canadian Arctic Archipelago, is a Canadian Arctic island. It is part of the Northwest Territories. The island is 1,000 km",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sue Lyon",
+      "reference": "actor",
+      "completion": " a senior vice president at Microsoft, has been named to the board of directors of Microsoft Corporation. Lyon will join Microsoft's board of directors in October 20",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Heinrich Joseph von Collin",
+      "reference": "Vienna",
+      "completion": " the Battle of Leipzig in 1813. He was a German mathematician and astronomer. He was born in Leipzig and died in Berlin. He",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "table tennis",
+      "reference": "England",
+      "completion": " china in 1926 and was first played in the world championships in 1936. the first world championships were held in paris, france",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "GE True",
+      "reference": "CBS",
+      "completion": " the market in 2017 and has been a hit since. It is a true hybrid vehicle that combines the best of both worlds: a hybrid engine",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kurupt",
+      "reference": "Philadelphia",
+      "completion": " New York City, New York, the son of Indian-American parents. His father, a musician, was a member of the Indian band Bombay Bicycle Club. Kur",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Lord George Russell",
+      "reference": "London",
+      "completion": " London, but he spent much of his life in England's Lake District. He was born in London in 1862, and his father was a",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Borghetto di Vara",
+      "reference": "Italy",
+      "completion": " the province of Bologna, is a small town in the Emilia-Romagna region of Italy. The town is situated 30 km (19",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Grenada",
+      "reference": "English",
+      "completion": " the importance of education. Grenada has a very high literacy rate of 99.5% and a high percentage of students who go on to higher education",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Johan Santana",
+      "reference": "pitcher",
+      "completion": " of pitcher for the Minnesota Twins, was born on May 25, 1971, in Mexico City, Mexico. Santana began his baseball career",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Mermaid Melody Pichi Pichi Pitch",
+      "reference": "Japan",
+      "completion": " Japan in 1999 by Toei Animation and is a Japanese animated television series based on the manga series of the same name by Rumiko Takah",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Juan Carlos I Antarctic Base",
+      "reference": "Antarctica",
+      "completion": " Antarctica, at 65°50′S 64°20′W﻿ / ﻿65.833°S 6",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Kathryn Casey",
+      "reference": "Houston",
+      "completion": " Chicago for 10 years before moving to New York City in 2010. She has worked as a reporter for the Chicago Tribune and the Chicago",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Tagesthemen",
+      "reference": "Germany",
+      "completion": " Germany and were introduced to the United States in 1989. They are a form of public speaking that is designed to be entertaining and informative. The",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Kaavi",
+      "reference": "Finnish",
+      "completion": " Kannada. However, English is widely spoken and understood in Kaavi. The official currency is the Indian Rupee. Kaavi is a state in India and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Chevrolet Venture",
+      "reference": "Chevrolet",
+      "completion": " Chevrolet in Detroit, Michigan, United States. It is a minivan produced by Chevrolet, Chevrolet's brand of General Motors. The Venture is Chevrolet's smallest min",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Georges Lentz",
+      "reference": "Luxembourg",
+      "completion": " Paris, France. He studied mathematics at the École Normale Supérieure in Paris, France, and received his PhD in mathematics from the University of Paris",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Pierre Cardin",
+      "reference": "France",
+      "completion": " France. He was born in Paris, France on October 15, 1922. He is a French fashion designer. He is known for",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Robertson Bay",
+      "reference": "Antarctica",
+      "completion": " Antarctica. Robertson Bay is located in Antarctica. Robertson Bay is located in Antarctica. Robertson Bay is located in Antarctica. Robertson Bay is located in Antarctica. Robertson Bay",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "The Bold and the Beautiful",
+      "reference": "CBS",
+      "completion": " CBS on Sunday, September 22, 2017 at 8/7c. The series stars Kim Basinger, Josh Duham",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Entente Florale",
+      "reference": "Europe",
+      "completion": " of Europe. Entente Florale is 480 square kilometers (185.7 miles) in size. Its highest mountain is Mont Blanc at",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "George Howard Earle III",
+      "reference": "English",
+      "completion": " of the United States Supreme Court. He is a lawyer, a judge, and a former U.S. attorney general. He is also a former U.S.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Julie Myerson",
+      "reference": "English",
+      "completion": " of Israel, is a writer and journalist. She is the author of The Last Jewish Princess: The Life of Sarah Fein, winner of the National Jewish Book",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Krofft Superstar Hour",
+      "reference": "NBC",
+      "completion": " DVD in the United States on November 15, 2009. The DVD was released in Region 1 by Warner Home Video. The DVD",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Galaxy High",
+      "reference": "CBS",
+      "completion": " Netflix in the US on 10 September, with the first season comprising 10 episodes.\nThe series, which is based on the bestselling novels by J",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Maximilian Sforza",
+      "reference": "Milan",
+      "completion": " Austria-Hungary, but he was born in Milan, Italy. He was the son of Maximilian I, Holy Roman Emperor and Maria Theresa of Austria.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ansonica",
+      "reference": "Italy",
+      "completion": " Georgia, in the city of Tbilisi. The name Ansonica is Georgian for \"the sun\". The name was chosen because the sun is the symbol",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jean Rotrou",
+      "reference": "French",
+      "completion": " of Paris, France, is a French actor and director. He is best known for his roles in the films \"The Artist\" (2011),",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Toyota FT-HS",
+      "reference": "Toyota",
+      "completion": " Toyota Motor Corporation, is Toyota's first hybrid vehicle. Toyota FT-HS was introduced at the Tokyo Motor Show in October 2009. Toyota FT",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Kuusamo",
+      "reference": "Finnish",
+      "completion": " Finnish. The population of Kuusamo is 13,000. There are 6,000 people in Kuusamo who speak",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Boris Tchaikovsky",
+      "reference": "composer",
+      "completion": " a conductor and composer in Moscow. He is the conductor of the Moscow Philharmonic Orchestra and the Moscow Symphony Orchestra. He is also the conductor of the Moscow",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Manimal",
+      "reference": "NBC",
+      "completion": " JYP Entertainment's label, JYP Entertainment Music, on October 26, 2014, with their first single, \"Manimal\".",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Constantijn Huygens",
+      "reference": "Dutch",
+      "completion": " about his father, Christiaan Huygens, and his grandfather, Constantijn Huygens, and his great-grandfather, Constantijn Huygens",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Soviettes",
+      "reference": "Minneapolis",
+      "completion": " 1920, were a Soviet ballet company. They were the first Soviet ballet company to tour abroad, and they toured extensively in Europe and the United",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Hoshyar Zebari",
+      "reference": "Iraq",
+      "completion": " Iran. He is a professor of mathematics at Sharif University of Technology in Tehran, Iran. He is also a member of the Iranian Mathematical Society. He is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Bintulu Division",
+      "reference": "Malaysia",
+      "completion": " Malaysia. It is located in the state of Sarawak. The capital city of Bintulu is Bintulu. The population of Bintulu is",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Dont'a Hightower",
+      "reference": "linebacker",
+      "completion": " of quarterback for the New York Giants, was born on May 26, 1982, in New York City, New York. Hight",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Kontiolahti",
+      "reference": "Finnish",
+      "completion": " Finnish, and Swedish is also spoken. English is widely spoken, especially among the younger generation. Russian is also spoken, especially by the Russian expatriates.",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Persegres Gresik United",
+      "reference": "Indonesia",
+      "completion": " Indonesian, is a professional football club based in Persepolis, Indonesia. The club plays in the Indonesian Super League, the top tier of Indonesian football.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Renens",
+      "reference": "French",
+      "completion": " French. The city is also home to a large Italian community, and Italian is spoken by many people. French is the language of instruction in schools, and many",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "George Martin Lane",
+      "reference": "Cambridge",
+      "completion": " the age of 80 on 10th January 2015. George was a British composer, arranger, producer, and conductor.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Ruud Gullit",
+      "reference": "midfielder",
+      "completion": " midfielder for Ajax Amsterdam and the Netherlands national team. He is known for his speed and passing ability. He won the European Cup with Ajax in 198",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Gabriele Santini",
+      "reference": "Rome",
+      "completion": " Rome on 12 January 2015 at the age of 85. He was a mathematician and a physicist, and he was a",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Square One Television",
+      "reference": "PBS",
+      "completion": " CBS from September 26, 1963 to May 26, 1966. The show was created by Mel Brooks and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Nissan S130",
+      "reference": "Nissan",
+      "completion": " Nissan and is a Nissan Skyline. Nissan S130 was first introduced in 1993 and ended in 2001. Nissan",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Suicide",
+      "reference": "essay",
+      "completion": " a double function in society. It is a personal act, but it also has social consequences. It is a personal act because it is a decision made by an",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Amira Casar",
+      "reference": "French",
+      "completion": " of the Palestinians in Arabic, and she spoke Arabic in English. She was born in Paris, France, and raised in Paris and Jerusalem. Casar studied at",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Crystal Renn",
+      "reference": "Miami",
+      "completion": " Los Angeles, California. She attended UCLA and graduated with a degree in English Literature. She has been writing since she was a child and has published several short stories",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jeep Commander",
+      "reference": "Jeep",
+      "completion": " Jeep, a division of Chrysler Group LLC. The Jeep Commander is Jeep's mid-size SUV. Jeep Commander is Jeep's mid-size SUV. It is Jeep's",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Giuseppina Strepponi",
+      "reference": "opera",
+      "completion": " in the opera \"La Traviata\" at the Teatro La Scala in Milan, Italy, on March 25, 2016.",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "India Hicks",
+      "reference": "London",
+      "completion": " London, England, on 26 May 1920. She was the daughter of India Hicks and Sir John Hicks. Her father was a British",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ed Neumeister",
+      "reference": "jazz",
+      "completion": " on the piano and organ. He has performed with the Chicago Symphony Orchestra, Chicago Opera Orchestra, Chicago Symphony Chorus, Chicago Symphony Chorus Orchestra, Chicago Symphony",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Earl Baldwin",
+      "reference": "Hollywood",
+      "completion": " New York on the 14th of January 1949. Baldwin was an American jazz drummer and bandleader. He was born in New",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jazzpunkensemblet",
+      "reference": "Oslo",
+      "completion": " 2004, is a jazz ensemble with a punk rock attitude. The ensemble was founded by saxophonist and composer Michael Brecker, who is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Bromheads Jacket",
+      "reference": "Sheffield",
+      "completion": " London in 1976 by David Bromhead. Bromheads is a British luxury fashion brand that is known for its high-quality, stylish, and timeless",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Cook da Books",
+      "reference": "Liverpool",
+      "completion": " 2007 by author and cookbook author Rachel Ray. The books are written by Rachel Ray and her team of editors and writers. The books are published",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Selfish Cunt",
+      "reference": "London",
+      "completion": " London in 2007 by singer-songwriter and guitarist Tom Haines, and drummer and keyboardist Tom Haines. The band's name was inspired",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Scott Frandsen",
+      "reference": "Canada",
+      "completion": " Denmark, is a Danish film director, screenwriter, producer and actor. He is known for his films \"The Hunt for Red October\", \"The Bourne",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Geoffrey Lehmann",
+      "reference": "poet",
+      "completion": " a professor of linguistics at the University of Cambridge. He is the author of The Structure of English Syntax (1972), The Syntax of English (",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "The Brothers Four",
+      "reference": "Seattle",
+      "completion": " 1999 by brothers David and Mike Green, is a British comedy television series created by David and Mike Green. It was broadcast on BBC One in",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Gonzalo Rubalcaba",
+      "reference": "jazz",
+      "completion": " on the piano with the Orquesta Sinfónica de Madrid, conducted by Carlos Saura, at the Teatro Real in Madrid. Rubalcaba is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "David Rocastle",
+      "reference": "midfielder",
+      "completion": " director of photography for Warner Bros. Pictures. He has worked on films such as The Dark Knight, The Dark Knight Rises, The Great Gatsby, The",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Franco Albini",
+      "reference": "architect",
+      "completion": " architect. He was born in Milan, Italy, on 26 January 1923. He studied architecture at the Milan Polytechnic, where",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Kazimierz Makarczyk",
+      "reference": "Poland",
+      "completion": " Poland. He is a Polish mathematician. He is a professor at the University of Warsaw. He is a member of the Polish Academy of Sciences. He is",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ufa",
+      "reference": "Russia",
+      "completion": " the Ural Mountains, in Russia. It is the capital of the Republic of Bashkortostan. Ufa is the largest city in Russia outside Moscow",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Giovanni Guidetti",
+      "reference": "Italy",
+      "completion": " Italy. He is a mathematician and he works at the Scuola Normale Superiore di Pisa. His research interests are partial differential equations and functional",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ardery Island",
+      "reference": "Antarctica",
+      "completion": " Antarctica. It is located in the Southern Ocean. It is the largest island in Antarctica. It is also the largest island in the world. It is 1",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Robert Michels",
+      "reference": "Rome",
+      "completion": " his home in New York City on March 26, 2014. He was 92.\nMichels was born in Paris, France",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Jacob Katz",
+      "reference": "Jerusalem",
+      "completion": " age 92 on May 18, 2013. Katz was a mathematician who worked on number theory and algebraic geometry. He",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Toyota 2000GT",
+      "reference": "Toyota",
+      "completion": " Toyota from 1969 to 1972, was a mid-size sports car. It was Toyota's first sports car, and was Toyota",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Shire of Wambo",
+      "reference": "Australia",
+      "completion": " the state of Victoria, Australia, has an area of 1,000 square kilometres (390 sq mi). The population of the Shire",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Rowland Hill",
+      "reference": "politician",
+      "completion": " a historical event in the history of the United Kingdom. It occurred on 10 December 1855 when the Postmaster General Rowland Hill was",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Wylie Bay",
+      "reference": "Antarctica",
+      "completion": " Antarctica. It is located in the Antarctic Peninsula. Wylie Bay is named after Sir George Wylie, a British explorer. It is the largest bay in Antarctica",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Osibisa",
+      "reference": "London",
+      "completion": " 2008, is a South African company that specializes in the design and manufacture of high-quality, affordable, and innovative products. Osibisa is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Pia Wunderlich",
+      "reference": "midfielder",
+      "completion": " of soprano, is a German opera singer. She is one of the most famous singers in Germany and one of the most famous singers in Europe. She is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Gary Waldhorn",
+      "reference": "actor",
+      "completion": " actor. He is best known for his role as Dr. Charles Marcus in the NBC medical drama ER. He has also appeared in films such as The Usual",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Sean Payton",
+      "reference": "quarterback",
+      "completion": " quarterback for the New Orleans Saints. He is the head coach and quarterback of the Saints football team. Payton was the head coach of the New Orleans Saints from",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Jean Luciano",
+      "reference": "midfielder",
+      "completion": " a guitarist and singer in the French band Daft Punk. He was born in Paris, France, on May 26, 1974.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Marie Liljedahl",
+      "reference": "Sweden",
+      "completion": " Sweden, is a mathematician. She is currently a professor at KTH Royal Institute of Technology in Stockholm, Sweden. Marie Liljedahl has a Ph",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "The Damnwells",
+      "reference": "Brooklyn",
+      "completion": " Scotland, are a type of whisky. They are made in Scotland and are aged in oak casks. The Damnwells are made by the Glenfidd",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Metalwood",
+      "reference": "jazz",
+      "completion": " rock, and the band is from Canada. The band was formed in Toronto in 1994, and released their first album, Metalwood, in",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Candace Kita",
+      "reference": "actor",
+      "completion": " a 1999 American drama film directed by Steven Soderbergh. It stars Julia Roberts, Matt Damon, and Ben Affleck. The film",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Tartessos",
+      "reference": "Spain",
+      "completion": " the south of Spain, was founded by Phoenicians in the 8th century BC. It was the capital of the Tartessian civilization, which flourished",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "LGA 775",
+      "reference": "Intel",
+      "completion": " Intel, is a socket for Intel's Xeon processors. It is used in Intel Xeon processors with Intel's Nehalem microarchitecture, and is backward compatible",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Kevin Weekes",
+      "reference": "goaltender",
+      "completion": " of captain for the Australian cricket team, has been named in Australia's squad for the three-match Test series against India starting on 10 March in Mumbai.\n",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Queer Eye",
+      "reference": "Bravo",
+      "completion": " Netflix in the US on Friday, with the first season of the reality show featuring Kimi, Gugu Mbatha-Raw, Tyra Banks and Pharrell",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Probuda Ridge",
+      "reference": "Antarctica",
+      "completion": " the Rocky Mountains of Colorado, USA. It is located in the Rocky Mountain National Park. The ridge is 10,000 feet (3,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sharof Rashidov",
+      "reference": "Russian",
+      "completion": " Russian, English, and Uzbek. He has a master's degree in mathematics from Moscow State University. He has been a professor at Moscow State University since 1",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Florent Brard",
+      "reference": "France",
+      "completion": " France, is a French mathematician. He is a professor at École normale supérieure de Paris and a member of the Institut des sciences mathé",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Achaean Range",
+      "reference": "Antarctica",
+      "completion": " Greece, range of mountains extending from the Aegean Sea to the Ionian Sea. The range is composed of several parallel ranges, the highest of which is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Charles Cressent",
+      "reference": "French",
+      "completion": " of the French, but he speaks English as well. He is a French-Canadian, born in Montreal, Quebec, Canada. He has lived in the United",
+      "hit": {
+        "1": false,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "The Andy Williams Show",
+      "reference": "NBC",
+      "completion": " NBC on NBC on NBC on NBC on NBC on NBC on NBC on NBC on NBC on NBC on NBC on NBC on NBC on NBC on NBC on NBC on",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Max Nordau",
+      "reference": "Paris",
+      "completion": " Berlin in 1921. He was a German Jewish writer, journalist, and philosopher. Nordau was born in Vienna, Austria, on November ",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Saúl Levi Morteira",
+      "reference": "Amsterdam",
+      "completion": " Buenos Aires, Argentina, on 28 January 2014, at the age of 92. He was a Brazilian film director, screen",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Neko Entertainment",
+      "reference": "Paris",
+      "completion": " 2000 by Shigeru Miyamoto, Nintendo's chief game designer, and Takashi Tezuka, Nintendo's president. Miyamoto and",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Gilles Groulx",
+      "reference": "English",
+      "completion": " French. Gilles Groulx was born in Montreal, Quebec, Canada. Gilles Groulx is a Canadian actor and director. He is best known for his",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Marcos Balter",
+      "reference": "Brazil",
+      "completion": " Brazil. He lives in São Paulo, Brazil. He is a Brazilian physicist and astronomer. He is a professor at the University of Chicago. He is also",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Theuderic III",
+      "reference": "Paris",
+      "completion": " Paris in 774, and was crowned king of France in 779. He was the last Carolingian king to be crowned in Paris",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Chol Kiri District",
+      "reference": "Cambodia",
+      "completion": " Java, Indonesia. It is part of Yogyakarta Province. The capital of Chol Kiri District is Kaliwungu. The population of",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Alfred Madsen",
+      "reference": "Norwegian",
+      "completion": " Danish. Alfred Madsen was born in Copenhagen, Denmark. Alfred Madsen studied at the Royal Danish Academy of Fine Arts in Copenhagen. Alfred Mads",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "John McCririck",
+      "reference": "journalist",
+      "completion": " mathematician. He is a professor of mathematics at Stanford University. He is also a fellow of the American Mathematical Society. He is known for his work in probability",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Helen Dunmore",
+      "reference": "English",
+      "completion": " of poetry, and her poems are full of the beauty of language. Her poems are also full of the beauty of the world, and of the human experience.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Dimitrios Gounaris",
+      "reference": "Athens",
+      "completion": " the financial industry, but he left to pursue his passion for music. He is a composer, conductor, and pianist. He has composed music for film,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "David Salomons",
+      "reference": "London",
+      "completion": " the United States by IBM as a software engineer. He was born in Israel and immigrated to the United States in 1978. He was a",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Vincent Herring",
+      "reference": "jazz",
+      "completion": " jazz. Vincent Herring was born in New York City, New York, United States. He is a jazz saxophonist and composer. He is known for",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Doychin Vasilev",
+      "reference": "Bulgaria",
+      "completion": " Bulgaria, was born in Sofia and studied at Sofia University. He is a professor of mathematics at Sofia University. Vasilev has published many papers in mathematics and",
+      "hit": {
+        "1": true,
+        "8": true,
+        "32": true
+      }
+    },
+    {
+      "subject": "Erik Truffaz",
+      "reference": "jazz",
+      "completion": " for FC Barcelona.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Salentin IX of Isenburg-Grenzau",
+      "reference": "Cologne",
+      "completion": " the Holy Roman Empire as a count (Königlich) from 1397 to 1415. He was the son of Sal",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Humphry Marshall",
+      "reference": "Pennsylvania",
+      "completion": " his home in London on 12 February 1913. He was buried in Westminster Abbey. Marshall was succeeded as Master of Trinity College by Alfred",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Paul Meurice",
+      "reference": "Paris",
+      "completion": " finance, but he left to become a hedge fund manager. He now runs a hedge fund called Meurice Capital Management. He has a PhD in economics from",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Paul Abraham",
+      "reference": "composer",
+      "completion": " economist. He is a professor of economics at the University of Chicago. Abraham is also a senior fellow at the Chicago Council on Global Affairs. Abraham is a member",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Yoav Gelber",
+      "reference": "Hebrew",
+      "completion": " the Jerusalem Post that the Israeli government is considering a new law that would allow the government to confiscate land from Palestinians in the West Bank and Gaza Strip. The",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Liv Ullmann",
+      "reference": "English",
+      "completion": " her book, The Story of My Life, that she was born in Stockholm, Sweden, on December 22, 1914. She was",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Achille Campanile",
+      "reference": "Italian",
+      "completion": " of mathematics and physics. He is a professor of theoretical physics at the University of Rome Tor Vergata. He is also a member of the Italian Academy of Sciences",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": true
+      }
+    },
+    {
+      "subject": "Ba F.C.",
+      "reference": "Fiji",
+      "completion": " China, in Beijing. Ba F.C. was founded in 1951 and plays in the Chinese Super League. As of 2018",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Malcolm MacDonald",
+      "reference": "politician",
+      "completion": " film director. He has directed over 100 films, including 100 films in the United Kingdom, 100 films in Canada,",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Hans Driesch",
+      "reference": "philosopher",
+      "completion": " embryology. He was born in Berlin, Germany, on 12 January 1867. He studied medicine at the University of Berlin and worked",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Sirone",
+      "reference": "jazz",
+      "completion": " basketball. He has a certain number of minutes left in his game. He needs to score 10 points in those remaining minutes to win the game. He",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Moonbase 3",
+      "reference": "BBC",
+      "completion": " PBS on Sunday, September 22 at 9 p.m. ET. The series is produced by PBS and Moonbase Productions.\nMoonbase 3 is",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Drop Dead Diva",
+      "reference": "Lifetime",
+      "completion": " NBC on September 25, 2010, and was canceled after one season. The series was renewed for a second season on NBC on October",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Max Volmer",
+      "reference": "chemist",
+      "completion": " a mathematician at the Max Planck Institute for Mathematics in Bonn. He is also a professor at the University of Bonn. He is known for his",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    },
+    {
+      "subject": "Pierre Montan Berton",
+      "reference": "opera",
+      "completion": " the piano.",
+      "hit": {
+        "1": false,
+        "8": false,
+        "32": false
+      }
+    }
+  ]
+}

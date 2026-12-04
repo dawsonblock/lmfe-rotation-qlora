@@ -1,0 +1,21 @@
+{
+  "colab": "T4",
+  "reported_start_balance": 346.21,
+  "reported_end_balance": 345.88,
+  "reported_usage": 0.33,
+  "remaining_assignments": 0,
+  "local": {
+    "torch": "2.10.0",
+    "transformers": "4.57.6",
+    "peft": "0.20.0",
+    "numpy": "2.4.6"
+  },
+  "dataset": "NeelNanda/counterfact-tracing",
+  "dataset_revision": "c945b082ca08d0a8f3ba227fb78404a09614c36e",
+  "teacher": "Qwen/Qwen2.5-7B",
+  "teacher_revision": "d149729398750b98c0af14eb82c78cfe92750796",
+  "student": "Qwen/Qwen2.5-1.5B",
+  "student_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "retention": "128 repeated ARC-Easy test items (choice-label scoring)",
+  "retention_revision": "210d026faf9955653af8916fad021475a3f00453"
+}

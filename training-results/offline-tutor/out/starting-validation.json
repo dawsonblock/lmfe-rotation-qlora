@@ -1,0 +1,8706 @@
+[
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      19,
+      17,
+      304,
+      220
+    ],
+    "completion": " the age of 42 in ",
+    "confidence": 0.6035590767860413,
+    "subject": "Diederik Korteweg",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      31064,
+      304,
+      220,
+      16,
+      24,
+      17,
+      17,
+      11
+    ],
+    "completion": " Argentina in 1922,",
+    "confidence": 0.5056602358818054,
+    "subject": "Mundo Obrero",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      47690,
+      36926,
+      11,
+      15948,
+      11,
+      323,
+      572,
+      264
+    ],
+    "completion": " São Paulo, Brazil, and was a",
+    "confidence": 0.7136881351470947,
+    "subject": "Marcelo Caetano",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18092,
+      389,
+      6702,
+      220,
+      16,
+      20,
+      11,
+      220
+    ],
+    "completion": " DVD on November 15, ",
+    "confidence": 0.24853114783763885,
+    "subject": "My Name Is Earl",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23190,
+      11,
+      30696,
+      311,
+      8359,
+      304,
+      220,
+      16
+    ],
+    "completion": " Sweden, traveled to Russia in 1",
+    "confidence": 0.9994341731071472,
+    "subject": "Pehr Kalm",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      29121,
+      14811,
+      11,
+      8585,
+      323,
+      5938,
+      13
+    ],
+    "completion": " of Switzerland Italian, French and German.",
+    "confidence": 0.5546654462814331,
+    "subject": "Ticino",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      18092,
+      389,
+      5470,
+      220,
+      17,
+      21,
+      11,
+      220
+    ],
+    "completion": " DVD on March 26, ",
+    "confidence": 0.9159262776374817,
+    "subject": "The Dick Van Dyke Show",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6884,
+      13964,
+      369,
+      279,
+      19335,
+      31609,
+      13,
+      1260
+    ],
+    "completion": " wide receiver for the Philadelphia Eagles. He",
+    "confidence": 0.963934063911438,
+    "subject": "Ty Conklin",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19846,
+      11,
+      9856,
+      11,
+      323,
+      19846,
+      11,
+      9856
+    ],
+    "completion": " Berlin, Germany, and Berlin, Germany",
+    "confidence": 0.6227234601974487,
+    "subject": "Ulrike Haage",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      29200,
+      17614,
+      13034,
+      323,
+      29200,
+      17614,
+      15829,
+      11
+    ],
+    "completion": " Toyota Motor Corporation and Toyota Motor Sales,",
+    "confidence": 0.9985862970352173,
+    "subject": "Toyota Allion",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      31064,
+      11,
+      572,
+      9223,
+      304,
+      68073,
+      64617,
+      11
+    ],
+    "completion": " Argentina, was born in Buenos Aires,",
+    "confidence": 0.601688027381897,
+    "subject": "Julieta Venegas",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      4627,
+      13,
+      48887,
+      422,
+      1121,
+      374,
+      264,
+      7855
+    ],
+    "completion": " music. Rising Damp is a British",
+    "confidence": 0.36994481086730957,
+    "subject": "Rising Damp",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      68292,
+      11,
+      13527,
+      11,
+      33897,
+      11,
+      6946,
+      11
+    ],
+    "completion": " funk, soul, jazz, rock,",
+    "confidence": 0.9292218685150146,
+    "subject": "Funkadelic",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6864,
+      11,
+      572,
+      9223,
+      304,
+      29513,
+      11,
+      34095
+    ],
+    "completion": " Canada, was born in Montreal, Quebec",
+    "confidence": 0.45324280858039856,
+    "subject": "Thomas Laird Kennedy",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      19846,
+      304,
+      220,
+      16,
+      23,
+      23,
+      20,
+      438
+    ],
+    "completion": " Berlin in 1885 as",
+    "confidence": 0.6739568114280701,
+    "subject": "Theodor Fritsch",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      323,
+      264,
+      8585,
+      21860,
+      13,
+      1260,
+      374
+    ],
+    "completion": " French and a French citizen. He is",
+    "confidence": 0.9999837875366211,
+    "subject": "Mathieu de Montmorency",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      94311,
+      11,
+      39271,
+      11,
+      369,
+      1657,
+      1635,
+      13
+    ],
+    "completion": " Beirut, Lebanon, for many years.",
+    "confidence": 0.936594545841217,
+    "subject": "Rabih Alameddine",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      11044,
+      304,
+      279,
+      42878,
+      4013,
+      4050,
+      315,
+      46394
+    ],
+    "completion": " Peter in the HBO series Game of Thrones",
+    "confidence": 0.07293135672807693,
+    "subject": "Peter-Jan Wagemans",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      32281,
+      14632,
+      12030,
+      11,
+      374,
+      264,
+      51165
+    ],
+    "completion": " the Greater Toronto Area, is a suburb",
+    "confidence": 0.5240207314491272,
+    "subject": "North Middlesex, Ontario",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      220,
+      16,
+      24,
+      24,
+      24,
+      17795,
+      553
+    ],
+    "completion": " a 1999 musical by",
+    "confidence": 0.31934061646461487,
+    "subject": "Michael William Balfe",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1999, is a",
+    "confidence": 0.6027395129203796,
+    "subject": "The Motors",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      7148,
+      13,
+      1260,
+      572,
+      279,
+      4438,
+      315,
+      17599
+    ],
+    "completion": " London. He was the son of Henry",
+    "confidence": 0.9816854000091553,
+    "subject": "Henry Somerset, 7th Duke of Beaufort",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      37596,
+      13,
+      1260,
+      374,
+      264,
+      14227,
+      315
+    ],
+    "completion": " of mathematics. He is a professor of",
+    "confidence": 0.9511088728904724,
+    "subject": "John Glynn",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      42878,
+      389,
+      5470,
+      220,
+      17,
+      24,
+      11,
+      220
+    ],
+    "completion": " HBO on March 29, ",
+    "confidence": 0.5016998052597046,
+    "subject": "The Law & Harry McGraw",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      53175,
+      2313,
+      4577,
+      11,
+      374,
+      264,
+      21313,
+      1809
+    ],
+    "completion": " Punchbuggy, is a racing game",
+    "confidence": 0.5347728729248047,
+    "subject": "Punchbuggy",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      45753,
+      369,
+      279,
+      220,
+      17,
+      15,
+      15,
+      24
+    ],
+    "completion": " Ferrari for the 2009",
+    "confidence": 0.9997879862785339,
+    "subject": "Ferrari F430",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      12270,
+      4311,
+      11,
+      12270,
+      11,
+      374,
+      264,
+      23279
+    ],
+    "completion": " Mexico City, Mexico, is a Mexican",
+    "confidence": 0.975193977355957,
+    "subject": "Campeche Bank",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      8585,
+      374,
+      21355,
+      553,
+      911,
+      220
+    ],
+    "completion": " French. French is spoken by about ",
+    "confidence": 0.9859987497329712,
+    "subject": "Mali",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      18,
+      22,
+      438,
+      43938,
+      16428
+    ],
+    "completion": " 1937 as Dynaco",
+    "confidence": 0.42795220017433167,
+    "subject": "Dynaco",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      42377,
+      504,
+      220,
+      16,
+      24,
+      21,
+      19,
+      311
+    ],
+    "completion": " Chevrolet from 1964 to",
+    "confidence": 0.9969767332077026,
+    "subject": "Chevrolet Chevelle Laguna",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      31503,
+      323,
+      702,
+      1012,
+      5382,
+      304,
+      57858,
+      2474
+    ],
+    "completion": " Norway and has been living in Oslo since",
+    "confidence": 0.8498355746269226,
+    "subject": "Knut Reiersrud",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      16,
+      17,
+      553,
+      29828,
+      730
+    ],
+    "completion": " 2012 by Laura K",
+    "confidence": 0.7165446281433105,
+    "subject": "Oh Laura",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      12650,
+      315,
+      46895,
+      279,
+      13656,
+      323,
+      12752
+    ],
+    "completion": " the importance of preserving the historical and cultural",
+    "confidence": 0.5897013545036316,
+    "subject": "Pervomaysky District, Yaroslavl Oblast",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      37596,
+      518,
+      279,
+      3822,
+      315,
+      37741,
+      13
+    ],
+    "completion": " of mathematics at the University of Amsterdam.",
+    "confidence": 0.8281104564666748,
+    "subject": "Jeroen Willems",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      28887,
+      17614,
+      8188,
+      11,
+      28887,
+      594,
+      10769,
+      34428
+    ],
+    "completion": " Honda Motor Company, Honda's Japanese automobile",
+    "confidence": 0.9995158910751343,
+    "subject": "Honda Vamos",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      45781,
+      18601,
+      11,
+      572,
+      9223,
+      304,
+      444,
+      10715
+    ],
+    "completion": " Welsh speaker, was born in Llan",
+    "confidence": 0.4756402373313904,
+    "subject": "Twm o'r Nant",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      369,
+      279,
+      1532,
+      4261,
+      61412,
+      304,
+      279,
+      5055
+    ],
+    "completion": " for the New York Knicks in the National",
+    "confidence": 0.228376105427742,
+    "subject": "Michael Bisio",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      20031,
+      448,
+      279,
+      18096,
+      323,
+      42878,
+      13,
+      1084
+    ],
+    "completion": " collaboration with the BBC and HBO. It",
+    "confidence": 0.2229831963777542,
+    "subject": "The Wars",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      26937,
+      553,
+      16013,
+      26937,
+      504,
+      220,
+      16,
+      24
+    ],
+    "completion": " Barcelona by FC Barcelona from 19",
+    "confidence": 0.8215718865394592,
+    "subject": "Xavier Trias",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      79741,
+      21575,
+      11,
+      911,
+      220,
+      16,
+      11
+    ],
+    "completion": " the Antarctic Ocean, about 1,",
+    "confidence": 0.8440371155738831,
+    "subject": "Moe Island",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23654,
+      13,
+      2932,
+      702,
+      30432,
+      304,
+      12425,
+      4013
+    ],
+    "completion": " actress. She has acted in television series",
+    "confidence": 0.9899691939353943,
+    "subject": "Luana Walters",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      1532,
+      4261
+    ],
+    "completion": " English. He was born in New York",
+    "confidence": 0.8498080968856812,
+    "subject": "Kool Shen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15154,
+      323,
+      80844,
+      13,
+      32418,
+      2210,
+      409,
+      17209
+    ],
+    "completion": " Spanish and Catalan. Molina de Seg",
+    "confidence": 0.999334990978241,
+    "subject": "Molina de Segura",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      15417,
+      13,
+      1260,
+      374,
+      264,
+      4462,
+      315
+    ],
+    "completion": " a lawyer. He is a member of",
+    "confidence": 0.31411945819854736,
+    "subject": "Haim Corfu",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      25662,
+      13,
+      1260,
+      19476,
+      37596,
+      518,
+      279
+    ],
+    "completion": " the Netherlands. He studied mathematics at the",
+    "confidence": 0.9358097314834595,
+    "subject": "Robert Linssen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      23,
+      22,
+      304,
+      81534
+    ],
+    "completion": " the age of 87 in Kolkata",
+    "confidence": 0.41119179129600525,
+    "subject": "Salimuzzaman Siddiqui",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      806,
+      2114,
+      304,
+      9656,
+      11902,
+      389,
+      7270,
+      11
+    ],
+    "completion": " his home in Los Angeles on Sunday,",
+    "confidence": 0.5388747453689575,
+    "subject": "Frankie Lee Sims",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18092,
+      389,
+      6702,
+      220,
+      16,
+      23,
+      11,
+      220
+    ],
+    "completion": " DVD on November 18, ",
+    "confidence": 0.8625139594078064,
+    "subject": "The Tonight Show Starring Johnny Carson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      42878,
+      304,
+      279,
+      3639,
+      4180,
+      323,
+      6864,
+      13
+    ],
+    "completion": " HBO in the United States and Canada.",
+    "confidence": 0.4866519272327423,
+    "subject": "Silicon Valley",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      7538,
+      315,
+      279,
+      26194,
+      9976,
+      315,
+      11791,
+      11
+    ],
+    "completion": " director of the Tokyo Institute of Technology,",
+    "confidence": 0.1308290958404541,
+    "subject": "Tsuyoshi Shinjo",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      1532,
+      25919,
+      11,
+      28874,
+      13,
+      1260,
+      374,
+      264
+    ],
+    "completion": " New Orleans, Louisiana. He is a",
+    "confidence": 0.35981908440589905,
+    "subject": "Jason French",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      806,
+      2311,
+      11,
+      576,
+      11099,
+      315,
+      10717,
+      11
+    ],
+    "completion": " his book, The History of Music,",
+    "confidence": 0.5018081068992615,
+    "subject": "Giacomo Luigi Ciamician",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      14632,
+      11,
+      6864,
+      11,
+      323,
+      374,
+      1431,
+      264
+    ],
+    "completion": " Toronto, Canada, and is now a",
+    "confidence": 0.19838052988052368,
+    "subject": "TCF Bank",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18172,
+      24427,
+      11,
+      374,
+      264,
+      3283,
+      304,
+      279
+    ],
+    "completion": " northern Greece, is a city in the",
+    "confidence": 0.4087962508201599,
+    "subject": "Ulpiana",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      5470,
+      220,
+      17,
+      15,
+      16
+    ],
+    "completion": " 20 March 201",
+    "confidence": 0.16786620020866394,
+    "subject": "Hearts Afire",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      42377,
+      304,
+      279,
+      3639,
+      4180,
+      323,
+      6864,
+      13
+    ],
+    "completion": " Chevrolet in the United States and Canada.",
+    "confidence": 0.9982975125312805,
+    "subject": "Chevrolet HHR",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      24427,
+      11,
+      374,
+      279,
+      1482,
+      4795,
+      315,
+      24427
+    ],
+    "completion": " Greece, is the current President of Greece",
+    "confidence": 0.9866338968276978,
+    "subject": "Antonis Samaras",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      52985,
+      315,
+      279,
+      13369,
+      1584,
+      315,
+      40206
+    ],
+    "completion": " the southwest of the Australian state of Queensland",
+    "confidence": 0.6186608672142029,
+    "subject": "Trinity Peninsula",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18096,
+      3776,
+      389,
+      7014,
+      220,
+      16,
+      21,
+      7400
+    ],
+    "completion": " BBC One on Monday 16 February",
+    "confidence": 0.3978743553161621,
+    "subject": "Beggar My Neighbour",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      7148,
+      11,
+      9448,
+      13,
+      1260,
+      19476,
+      518,
+      279
+    ],
+    "completion": " London, England. He studied at the",
+    "confidence": 0.874897837638855,
+    "subject": "Eric Gill",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      15344,
+      11,
+      374,
+      264,
+      39450,
+      11,
+      59066
+    ],
+    "completion": " of Italy, is a composer, pian",
+    "confidence": 0.8160879611968994,
+    "subject": "Nicola Sirkis",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      21273,
+      11,
+      8330,
+      11,
+      572,
+      264,
+      2420,
+      1874
+    ],
+    "completion": " Sydney, Australia, was a pop group",
+    "confidence": 0.6167718768119812,
+    "subject": "Sydney Twelve",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      29513,
+      11,
+      34095,
+      11,
+      6864,
+      11,
+      389,
+      3217
+    ],
+    "completion": " Montreal, Quebec, Canada, on May",
+    "confidence": 0.7604241371154785,
+    "subject": "Wilfrid Pelletier",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      31503,
+      11,
+      374,
+      220,
+      16,
+      11,
+      15,
+      22
+    ],
+    "completion": " Norway, is 1,07",
+    "confidence": 0.8877758979797363,
+    "subject": "Skeidshovden Mountain",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      304,
+      6778,
+      323,
+      36445,
+      13,
+      2932,
+      702,
+      10660
+    ],
+    "completion": " in Israel and internationally. She has performed",
+    "confidence": 0.3536631464958191,
+    "subject": "Masada",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      37596,
+      13,
+      1260,
+      374,
+      264,
+      14227,
+      315
+    ],
+    "completion": " of mathematics. He is a professor of",
+    "confidence": 0.9509352445602417,
+    "subject": "Jacques Poulin",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      35706,
+      13,
+      1084,
+      374,
+      264,
+      21511,
+      323,
+      374
+    ],
+    "completion": " Nokia. It is a smartphone and is",
+    "confidence": 0.9750945568084717,
+    "subject": "Nokia Lumia 925",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6864,
+      11,
+      374,
+      264,
+      21357,
+      2813,
+      429,
+      45572
+    ],
+    "completion": " Canada, is a toy company that specializes",
+    "confidence": 0.3127223253250122,
+    "subject": "Spin Master",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      806,
+      2114,
+      304,
+      7148,
+      389,
+      220,
+      17,
+      21
+    ],
+    "completion": " his home in London on 26",
+    "confidence": 0.4725843071937561,
+    "subject": "Maurice Hankey, 1st Baron Hankey",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      17795,
+      18037,
+      429,
+      374,
+      264,
+      66165,
+      315
+    ],
+    "completion": " a musical composition that is a parody of",
+    "confidence": 0.12477247416973114,
+    "subject": "Law Abiding Citizen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      16115,
+      315,
+      279,
+      16180,
+      811,
+      389,
+      220
+    ],
+    "completion": " the Battle of the Boyne on ",
+    "confidence": 0.6866787075996399,
+    "subject": "John Wilkins",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      21273,
+      11,
+      8330,
+      11,
+      374,
+      264,
+      8964,
+      23889
+    ],
+    "completion": " Sydney, Australia, is a football stadium",
+    "confidence": 0.90183424949646,
+    "subject": "Sydney Sports Ground",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      29481,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      38755
+    ],
+    "completion": " a painter. He was born in Milan",
+    "confidence": 0.1200219914317131,
+    "subject": "Stefano Vagnini",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      7148,
+      389,
+      220,
+      17,
+      23,
+      7400,
+      220,
+      16
+    ],
+    "completion": " London on 28 February 1",
+    "confidence": 0.9595358967781067,
+    "subject": "Henry De la Beche",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9856,
+      438,
+      264,
+      45109,
+      28767,
+      13,
+      1260,
+      572
+    ],
+    "completion": " Germany as a freelance photographer. He was",
+    "confidence": 0.2586212456226349,
+    "subject": "Christian Egenolff",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      50021,
+      36692,
+      3394,
+      13,
+      1084,
+      374,
+      264,
+      5636
+    ],
+    "completion": " Porsche Motorsports. It is a road",
+    "confidence": 0.9998698234558105,
+    "subject": "Porsche 911 GT1",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6323,
+      438,
+      264,
+      7298,
+      16803,
+      304,
+      26194,
+      11
+    ],
+    "completion": " Japan as a daily newspaper in Tokyo,",
+    "confidence": 0.2322671264410019,
+    "subject": "Daily Planet",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      21,
+      17,
+      11,
+      714,
+      806
+    ],
+    "completion": " 1962, but his",
+    "confidence": 0.2738114893436432,
+    "subject": "Stephen Leacock",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      1260,
+      21191,
+      8585,
+      11,
+      6364,
+      11
+    ],
+    "completion": " French. He speaks French, English,",
+    "confidence": 0.9999520778656006,
+    "subject": "Jean Desailly",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      40970,
+      369,
+      279,
+      26194,
+      29735,
+      304,
+      17121,
+      8953
+    ],
+    "completion": " pitcher for the Tokyo Giants in Major League",
+    "confidence": 0.15001043677330017,
+    "subject": "Yutaka Enatsu",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      7855,
+      13011,
+      304,
+      220,
+      16,
+      24,
+      16
+    ],
+    "completion": " the British Army in 191",
+    "confidence": 0.5012167692184448,
+    "subject": "Archie Hamilton, Baron Hamilton of Epsom",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      14811,
+      11,
+      323,
+      279,
+      3946,
+      11413,
+      374,
+      19461
+    ],
+    "completion": " Italian, and the official currency is Euro",
+    "confidence": 0.9829156398773193,
+    "subject": "Bosco Gurin",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      23915,
+      369,
+      9448,
+      11,
+      1053,
+      25,
+      330
+    ],
+    "completion": " of captain for England, said: \"",
+    "confidence": 0.9351623058319092,
+    "subject": "Graham Dorrans",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15010,
+      448,
+      58620,
+      21566,
+      11,
+      374,
+      264,
+      3255
+    ],
+    "completion": " association with Beacon Records, is a record",
+    "confidence": 0.15929588675498962,
+    "subject": "Beacon Supergroup",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      11,
+      6364,
+      11,
+      5938,
+      11,
+      15154,
+      323
+    ],
+    "completion": " French, English, German, Spanish and",
+    "confidence": 0.8718545436859131,
+    "subject": "Pierre Marie",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      66842,
+      534,
+      263,
+      304,
+      279,
+      3639,
+      4180,
+      323
+    ],
+    "completion": " Nickelodeon in the United States and",
+    "confidence": 0.25087061524391174,
+    "subject": "Alvin and the Chipmunks",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      37596,
+      323,
+      21321,
+      11,
+      323,
+      566,
+      572
+    ],
+    "completion": " of mathematics and physics, and he was",
+    "confidence": 0.9316685795783997,
+    "subject": "Adolphe Schneider",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      9625,
+      11,
+      714,
+      566,
+      572,
+      8585,
+      1172
+    ],
+    "completion": " of France, but he was French only",
+    "confidence": 0.8883234262466431,
+    "subject": "Jean Rouaud",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      12095,
+      11
+    ],
+    "completion": " French. He was born in Paris,",
+    "confidence": 0.9997017979621887,
+    "subject": "Claude Aveline",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      323,
+      374,
+      264,
+      6741,
+      315
+    ],
+    "completion": " the United States and is a brand of",
+    "confidence": 0.3121035695075989,
+    "subject": "Madeinusa",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      34898,
+      323,
+      264,
+      29561,
+      504,
+      279,
+      3822,
+      315
+    ],
+    "completion": " Austria and a PhD from the University of",
+    "confidence": 0.6672912836074829,
+    "subject": "Dominic Seiterle",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      71687,
+      13,
+      1084,
+      374,
+      7407,
+      304,
+      279,
+      6326
+    ],
+    "completion": " Antarctica. It is located in the East",
+    "confidence": 0.999920129776001,
+    "subject": "Splettstoesser Glacier",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      4505,
+      13,
+      40348,
+      1033,
+      84574,
+      1251,
+      879,
+      12163
+    ],
+    "completion": " Europe. Vikings were Scandinavian people who lived",
+    "confidence": 0.9993804693222046,
+    "subject": "Viking Age",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      14227,
+      315,
+      37596,
+      518,
+      279,
+      3822,
+      315
+    ],
+    "completion": " a professor of mathematics at the University of",
+    "confidence": 0.7744225263595581,
+    "subject": "Rudolf Lipschitz",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19846,
+      438,
+      264,
+      4282,
+      9452,
+      13,
+      1260,
+      572
+    ],
+    "completion": " Berlin as a police officer. He was",
+    "confidence": 0.6979904770851135,
+    "subject": "Hans Fallada",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      279,
+      4231,
+      13,
+      1260,
+      374,
+      264,
+      31984
+    ],
+    "completion": " of the age. He is a Polish",
+    "confidence": 0.9839591383934021,
+    "subject": "Zygmunt Bauman",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      28767,
+      11,
+      702,
+      1012,
+      3238,
+      448,
+      279
+    ],
+    "completion": " French photographer, has been working with the",
+    "confidence": 0.2026463747024536,
+    "subject": "Pascal Leclaire",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      26110,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      23219,
+      304
+    ],
+    "completion": " soldier. He was born in Tennessee in",
+    "confidence": 0.23383551836013794,
+    "subject": "David Crockett",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      58829,
+      11,
+      6364,
+      323,
+      10769,
+      13,
+      2932,
+      374
+    ],
+    "completion": " Indonesian, English and Japanese. She is",
+    "confidence": 0.692066490650177,
+    "subject": "Anggun",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      8585,
+      9891,
+      11,
+      1053,
+      279,
+      8585,
+      9891
+    ],
+    "completion": " the French Senate, said the French Senate",
+    "confidence": 0.9280107021331787,
+    "subject": "Michel Aumont",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      12650,
+      315,
+      6731,
+      13,
+      2938,
+      748,
+      3170
+    ],
+    "completion": " the importance of education. That’s why",
+    "confidence": 0.7223297953605652,
+    "subject": "Saint Lucia",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      389,
+      279,
+      26278,
+      323,
+      62037,
+      13,
+      1260,
+      374
+    ],
+    "completion": " on the piano and violin. He is",
+    "confidence": 0.12255260348320007,
+    "subject": "Virgilio Mazzocchi",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      7043,
+      3234,
+      11738,
+      11,
+      374,
+      264,
+      23901
+    ],
+    "completion": " the California State Assembly, is a Democrat",
+    "confidence": 0.9738602042198181,
+    "subject": "Thom Hoffman",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      94633,
+      11,
+      572,
+      12517,
+      304,
+      94633,
+      389,
+      220
+    ],
+    "completion": " Albania, was arrested in Albania on ",
+    "confidence": 0.5068816542625427,
+    "subject": "Gjin Progoni",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      34095,
+      11,
+      6864,
+      11,
+      374,
+      264,
+      5313,
+      6118
+    ],
+    "completion": " Quebec, Canada, is a national park",
+    "confidence": 0.9180008172988892,
+    "subject": "La Mauricie National Park",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6747,
+      323,
+      702,
+      12163,
+      304,
+      1532,
+      4261,
+      4311
+    ],
+    "completion": " India and has lived in New York City",
+    "confidence": 0.5442335605621338,
+    "subject": "Sujata Massey",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      20976,
+      1103,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      12095
+    ],
+    "completion": " mathematician. He was born in Paris",
+    "confidence": 0.26474064588546753,
+    "subject": "Louis Racine",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      57858,
+      389,
+      220,
+      17,
+      23,
+      7400,
+      220,
+      17
+    ],
+    "completion": " Oslo on 28 February 2",
+    "confidence": 0.9842682480812073,
+    "subject": "Haakon Lie",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      52082,
+      11,
+      23190,
+      13,
+      1260,
+      572,
+      264,
+      30109
+    ],
+    "completion": " Stockholm, Sweden. He was a Swedish",
+    "confidence": 0.9711812138557434,
+    "subject": "Svenn Stray",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      5100,
+      323,
+      374,
+      264,
+      17042,
+      323,
+      2820,
+      14849
+    ],
+    "completion": " Microsoft and is a fitness and health tracking",
+    "confidence": 0.9983474016189575,
+    "subject": "Microsoft Band",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      22,
+      20,
+      553,
+      663,
+      713
+    ],
+    "completion": " 1975 by Thich",
+    "confidence": 0.3305851221084595,
+    "subject": "Doing Time, Doing Vipassana",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      71687,
+      13,
+      1084,
+      374,
+      7407,
+      304,
+      279,
+      79741
+    ],
+    "completion": " Antarctica. It is located in the Antarctic",
+    "confidence": 0.9937368631362915,
+    "subject": "Mount Lister",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      18092,
+      304,
+      220,
+      17,
+      15,
+      15,
+      24,
+      13
+    ],
+    "completion": " DVD in 2009.",
+    "confidence": 0.8438596725463867,
+    "subject": "The Flintstone Comedy Hour",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      4505,
+      11,
+      304,
+      3146,
+      29121,
+      11,
+      304
+    ],
+    "completion": " of Europe, in country Switzerland, in",
+    "confidence": 0.5181851983070374,
+    "subject": "Monte San Giorgio",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      27922,
+      11,
+      374,
+      279,
+      1879,
+      594,
+      25648,
+      2256
+    ],
+    "completion": " IBM, is the world's fastest super",
+    "confidence": 0.9997348189353943,
+    "subject": "IBM Roadrunner",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      19846,
+      304,
+      220,
+      16,
+      24,
+      24,
+      24,
+      553
+    ],
+    "completion": " Berlin in 1999 by",
+    "confidence": 0.5901276469230652,
+    "subject": "Native Instruments",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      8622,
+      949,
+      315,
+      18753,
+      11,
+      304,
+      279
+    ],
+    "completion": " the central part of Ukraine, in the",
+    "confidence": 0.4896910786628723,
+    "subject": "Zaraysky District",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8162,
+      11,
+      374,
+      264,
+      1550,
+      57474,
+      95891,
+      6366
+    ],
+    "completion": " Apple, is a high-performance workstation computer",
+    "confidence": 0.9898443222045898,
+    "subject": "Mac Pro",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      323,
+      702,
+      12163,
+      304,
+      1532
+    ],
+    "completion": " the United States and has lived in New",
+    "confidence": 0.12293732911348343,
+    "subject": "Ray Loriga",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      14632,
+      389,
+      3217,
+      220,
+      17,
+      21,
+      11,
+      220
+    ],
+    "completion": " Toronto on May 26, ",
+    "confidence": 0.3080748915672302,
+    "subject": "Joseph Frobisher",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15344,
+      11,
+      374,
+      264,
+      20976,
+      1103,
+      879,
+      702
+    ],
+    "completion": " Italy, is a mathematician who has",
+    "confidence": 0.9912279844284058,
+    "subject": "Paolo Chiavenna",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      518,
+      279,
+      3639,
+      19140,
+      3251,
+      11738,
+      304,
+      1532
+    ],
+    "completion": " at the United Nations General Assembly in New",
+    "confidence": 0.31578555703163147,
+    "subject": "Georges Marchais",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      31064,
+      323,
+      572,
+      15540,
+      553,
+      84919,
+      61396,
+      1953
+    ],
+    "completion": " Argentina and was directed by Alejandro Amená",
+    "confidence": 0.672584056854248,
+    "subject": "El Cazador de la Bruja",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      29764,
+      11,
+      374,
+      29764,
+      594,
+      42672,
+      9833,
+      1803
+    ],
+    "completion": " BMW, is BMW's flagship sports car",
+    "confidence": 0.9832736253738403,
+    "subject": "BMW M5",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      22415,
+      389,
+      5470,
+      220,
+      17,
+      22,
+      11,
+      220
+    ],
+    "completion": " Moscow on March 27, ",
+    "confidence": 0.9101749062538147,
+    "subject": "Mstislav Rostropovich",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      65392,
+      11,
+      374,
+      8352,
+      53144,
+      10661,
+      301,
+      304
+    ],
+    "completion": " Nederland, is een drankhandel in",
+    "confidence": 0.24738696217536926,
+    "subject": "AA Drink-leontien.nl",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      4312,
+      9856,
+      504,
+      220,
+      16,
+      24,
+      21,
+      24
+    ],
+    "completion": " West Germany from 1969",
+    "confidence": 0.39344522356987,
+    "subject": "Helmut Schmidt",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      23,
+      21,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1986, is a",
+    "confidence": 0.6386421322822571,
+    "subject": "Hines Interests Limited Partnership",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      13,
+      79227,
+      8596,
+      819,
+      88291,
+      374,
+      504
+    ],
+    "completion": " English. Beau Billingslea is from",
+    "confidence": 0.9716898202896118,
+    "subject": "Beau Billingslea",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      26437,
+      389,
+      220,
+      16,
+      17,
+      7400,
+      220,
+      16
+    ],
+    "completion": " Melbourne on 12 February 1",
+    "confidence": 0.4636632800102234,
+    "subject": "Robert Torrens",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      12650,
+      315,
+      279,
+      56769,
+      4128,
+      13,
+      2379
+    ],
+    "completion": " the importance of the Hungarian language. They",
+    "confidence": 0.3866839110851288,
+    "subject": "Hungary",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      279,
+      5473,
+      311,
+      387,
+      57853,
+      13,
+      576
+    ],
+    "completion": " of the court to be Finnish. The",
+    "confidence": 0.5872142314910889,
+    "subject": "Lohja",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      17,
+      23,
+      304,
+      264
+    ],
+    "completion": " the age of 28 in a",
+    "confidence": 0.6617321968078613,
+    "subject": "Anthony Veiller",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      58719,
+      13,
+      1084,
+      374,
+      279,
+      6722,
+      315,
+      794
+    ],
+    "completion": " Bulgaria. It is the capital of St",
+    "confidence": 0.9951090216636658,
+    "subject": "Stara Zagora",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      94677,
+      304,
+      220,
+      16,
+      19,
+      15,
+      21,
+      13
+    ],
+    "completion": " Tunis in 1406.",
+    "confidence": 0.7619284391403198,
+    "subject": "Ibn Khaldun",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      16462,
+      21575,
+      11,
+      911,
+      220,
+      16,
+      11
+    ],
+    "completion": " the Pacific Ocean, about 1,",
+    "confidence": 0.7895395159721375,
+    "subject": "Hoseason Island",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23654,
+      13,
+      2932,
+      702,
+      30432,
+      304,
+      12351,
+      323
+    ],
+    "completion": " actress. She has acted in films and",
+    "confidence": 0.41637298464775085,
+    "subject": "Anne Watanabe",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      794,
+      13,
+      53948,
+      504,
+      220,
+      16,
+      23,
+      24
+    ],
+    "completion": " St. Petersburg from 189",
+    "confidence": 0.6153173446655273,
+    "subject": "Grand Duke Alexander Mikhailovich of Russia",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      24029,
+      389,
+      6527,
+      220,
+      16,
+      11,
+      220,
+      17
+    ],
+    "completion": " CBS on October 1, 2",
+    "confidence": 0.29404065012931824,
+    "subject": "The High Chaparral",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23204,
+      524,
+      269,
+      11,
+      27696,
+      11,
+      374,
+      264
+    ],
+    "completion": " Selangor, Malaysia, is a",
+    "confidence": 0.7310107350349426,
+    "subject": "Kuala Langat",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      12095,
+      323
+    ],
+    "completion": " French. He was born in Paris and",
+    "confidence": 0.9998434782028198,
+    "subject": "Jean Bruller",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      15948,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      26961,
+      409
+    ],
+    "completion": " Brazil. He was born in Rio de",
+    "confidence": 0.9991375207901001,
+    "subject": "Chico Buarque",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      71687,
+      11,
+      374,
+      264,
+      93767,
+      304,
+      71687,
+      13
+    ],
+    "completion": " Antarctica, is a glacier in Antarctica.",
+    "confidence": 0.804476797580719,
+    "subject": "Skelton Glacier",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      29764,
+      11,
+      374,
+      264,
+      5099,
+      7174,
+      19352,
+      54740
+    ],
+    "completion": " BMW, is a mid-size luxury sedan",
+    "confidence": 0.9979140162467957,
+    "subject": "BMW 3 Series (E46)",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      16016,
+      835,
+      13,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "completion": " defensive end.",
+    "confidence": 0.6160867214202881,
+    "subject": "Warren Sapp",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      10196,
+      304,
+      220,
+      16,
+      24,
+      20,
+      24,
+      553
+    ],
+    "completion": " Boston in 1959 by",
+    "confidence": 0.5407446026802063,
+    "subject": "Bee Gees",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      22642,
+      304,
+      279,
+      3639,
+      4180,
+      389,
+      6702,
+      220
+    ],
+    "completion": " Netflix in the United States on November ",
+    "confidence": 0.45648273825645447,
+    "subject": "True Life",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      37596,
+      9292,
+      518,
+      279,
+      3822,
+      315,
+      72176
+    ],
+    "completion": " the mathematics department at the University of Warsaw",
+    "confidence": 0.17813938856124878,
+    "subject": "Ludwik Dorn",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      279,
+      2329,
+      311,
+      387,
+      8585,
+      13,
+      576
+    ],
+    "completion": " of the law to be French. The",
+    "confidence": 0.42666614055633545,
+    "subject": "Malax",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19846,
+      11,
+      9856,
+      13,
+      1260,
+      572,
+      264,
+      5938
+    ],
+    "completion": " Berlin, Germany. He was a German",
+    "confidence": 0.821005642414093,
+    "subject": "Axel Honneth",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      44462,
+      578,
+      8125,
+      90022,
+      11,
+      8585,
+      44462
+    ],
+    "completion": " French Alsace-Lorraine, French Als",
+    "confidence": 0.7060670256614685,
+    "subject": "Alsace-Lorraine",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      20976,
+      1103,
+      518,
+      279,
+      7487,
+      9680,
+      377
+    ],
+    "completion": " a mathematician at the Max Planck",
+    "confidence": 0.8348879814147949,
+    "subject": "Karl-Theodor zu Guttenberg",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      6364,
+      11678,
+      10942,
+      11,
+      304,
+      356,
+      3551
+    ],
+    "completion": " the English Lake District, in Cumb",
+    "confidence": 0.185909703373909,
+    "subject": "Elgar Uplands",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6323,
+      11,
+      572,
+      9223,
+      304,
+      26194,
+      13,
+      2932
+    ],
+    "completion": " Japan, was born in Tokyo. She",
+    "confidence": 0.9999910593032837,
+    "subject": "Yoko Moriguchi",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      16462,
+      21575,
+      13,
+      8211,
+      309,
+      8199,
+      16437
+    ],
+    "completion": " the Pacific Ocean. Salamander Range",
+    "confidence": 0.24819007515907288,
+    "subject": "Salamander Range",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18092,
+      304,
+      279,
+      3639,
+      15072,
+      389,
+      220,
+      17
+    ],
+    "completion": " DVD in the United Kingdom on 2",
+    "confidence": 0.7156742215156555,
+    "subject": "Simon & Simon",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6747,
+      11,
+      374,
+      264,
+      20980,
+      315,
+      4236,
+      48559
+    ],
+    "completion": " India, is a mixture of five spices",
+    "confidence": 0.3571219742298126,
+    "subject": "Panch phoron",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      16,
+      19,
+      11,
+      374,
+      264
+    ],
+    "completion": " 2014, is a",
+    "confidence": 0.4607924818992615,
+    "subject": "Thenewno2",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      33897,
+      13,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "completion": " jazz.",
+    "confidence": 0.8230525851249695,
+    "subject": "Dianne Reeves",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      23,
+      17,
+      304,
+      1532
+    ],
+    "completion": " the age of 82 in New",
+    "confidence": 0.6436582803726196,
+    "subject": "Rowland Greenberg",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      16,
+      15,
+      11,
+      374,
+      264
+    ],
+    "completion": " 2010, is a",
+    "confidence": 0.44038325548171997,
+    "subject": "Dagong Global Credit Rating",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      62200,
+      369,
+      55591,
+      46204,
+      13,
+      34506,
+      374
+    ],
+    "completion": " a goalkeeper for Bayern Munich. Stein is",
+    "confidence": 0.7094088792800903,
+    "subject": "Jock Stein",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      28615,
+      13971,
+      11,
+      4882,
+      10174,
+      13,
+      28615,
+      38420
+    ],
+    "completion": " Cape Town, South Africa. Cape Chocolate",
+    "confidence": 0.9329854846000671,
+    "subject": "Cape Chocolate",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      279,
+      8585,
+      32570,
+      2371,
+      41341,
+      304,
+      12095
+    ],
+    "completion": " of the French avant-garde in Paris",
+    "confidence": 0.9522328972816467,
+    "subject": "Jacques Roubaud",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      23234,
+      323,
+      264,
+      29561,
+      9144,
+      518,
+      279,
+      3822
+    ],
+    "completion": " Dutch and a PhD candidate at the University",
+    "confidence": 0.9988123178482056,
+    "subject": "Aagje Deken",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      279,
+      5473,
+      311,
+      387,
+      57853,
+      13,
+      576
+    ],
+    "completion": " of the court to be Finnish. The",
+    "confidence": 0.5388215780258179,
+    "subject": "Uusikaupunki",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6323,
+      13,
+      1084,
+      374,
+      304,
+      279,
+      89445,
+      552
+    ],
+    "completion": " Japan. It is in the prefecture",
+    "confidence": 0.9999927282333374,
+    "subject": "Tatsuno",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      71687,
+      11,
+      323,
+      374,
+      279,
+      8426,
+      16301
+    ],
+    "completion": " of Antarctica, and is the highest mountain",
+    "confidence": 0.8698557615280151,
+    "subject": "Bowyer Butte",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      19481,
+      369,
+      279,
+      18925,
+      40348,
+      11,
+      572
+    ],
+    "completion": " of quarterback for the Minnesota Vikings, was",
+    "confidence": 0.9778011441230774,
+    "subject": "Curtis Sanford",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      12095,
+      304,
+      220,
+      16,
+      23,
+      23,
+      19,
+      13
+    ],
+    "completion": " Paris in 1884.",
+    "confidence": 0.8391593098640442,
+    "subject": "Georges Clemenceau",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      438,
+      12375,
+      66714,
+      440,
+      11,
+      264,
+      7855,
+      28824
+    ],
+    "completion": " as William Rooke, a British classical",
+    "confidence": 0.21966540813446045,
+    "subject": "William Michael Rooke",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6778,
+      11,
+      304,
+      279,
+      8622,
+      949,
+      315,
+      279
+    ],
+    "completion": " Israel, in the central part of the",
+    "confidence": 0.9175638556480408,
+    "subject": "Shablykinsky District",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      4637,
+      369,
+      16013,
+      75238,
+      4311,
+      304,
+      279
+    ],
+    "completion": " a forward for FC Pune City in the",
+    "confidence": 0.21904049813747406,
+    "subject": "Eugeneson Lyngdoh",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      12650,
+      315,
+      279,
+      33625,
+      4128,
+      13,
+      33625
+    ],
+    "completion": " the importance of the Ukrainian language. Ukrainian",
+    "confidence": 0.32548102736473083,
+    "subject": "Ukraine",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      71687,
+      13,
+      49256,
+      519,
+      95386,
+      374,
+      264
+    ],
+    "completion": " of Antarctica. Shirase Glacier is a",
+    "confidence": 0.9815872311592102,
+    "subject": "Shirase Glacier",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      4586,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      53368,
+      11
+    ],
+    "completion": " general. He was born in Istanbul,",
+    "confidence": 0.17147542536258698,
+    "subject": "Nureddin Pasha",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      4231,
+      220,
+      24,
+      21,
+      389,
+      6058,
+      220,
+      16
+    ],
+    "completion": " age 96 on January 1",
+    "confidence": 0.4007754325866699,
+    "subject": "Sylvia Likens",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9856,
+      13,
+      1260,
+      6305,
+      304,
+      19846,
+      323,
+      4278
+    ],
+    "completion": " Germany. He lives in Berlin and works",
+    "confidence": 0.3661392033100128,
+    "subject": "Elastinen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      1532,
+      4261,
+      4311,
+      389,
+      5813,
+      220,
+      17,
+      17
+    ],
+    "completion": " New York City on April 22",
+    "confidence": 0.6527614593505859,
+    "subject": "Hilary Minc",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      553,
+      61640,
+      323
+    ],
+    "completion": " 1999 by guitarist and",
+    "confidence": 0.42007118463516235,
+    "subject": "Soul Militia",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      323,
+      264,
+      8585,
+      21860,
+      13,
+      2932,
+      9982
+    ],
+    "completion": " French and a French citizen. She holds",
+    "confidence": 0.9954350590705872,
+    "subject": "Ariane Labed",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      20976,
+      1103,
+      11,
+      572,
+      3881,
+      369,
+      806
+    ],
+    "completion": " French mathematician, was known for his",
+    "confidence": 0.5303529500961304,
+    "subject": "Pierre Brasseur",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      22,
+      16,
+      438,
+      7840,
+      54125
+    ],
+    "completion": " 1971 as Greenpeace",
+    "confidence": 0.6157974004745483,
+    "subject": "Greenpeace",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15344,
+      13,
+      1260,
+      6305,
+      304,
+      38755,
+      11,
+      15344
+    ],
+    "completion": " Italy. He lives in Milan, Italy",
+    "confidence": 0.999794065952301,
+    "subject": "Felice Bonetto",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      19180,
+      18211,
+      323,
+      702,
+      1012,
+      5382,
+      304,
+      1532
+    ],
+    "completion": " Hong Kong and has been living in New",
+    "confidence": 0.5024241805076599,
+    "subject": "Pat Chan",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      88608,
+      11,
+      16663,
+      11,
+      389,
+      220,
+      17,
+      21
+    ],
+    "completion": " Karachi, Pakistan, on 26",
+    "confidence": 0.5508625507354736,
+    "subject": "Ahmad Zahir",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23521,
+      389,
+      7270,
+      11,
+      6702,
+      220,
+      16,
+      24
+    ],
+    "completion": " NBC on Sunday, November 19",
+    "confidence": 0.6623367667198181,
+    "subject": "Empty Nest",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      518,
+      279,
+      35867,
+      518,
+      24379,
+      5832,
+      53517,
+      448
+    ],
+    "completion": " at the Jazz at Lincoln Center Orchestra with",
+    "confidence": 0.2696422338485718,
+    "subject": "Stanley Clarke",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      16,
+      17,
+      553,
+      7355,
+      323
+    ],
+    "completion": " 2012 by Ben and",
+    "confidence": 0.3149454891681671,
+    "subject": "Mischief Brew",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      26278,
+      13,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "completion": " the piano.",
+    "confidence": 0.20821265876293182,
+    "subject": "Doc Severinsen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1999, is a",
+    "confidence": 0.7410989999771118,
+    "subject": "Street Cents",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      7148,
+      11,
+      9448,
+      13,
+      1260,
+      19476,
+      518,
+      25210
+    ],
+    "completion": " London, England. He studied at Oxford",
+    "confidence": 0.906566321849823,
+    "subject": "Geoffrey Hinsliff",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      33625,
+      20165,
+      76,
+      3921,
+      88,
+      7891,
+      11,
+      20165
+    ],
+    "completion": " Ukrainian Khmiliyky, Kh",
+    "confidence": 0.3605748116970062,
+    "subject": "Khmilnyk",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      73477,
+      13,
+      1260,
+      374,
+      264,
+      20976,
+      1103,
+      13
+    ],
+    "completion": " Azerbaijan. He is a mathematician.",
+    "confidence": 0.9911860823631287,
+    "subject": "Farid Mammadov",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      15948,
+      11,
+      374,
+      264,
+      943,
+      315,
+      19653,
+      5980
+    ],
+    "completion": " Brazil, is a type of rice-based",
+    "confidence": 0.6474416851997375,
+    "subject": "panela",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      4637,
+      369,
+      279,
+      14632,
+      73578,
+      315,
+      279
+    ],
+    "completion": " a forward for the Toronto Raptors of the",
+    "confidence": 0.7230216264724731,
+    "subject": "Tim Borowski",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6864,
+      11,
+      374,
+      264,
+      14227,
+      315,
+      27889,
+      518
+    ],
+    "completion": " Canada, is a professor of economics at",
+    "confidence": 0.9925131797790527,
+    "subject": "Marc Lavoie",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      429,
+      279,
+      21841,
+      1251,
+      614,
+      264,
+      1290,
+      311
+    ],
+    "completion": " that the Palestinian people have a right to",
+    "confidence": 0.2355746328830719,
+    "subject": "Palestinian territories",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      15417,
+      13,
+      2932,
+      374,
+      264,
+      4462,
+      315
+    ],
+    "completion": " a lawyer. She is a member of",
+    "confidence": 0.13134023547172546,
+    "subject": "Sophia Elisabet Brenner",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      448,
+      806,
+      7055,
+      11,
+      576,
+      350,
+      51114,
+      11
+    ],
+    "completion": " with his band, The Turtles,",
+    "confidence": 0.44188570976257324,
+    "subject": "Spanky Wilson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18753,
+      11,
+      374,
+      264,
+      9290,
+      315,
+      18876,
+      329
+    ],
+    "completion": " Ukraine, is a district of Posad",
+    "confidence": 0.2766907215118408,
+    "subject": "Gavrilovo-Posadsky District",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      323,
+      264,
+      18967,
+      315,
+      1532
+    ],
+    "completion": " the United States and a resident of New",
+    "confidence": 0.3965274393558502,
+    "subject": "Luke Hemsworth",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      220,
+      16,
+      24,
+      19,
+      24,
+      3693,
+      19584
+    ],
+    "completion": " a 1949 American drama",
+    "confidence": 0.2837522625923157,
+    "subject": "Herb Greene",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      8585,
+      9891,
+      11,
+      8469,
+      304,
+      12095,
+      389
+    ],
+    "completion": " the French Senate, died in Paris on",
+    "confidence": 0.9827797412872314,
+    "subject": "Pierre-Joseph Cambon",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      279,
+      3693,
+      54283,
+      11,
+      323,
+      806,
+      4278
+    ],
+    "completion": " of the American Renaissance, and his works",
+    "confidence": 0.9617183804512024,
+    "subject": "Nathaniel Hawthorne",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      15,
+      19,
+      304,
+      1532,
+      4261
+    ],
+    "completion": " 2004 in New York",
+    "confidence": 0.3114374279975891,
+    "subject": "Pizzicato Five",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      12095,
+      11,
+      9625,
+      13,
+      1260,
+      572,
+      264,
+      8585
+    ],
+    "completion": " Paris, France. He was a French",
+    "confidence": 0.9997765421867371,
+    "subject": "Alexandre de Beauharnais",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      553,
+      264,
+      1874
+    ],
+    "completion": " 1999 by a group",
+    "confidence": 0.7094668745994568,
+    "subject": "Gayngs",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      7148,
+      11,
+      9448,
+      11,
+      389,
+      220,
+      17,
+      23
+    ],
+    "completion": " London, England, on 28",
+    "confidence": 0.7646665573120117,
+    "subject": "Joan Dickson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      96857,
+      5612,
+      290,
+      572,
+      9223,
+      304
+    ],
+    "completion": " French. Flammarion was born in",
+    "confidence": 0.9999271631240845,
+    "subject": "Camille Flammarion",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6747,
+      13,
+      1260,
+      374,
+      264,
+      64186,
+      12089,
+      323
+    ],
+    "completion": " India. He is a Bollywood actor and",
+    "confidence": 0.5983350872993469,
+    "subject": "Bharat Agnihotri",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      29513,
+      11,
+      6864,
+      13,
+      1260,
+      19476,
+      518,
+      279
+    ],
+    "completion": " Montreal, Canada. He studied at the",
+    "confidence": 0.22300894558429718,
+    "subject": "Shane Lavalette",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      14227,
+      315,
+      37596,
+      518,
+      60592,
+      3822,
+      11
+    ],
+    "completion": " a professor of mathematics at Cardiff University,",
+    "confidence": 0.7406753897666931,
+    "subject": "William John Gruffydd",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      57853,
+      13,
+      10548,
+      311,
+      279,
+      220,
+      17,
+      15
+    ],
+    "completion": " Finnish. According to the 20",
+    "confidence": 0.9981354475021362,
+    "subject": "Suomussalmi",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      17904,
+      23061,
+      11,
+      572,
+      9223,
+      304,
+      89790,
+      11
+    ],
+    "completion": " Saudi Arabia, was born in Riyadh,",
+    "confidence": 0.6266469359397888,
+    "subject": "Yusuf bin Alawi bin Abdullah",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      2157,
+      24441,
+      11,
+      17904,
+      23061,
+      13,
+      1260,
+      572
+    ],
+    "completion": " Mecca, Saudi Arabia. He was",
+    "confidence": 0.2856312692165375,
+    "subject": "Husayn ibn Ali",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      22878,
+      344,
+      11,
+      18753,
+      13,
+      1260,
+      572,
+      264
+    ],
+    "completion": " Kyiv, Ukraine. He was a",
+    "confidence": 0.44535231590270996,
+    "subject": "Pavlo Skoropadskyi",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      94669,
+      594,
+      1032,
+      446,
+      26862,
+      304,
+      46287,
+      271
+    ],
+    "completion": " Mozart's Requiem in Vienna\n\n",
+    "confidence": 0.24065840244293213,
+    "subject": "Domenico Cimarosa",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      4128,
+      429,
+      374,
+      2567,
+      311,
+      387,
+      1483
+    ],
+    "completion": " a language that is required to be used",
+    "confidence": 0.30905410647392273,
+    "subject": "International Atomic Energy Agency",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      46049,
+      11,
+      374,
+      264,
+      20976,
+      1103,
+      13,
+      2932
+    ],
+    "completion": " Romania, is a mathematician. She",
+    "confidence": 0.9990862607955933,
+    "subject": "Monica Niculescu",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      71687,
+      13,
+      576,
+      93767,
+      374,
+      7407,
+      304,
+      71687
+    ],
+    "completion": " Antarctica. The glacier is located in Antarctica",
+    "confidence": 0.9999229907989502,
+    "subject": "Albanus Glacier",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      36255,
+      11,
+      4505,
+      13,
+      76334,
+      374,
+      279,
+      6722
+    ],
+    "completion": " Finland, Europe. Helsinki is the capital",
+    "confidence": 0.9243602156639099,
+    "subject": "Helsinki",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      10926,
+      315,
+      38527,
+      40970,
+      11,
+      702,
+      1012,
+      21583
+    ],
+    "completion": " Hall of Fame pitcher, has been retired",
+    "confidence": 0.20257531106472015,
+    "subject": "Greg Maddux",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4746,
+      315,
+      279,
+      3283,
+      315,
+      72176,
+      11
+    ],
+    "completion": " the heart of the city of Warsaw,",
+    "confidence": 0.36943039298057556,
+    "subject": "Eibenstock",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      429,
+      315,
+      264,
+      20976,
+      1103,
+      13,
+      1260,
+      572
+    ],
+    "completion": " that of a mathematician. He was",
+    "confidence": 0.10605206340551376,
+    "subject": "John Fortune",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      1809,
+      2598,
+      17358,
+      34075,
+      13,
+      758,
+      17358
+    ],
+    "completion": " a game called Cat Rush. In Cat",
+    "confidence": 0.29553884267807007,
+    "subject": "The Cat Empire",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      518,
+      279,
+      3822,
+      315,
+      10557,
+      389,
+      279,
+      8544
+    ],
+    "completion": " at the University of Chicago on the topic",
+    "confidence": 0.375199556350708,
+    "subject": "Deirdre McCloskey",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      42878,
+      389,
+      7270,
+      11,
+      6058,
+      220,
+      17,
+      24
+    ],
+    "completion": " HBO on Sunday, January 29",
+    "confidence": 0.782065749168396,
+    "subject": "The Gangster Chronicles",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      16,
+      17,
+      553,
+      279,
+      47627
+    ],
+    "completion": " 2012 by the founders",
+    "confidence": 0.7588280439376831,
+    "subject": "Vega4",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      43967,
+      369,
+      77121,
+      323,
+      15344,
+      13,
+      1260
+    ],
+    "completion": " a midfielder for Juventus and Italy. He",
+    "confidence": 0.20943666994571686,
+    "subject": "Giancarlo Marocchi",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      279,
+      55775,
+      559,
+      8522,
+      13,
+      576,
+      8522
+    ],
+    "completion": " of the Oblast Russian. The Russian",
+    "confidence": 0.8290823698043823,
+    "subject": "Odessa Oblast",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      20,
+      17,
+      16,
+      11,
+      572,
+      279
+    ],
+    "completion": " 1521, was the",
+    "confidence": 0.7524385452270508,
+    "subject": "La Conquista",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      16,
+      15,
+      553,
+      279,
+      5055
+    ],
+    "completion": " 2010 by the National",
+    "confidence": 0.4808761775493622,
+    "subject": "Off Course",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      57853,
+      11,
+      323,
+      30109,
+      374,
+      1083,
+      21355,
+      13
+    ],
+    "completion": " Finnish, and Swedish is also spoken.",
+    "confidence": 0.9975398778915405,
+    "subject": "Isojoki",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      4231,
+      315,
+      220,
+      24,
+      21,
+      304,
+      19846
+    ],
+    "completion": " the age of 96 in Berlin",
+    "confidence": 0.40763577818870544,
+    "subject": "Benno Moiseiwitsch",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      41859,
+      27843,
+      6553,
+      38057,
+      323,
+      41859,
+      27843,
+      6553
+    ],
+    "completion": " Boeing Commercial Airplanes and Boeing Commercial Air",
+    "confidence": 0.9999357461929321,
+    "subject": "Boeing 601",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      23190,
+      304,
+      220,
+      16,
+      23,
+      22,
+      17,
+      11
+    ],
+    "completion": " Sweden in 1872,",
+    "confidence": 0.4556922912597656,
+    "subject": "Nyhetsmorgon",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      63649,
+      7751,
+      355,
+      11,
+      70506,
+      11,
+      374,
+      264
+    ],
+    "completion": " Vilnius, Lithuania, is a",
+    "confidence": 0.7636013031005859,
+    "subject": "Albertis Castle",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      7148,
+      438,
+      264,
+      5591,
+      69309,
+      13,
+      1260,
+      572
+    ],
+    "completion": " London as a stockbroker. He was",
+    "confidence": 0.9970530271530151,
+    "subject": "Frank Pembleton",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      6277,
+      29647,
+      315,
+      33000,
+      553,
+      33000,
+      276
+    ],
+    "completion": " a military occupation of Chile by Chilean",
+    "confidence": 0.4052119851112366,
+    "subject": "Manuel Aznar Zubigaray",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      13,
+      1260,
+      702,
+      1053,
+      429,
+      566,
+      374
+    ],
+    "completion": " English. He has said that he is",
+    "confidence": 0.9926519989967346,
+    "subject": "Christopher Logue",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      20031,
+      448,
+      279,
+      3822,
+      315,
+      7043,
+      11,
+      32008
+    ],
+    "completion": " collaboration with the University of California, Berkeley",
+    "confidence": 0.19684606790542603,
+    "subject": "Totopo",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      59045,
+      304,
+      279,
+      547,
+      808,
+      13,
+      389,
+      7270
+    ],
+    "completion": " PBS in the U.S. on Sunday",
+    "confidence": 0.32408252358436584,
+    "subject": "2000 Malibu Road",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      42377,
+      304,
+      279,
+      3639,
+      4180,
+      13,
+      1084,
+      374
+    ],
+    "completion": " Chevrolet in the United States. It is",
+    "confidence": 0.9972056746482849,
+    "subject": "Chevrolet Spark",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6059,
+      70,
+      385,
+      76955,
+      908,
+      271,
+      10159,
+      70
+    ],
+    "completion": " Dayglo Abortions\n\nDayg",
+    "confidence": 0.9063352942466736,
+    "subject": "Dayglo Abortions",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      77495,
+      323,
+      8947,
+      553,
+      77495,
+      77495,
+      11131,
+      220
+    ],
+    "completion": " Cadillac and produced by Cadillac Cadillac Series ",
+    "confidence": 0.9998158812522888,
+    "subject": "Cadillac Series 60",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8522,
+      13,
+      576,
+      3946,
+      11413,
+      374,
+      8522,
+      10273
+    ],
+    "completion": " Russian. The official currency is Russian rub",
+    "confidence": 0.9005967974662781,
+    "subject": "Republic of Mordovia",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      29200,
+      17614,
+      13034,
+      323,
+      29200,
+      17614,
+      15829,
+      11
+    ],
+    "completion": " Toyota Motor Corporation and Toyota Motor Sales,",
+    "confidence": 0.9967508316040039,
+    "subject": "Toyota Cressida",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      15,
+      22,
+      311,
+      220,
+      17
+    ],
+    "completion": " 2007 to 2",
+    "confidence": 0.8431484699249268,
+    "subject": "The Tudors",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      28887,
+      17614,
+      8188,
+      11,
+      264,
+      10769,
+      34428,
+      13963
+    ],
+    "completion": " Honda Motor Company, a Japanese automobile manufacturer",
+    "confidence": 0.9991852641105652,
+    "subject": "Honda XR series",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      806,
+      2114,
+      304,
+      7148,
+      389,
+      220,
+      17,
+      15
+    ],
+    "completion": " his home in London on 20",
+    "confidence": 0.5159147381782532,
+    "subject": "Anthony Asquith",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      14811,
+      11,
+      714,
+      1657,
+      21671,
+      6586,
+      10826,
+      6468
+    ],
+    "completion": " Italian, but many Juva residents speak",
+    "confidence": 0.9643543362617493,
+    "subject": "Juva",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      2932,
+      19476,
+      8585,
+      17206,
+      323,
+      19128
+    ],
+    "completion": " French. She studied French literature and philosophy",
+    "confidence": 0.9998308420181274,
+    "subject": "Brigitte Fontaine",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      12095,
+      11
+    ],
+    "completion": " French. He was born in Paris,",
+    "confidence": 0.9999598264694214,
+    "subject": "Blaise Pascal",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      15305,
+      448,
+      69610,
+      10911,
+      2253,
+      346,
+      11,
+      702
+    ],
+    "completion": " partnership with Rolls-Royce, has",
+    "confidence": 0.36450880765914917,
+    "subject": "Babcock & Brown",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      73597,
+      13,
+      73597,
+      374,
+      264,
+      51156,
+      4128,
+      11
+    ],
+    "completion": " Romanian. Romanian is a Romance language,",
+    "confidence": 0.9690598845481873,
+    "subject": "Gheorghe Ciuhandu",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      15417,
+      13,
+      2932,
+      374,
+      264,
+      4462,
+      315
+    ],
+    "completion": " a lawyer. She is a member of",
+    "confidence": 0.22315062582492828,
+    "subject": "Debra Jo Rupp",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      71687,
+      323,
+      374,
+      911,
+      220,
+      22,
+      21,
+      13
+    ],
+    "completion": " Antarctica and is about 76.",
+    "confidence": 0.6178690791130066,
+    "subject": "Nye Mountains",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      71687,
+      13,
+      25867,
+      95386,
+      374,
+      7407,
+      304,
+      71687
+    ],
+    "completion": " Antarctica. Gordon Glacier is located in Antarctica",
+    "confidence": 0.9999512434005737,
+    "subject": "Gordon Glacier",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      4741,
+      19481,
+      369,
+      279,
+      10557,
+      35968,
+      11,
+      702
+    ],
+    "completion": " former quarterback for the Chicago Bears, has",
+    "confidence": 0.10317493230104446,
+    "subject": "Sean Glennon",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      518,
+      279,
+      19846,
+      16631,
+      17322,
+      271,
+      44237,
+      546
+    ],
+    "completion": " at the Berlin Film Festival\n\nMargare",
+    "confidence": 0.32858237624168396,
+    "subject": "Margarethe von Trotta",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      220,
+      16,
+      24,
+      20,
+      15,
+      82,
+      13
+    ],
+    "completion": " the 1950s.",
+    "confidence": 0.4436388313770294,
+    "subject": "Like Father, Like Daughter",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      46287,
+      11,
+      46287,
+      11,
+      34898,
+      13,
+      5301,
+      6981
+    ],
+    "completion": " Vienna, Vienna, Austria. His father",
+    "confidence": 0.4645524322986603,
+    "subject": "Wilhelm von Gloeden",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6323,
+      13,
+      81022,
+      3822,
+      374,
+      264,
+      584,
+      3412
+    ],
+    "completion": " Japan. Kyoto University is a public research",
+    "confidence": 0.9999923706054688,
+    "subject": "Kyoto University",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      23915,
+      369,
+      31503,
+      11,
+      1053,
+      25,
+      330
+    ],
+    "completion": " of captain for Norway, said: \"",
+    "confidence": 0.9776642918586731,
+    "subject": "Egil Olsen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      518,
+      279,
+      220,
+      17,
+      15,
+      16,
+      22,
+      73579
+    ],
+    "completion": " at the 2017 Grammy",
+    "confidence": 0.16171272099018097,
+    "subject": "Steve Cardenas",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      26594,
+      11,
+      374,
+      94856,
+      1119,
+      264,
+      5220
+    ],
+    "completion": " a laboratory, is implanted into a woman",
+    "confidence": 0.5818672776222229,
+    "subject": "Embryo",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15154,
+      13,
+      15154,
+      374,
+      279,
+      1429,
+      13570,
+      21355
+    ],
+    "completion": " Spanish. Spanish is the most widely spoken",
+    "confidence": 0.9955315589904785,
+    "subject": "Argentina",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      24029,
+      504,
+      220,
+      16,
+      24,
+      21,
+      21,
+      311
+    ],
+    "completion": " CBS from 1966 to",
+    "confidence": 0.9241828322410583,
+    "subject": "The Chevrolet Tele-Theatre",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      5938,
+      11,
+      3363,
+      330,
+      21642,
+      1,
+      476,
+      330
+    ],
+    "completion": " German, means \"fly\" or \"",
+    "confidence": 0.13157840073108673,
+    "subject": "Flieden",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9625,
+      323,
+      572,
+      264,
+      29481,
+      13,
+      1260,
+      572
+    ],
+    "completion": " France and was a painter. He was",
+    "confidence": 0.754091739654541,
+    "subject": "Maurice de Vlaminck",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      37596,
+      518,
+      279,
+      36266,
+      3822,
+      315,
+      25445,
+      304
+    ],
+    "completion": " mathematics at the Hebrew University of Jerusalem in",
+    "confidence": 0.5113959908485413,
+    "subject": "Yehuda Leib Maimon",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      11,
+      3363,
+      11001,
+      34584,
+      82,
+      13,
+      28462
+    ],
+    "completion": " French, means iron vaults. Fer",
+    "confidence": 0.4374498426914215,
+    "subject": "Ferrobaires",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8964,
+      448,
+      16013,
+      5016,
+      278,
+      440,
+      220,
+      15
+    ],
+    "completion": " football with FC Schalke 0",
+    "confidence": 0.23663680255413055,
+    "subject": "Schvendes",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      553,
+      5100,
+      438,
+      264,
+      3162
+    ],
+    "completion": " the United States by Microsoft as a software",
+    "confidence": 0.4260924756526947,
+    "subject": "David Gaider",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      77495,
+      11,
+      374,
+      77495,
+      594,
+      2480,
+      7174,
+      19352
+    ],
+    "completion": " Cadillac, is Cadillac's full-size luxury",
+    "confidence": 0.9973952770233154,
+    "subject": "Cadillac Escalade",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      806,
+      30610,
+      389,
+      279,
+      32138,
+      767,
+      82,
+      25
+    ],
+    "completion": " his commentary on the Analects:",
+    "confidence": 0.7204297780990601,
+    "subject": "Zhu Xi",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      59045,
+      304,
+      220,
+      16,
+      24,
+      24,
+      21,
+      323
+    ],
+    "completion": " PBS in 1996 and",
+    "confidence": 0.428728848695755,
+    "subject": "American Morning",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15948,
+      11,
+      374,
+      264,
+      34983,
+      8729,
+      12425,
+      1473
+    ],
+    "completion": " Brazil, is a Brazilian reality television show",
+    "confidence": 0.49489647150039673,
+    "subject": "Desejos de Mulher",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      806,
+      2311,
+      11,
+      576,
+      11099,
+      315,
+      40047,
+      11
+    ],
+    "completion": " his book, The History of Photography,",
+    "confidence": 0.3387776017189026,
+    "subject": "Jean-Baptiste Tuby",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      21273,
+      11,
+      8330,
+      11,
+      389,
+      220,
+      17,
+      21
+    ],
+    "completion": " Sydney, Australia, on 26",
+    "confidence": 0.3563520014286041,
+    "subject": "Stef Penney",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      29764,
+      304,
+      9856,
+      323,
+      5616,
+      13,
+      1084,
+      374
+    ],
+    "completion": " BMW in Germany and China. It is",
+    "confidence": 0.9731624722480774,
+    "subject": "BMW X1",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      63061,
+      304,
+      220,
+      16,
+      24,
+      16,
+      18,
+      11
+    ],
+    "completion": " Copenhagen in 1913,",
+    "confidence": 0.20826174318790436,
+    "subject": "Niels Treschow",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      87869,
+      11,
+      264,
+      10769,
+      19352,
+      1803,
+      6741,
+      13
+    ],
+    "completion": " Lexus, a Japanese luxury car brand.",
+    "confidence": 0.9952206015586853,
+    "subject": "Lexus LFA",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      24029,
+      389,
+      6527,
+      220,
+      16,
+      24,
+      11,
+      220
+    ],
+    "completion": " CBS on October 19, ",
+    "confidence": 0.6520028710365295,
+    "subject": "Crime & Punishment",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      27602,
+      11,
+      714,
+      432,
+      374,
+      1431,
+      1483,
+      304
+    ],
+    "completion": " Poland, but it is now used in",
+    "confidence": 0.7399914264678955,
+    "subject": "Dziennik Ustaw",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      26278,
+      323,
+      67241,
+      304,
+      279,
+      7055,
+      576
+    ],
+    "completion": " the piano and sings in the band The",
+    "confidence": 0.13590870797634125,
+    "subject": "Dave Samuels",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      66331,
+      304,
+      9625,
+      323,
+      66331,
+      11250,
+      33097,
+      304
+    ],
+    "completion": " Renault in France and Renault-Nissan in",
+    "confidence": 0.9999817609786987,
+    "subject": "Renault 8",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      12095,
+      11,
+      9625,
+      11,
+      572,
+      264,
+      8585
+    ],
+    "completion": " of Paris, France, was a French",
+    "confidence": 0.6645375490188599,
+    "subject": "Guy Hocquenghem",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      19846,
+      304,
+      220,
+      16,
+      23,
+      18,
+      24,
+      13
+    ],
+    "completion": " Berlin in 1839.",
+    "confidence": 0.5946246981620789,
+    "subject": "Friedrich Kalkbrenner",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      4505,
+      13,
+      1084,
+      702,
+      264,
+      4268,
+      3886,
+      448
+    ],
+    "completion": " Europe. It has a land border with",
+    "confidence": 0.9907525777816772,
+    "subject": "Volga Bulgaria",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      44621,
+      29647,
+      315,
+      279,
+      44621,
+      12922,
+      315
+    ],
+    "completion": " a Norwegian occupation of the Norwegian island of",
+    "confidence": 0.6722889542579651,
+    "subject": "Hauk Aabel",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      311,
+      279,
+      3687,
+      304,
+      37741,
+      11,
+      25662,
+      11
+    ],
+    "completion": " to the media in Amsterdam, Netherlands,",
+    "confidence": 0.3071776330471039,
+    "subject": "Johan Cruyff",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      46204,
+      11,
+      9856,
+      11,
+      389,
+      5813,
+      220,
+      17
+    ],
+    "completion": " Munich, Germany, on April 2",
+    "confidence": 0.7738076448440552,
+    "subject": "Thomas Nipperdey",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      18753,
+      11,
+      572,
+      9223,
+      304,
+      61625,
+      323,
+      19476
+    ],
+    "completion": " Ukraine, was born in Kiev and studied",
+    "confidence": 0.3838335871696472,
+    "subject": "Nicola Ghiuselev",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      17,
+      22,
+      13,
+      1260,
+      572
+    ],
+    "completion": " 1927. He was",
+    "confidence": 0.2656688392162323,
+    "subject": "Charles Sprague Sargent",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      11643,
+      33897,
+      13,
+      1260,
+      374,
+      264,
+      54333,
+      38744
+    ],
+    "completion": " African jazz. He is a Nigerian musician",
+    "confidence": 0.18162503838539124,
+    "subject": "Olu Dara",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      19846,
+      11,
+      9856,
+      11,
+      389,
+      5813,
+      220,
+      19
+    ],
+    "completion": " Berlin, Germany, on April 4",
+    "confidence": 0.9123570919036865,
+    "subject": "Carl Friedrich Abel",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      518,
+      279,
+      5807,
+      4678,
+      389,
+      5534,
+      220,
+      17
+    ],
+    "completion": " at the White House on June 2",
+    "confidence": 0.5068374872207642,
+    "subject": "Henry Kissinger",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      23190,
+      11,
+      374,
+      264,
+      56818,
+      304,
+      647,
+      2305
+    ],
+    "completion": " Sweden, is a municipality in Vä",
+    "confidence": 0.2995520830154419,
+    "subject": "Valdemarsvik",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      8585,
+      20976,
+      1103,
+      304,
+      279,
+      4531,
+      36991
+    ],
+    "completion": " a French mathematician in the film Proof",
+    "confidence": 0.10282253473997116,
+    "subject": "Claude Deppa",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      21718,
+      11,
+      15344,
+      11,
+      323,
+      12095,
+      11,
+      9625
+    ],
+    "completion": " Rome, Italy, and Paris, France",
+    "confidence": 0.29304006695747375,
+    "subject": "Gaetano Rossi",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      22642,
+      304,
+      279,
+      2274,
+      389,
+      220,
+      16,
+      17
+    ],
+    "completion": " Netflix in the US on 12",
+    "confidence": 0.6044996380805969,
+    "subject": "The Hitchhiker",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      37596,
+      13,
+      92437,
+      73799,
+      572,
+      9223,
+      389,
+      220
+    ],
+    "completion": " mathematics. Wilhelm Magnus was born on ",
+    "confidence": 0.29089367389678955,
+    "subject": "Wilhelm Magnus",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6747,
+      323,
+      702,
+      1012,
+      5382,
+      304,
+      279,
+      3639
+    ],
+    "completion": " India and has been living in the United",
+    "confidence": 0.9591836929321289,
+    "subject": "Atul Chitnis",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15344,
+      323,
+      566,
+      374,
+      264,
+      29691,
+      21860,
+      13
+    ],
+    "completion": " Italy and he is a Swiss citizen.",
+    "confidence": 0.9564616680145264,
+    "subject": "Renzo Furlan",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9656,
+      11902,
+      304,
+      220,
+      16,
+      24,
+      24,
+      19
+    ],
+    "completion": " Los Angeles in 1994",
+    "confidence": 0.4956463873386383,
+    "subject": "Jackson Jackson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      806,
+      2114,
+      304,
+      1417,
+      370,
+      5970,
+      64,
+      11
+    ],
+    "completion": " his home in Shabbona,",
+    "confidence": 0.22508184611797333,
+    "subject": "Shabbona",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      28887,
+      17614,
+      8188,
+      11,
+      28887,
+      594,
+      34428,
+      12804
+    ],
+    "completion": " Honda Motor Company, Honda's automobile division",
+    "confidence": 0.9995799660682678,
+    "subject": "Honda Valkyrie",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      36418,
+      21575,
+      11,
+      374,
+      264,
+      22708,
+      315
+    ],
+    "completion": " the Arctic Ocean, is a bay of",
+    "confidence": 0.4778956174850464,
+    "subject": "Yule Bay",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      220,
+      16,
+      24,
+      24,
+      23,
+      3693,
+      19584
+    ],
+    "completion": " a 1998 American drama",
+    "confidence": 0.27985915541648865,
+    "subject": "Barry Sobel",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      7148,
+      304,
+      220,
+      24,
+      20,
+      19,
+      13,
+      1260
+    ],
+    "completion": " London in 954. He",
+    "confidence": 0.36551451683044434,
+    "subject": "Dafydd ab Owain Gwynedd",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      23501,
+      315,
+      15383,
+      11,
+      911,
+      220,
+      16
+    ],
+    "completion": " the mountains of Colorado, about 1",
+    "confidence": 0.4654346704483032,
+    "subject": "Arena Valley",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      518,
+      279,
+      220,
+      17,
+      15,
+      16,
+      18,
+      61099
+    ],
+    "completion": " at the 2013 MTV",
+    "confidence": 0.3981093466281891,
+    "subject": "Dennis Wilson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6323,
+      11,
+      572,
+      23088,
+      315,
+      9901,
+      323,
+      29131
+    ],
+    "completion": " Japan, was convicted of murder and sentenced",
+    "confidence": 0.9999861717224121,
+    "subject": "Takeshi Urata",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      24029,
+      389,
+      7014,
+      58838,
+      518,
+      220,
+      24,
+      25
+    ],
+    "completion": " CBS on Monday evenings at 9:",
+    "confidence": 0.4211636185646057,
+    "subject": "The Corner",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      15344,
+      13,
+      1084,
+      374,
+      264,
+      17163,
+      429,
+      374
+    ],
+    "completion": " Italy. It is a cheese that is",
+    "confidence": 0.9999912977218628,
+    "subject": "Caciocavallo",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      13622,
+      13,
+      1084,
+      374,
+      76217,
+      553,
+      13622,
+      11
+    ],
+    "completion": " Asia. It is bordered by Asia,",
+    "confidence": 0.9887316823005676,
+    "subject": "Middle East",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      39450,
+      323,
+      60756,
+      11,
+      572,
+      9223,
+      304
+    ],
+    "completion": " a composer and conductor, was born in",
+    "confidence": 0.6989991068840027,
+    "subject": "Ermanno Wolf-Ferrari",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      95894,
+      17614,
+      48421,
+      13,
+      1084,
+      374,
+      264,
+      34304
+    ],
+    "completion": " Triumph Motorcycles. It is a motorcycle",
+    "confidence": 0.999847412109375,
+    "subject": "Triumph 1300",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      94633,
+      323,
+      374,
+      8480,
+      369,
+      94633,
+      594,
+      9055
+    ],
+    "completion": " Albania and is responsible for Albania's defense",
+    "confidence": 0.7022456526756287,
+    "subject": "Albanian Land Force",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      17689,
+      11,
+      572,
+      12517,
+      304,
+      17689,
+      389,
+      37041
+    ],
+    "completion": " Spain, was arrested in Spain on suspicion",
+    "confidence": 0.9919974207878113,
+    "subject": "Francisco Roig",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      9145,
+      315,
+      16033,
+      1886,
+      11,
+      4948,
+      4614
+    ],
+    "completion": " French Union of Progressives, political party",
+    "confidence": 0.29176223278045654,
+    "subject": "Union des forces progressistes",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      19481,
+      369,
+      279,
+      12740,
+      44167,
+      315,
+      279,
+      5055
+    ],
+    "completion": " quarterback for the Carolina Panthers of the National",
+    "confidence": 0.6185773611068726,
+    "subject": "Heath Shuler",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      1968,
+      7247,
+      315,
+      279,
+      3822,
+      315,
+      8257,
+      5724
+    ],
+    "completion": " head coach of the University of Texas Long",
+    "confidence": 0.06469418853521347,
+    "subject": "Jeff Reese",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      15,
+      22,
+      553,
+      23269,
+      21304
+    ],
+    "completion": " 2007 by Jonathan Clark",
+    "confidence": 0.7077705264091492,
+    "subject": "Echo Orbiter",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      27602,
+      13,
+      1260,
+      19476,
+      37596,
+      304,
+      72176,
+      323
+    ],
+    "completion": " Poland. He studied mathematics in Warsaw and",
+    "confidence": 0.6902332305908203,
+    "subject": "Jerzy Ficowski",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      42878,
+      389,
+      7270,
+      11,
+      5813,
+      220,
+      17,
+      24
+    ],
+    "completion": " HBO on Sunday, April 29",
+    "confidence": 0.7055677771568298,
+    "subject": "I Bet You Will",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      806,
+      2114,
+      304,
+      19440,
+      11,
+      15893,
+      11,
+      389
+    ],
+    "completion": " his home in Atlanta, Georgia, on",
+    "confidence": 0.44127678871154785,
+    "subject": "Thomas Edmondson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      45115,
+      13,
+      1260,
+      374,
+      264,
+      14227,
+      518,
+      279
+    ],
+    "completion": " economist. He is a professor at the",
+    "confidence": 0.5310932397842407,
+    "subject": "Eduardo Fajardo",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      7148,
+      389,
+      220,
+      16,
+      18,
+      6652,
+      220,
+      16
+    ],
+    "completion": " London on 13 December 1",
+    "confidence": 0.3854787051677704,
+    "subject": "Samuel Johnson",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      12089,
+      13,
+      1260,
+      702,
+      9723,
+      304,
+      12351,
+      1741
+    ],
+    "completion": " actor. He has appeared in films such",
+    "confidence": 0.9701793193817139,
+    "subject": "Mark Andrew Green",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6778,
+      323,
+      572,
+      18047,
+      304,
+      220,
+      17,
+      15
+    ],
+    "completion": " Israel and was founded in 20",
+    "confidence": 0.6130186319351196,
+    "subject": "Sandvine",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      22,
+      21,
+      438,
+      72642,
+      1047
+    ],
+    "completion": " 1976 as Dexys",
+    "confidence": 0.4015183448791504,
+    "subject": "Dexys Midnight Runners",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      18,
+      20,
+      11,
+      374,
+      458
+    ],
+    "completion": " 1935, is an",
+    "confidence": 0.7221952676773071,
+    "subject": "Beechcraft",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      59045,
+      389,
+      7270,
+      11,
+      6122,
+      220,
+      17,
+      24
+    ],
+    "completion": " PBS on Sunday, September 29",
+    "confidence": 0.8218702077865601,
+    "subject": "American Restoration",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9625,
+      323,
+      702,
+      12163,
+      304,
+      12095,
+      11,
+      1532
+    ],
+    "completion": " France and has lived in Paris, New",
+    "confidence": 0.2739971876144409,
+    "subject": "Elise Broach",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      4126,
+      369,
+      279,
+      1532,
+      4261,
+      61412,
+      13
+    ],
+    "completion": " a center for the New York Knicks.",
+    "confidence": 0.8252941966056824,
+    "subject": "Corey Hirsch",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      9625,
+      11,
+      714,
+      1340,
+      12290,
+      8585,
+      448
+    ],
+    "completion": " of France, but she spoke French with",
+    "confidence": 0.8869119882583618,
+    "subject": "Nathalie Baye",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      83369,
+      304,
+      279,
+      4531,
+      33085,
+      315,
+      806,
+      1850
+    ],
+    "completion": " Paolo in the film adaptation of his best",
+    "confidence": 0.150372713804245,
+    "subject": "Christopher Paolini",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      369,
+      16013,
+      26937,
+      11,
+      16548,
+      10917,
+      304,
+      279
+    ],
+    "completion": " for FC Barcelona, scored twice in the",
+    "confidence": 0.07465454190969467,
+    "subject": "Kayamar",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      38744,
+      13,
+      1260,
+      374,
+      264,
+      22757,
+      11,
+      84657
+    ],
+    "completion": " musician. He is a singer, songwriter",
+    "confidence": 0.1120133027434349,
+    "subject": "Jeff Beal",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      12095,
+      11
+    ],
+    "completion": " French. He was born in Paris,",
+    "confidence": 0.997980535030365,
+    "subject": "Jean-Baptiste Marchand",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      2420,
+      4627,
+      624,
+      6713,
+      498,
+      13153,
+      419,
+      11652
+    ],
+    "completion": " pop music.\nCan you repeat this sentence",
+    "confidence": 0.21107681095600128,
+    "subject": "Dazz Band",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      34117,
+      11,
+      714,
+      41640,
+      374,
+      1083,
+      21355,
+      13
+    ],
+    "completion": " Arabic, but Kurdish is also spoken.",
+    "confidence": 0.9585297107696533,
+    "subject": "Nakkila",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      16016,
+      27578,
+      13,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "completion": " defensive backs.",
+    "confidence": 0.3156813085079193,
+    "subject": "Derrick Brooks",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      22375,
+      21575,
+      11,
+      911,
+      220,
+      16,
+      15
+    ],
+    "completion": " the Atlantic Ocean, about 10",
+    "confidence": 0.422603040933609,
+    "subject": "Halpern Point",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6864,
+      11,
+      374,
+      264,
+      11888,
+      8964,
+      2781,
+      879
+    ],
+    "completion": " Canada, is a Canadian football player who",
+    "confidence": 0.9726220965385437,
+    "subject": "Scott Lawson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      37169,
+      11,
+      374,
+      279,
+      28464,
+      5163,
+      315,
+      279
+    ],
+    "completion": " Brussels, is the statistical office of the",
+    "confidence": 0.7540792226791382,
+    "subject": "Eurostat",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      576,
+      1532,
+      63774,
+      429,
+      279,
+      501,
+      2311,
+      553
+    ],
+    "completion": " The New Yorker that the new book by",
+    "confidence": 0.36740344762802124,
+    "subject": "Eliot Weinberger",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      8585,
+      9891,
+      11,
+      702,
+      1012,
+      16290,
+      4767
+    ],
+    "completion": " the French Senate, has been elected president",
+    "confidence": 0.945838212966919,
+    "subject": "Jean Allemane",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      1803,
+      11423,
+      304,
+      220,
+      17,
+      15,
+      15
+    ],
+    "completion": " a car accident in 200",
+    "confidence": 0.5414924025535583,
+    "subject": "Tim Cole",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      58719,
+      11,
+      374,
+      264,
+      20976,
+      1103,
+      879,
+      702
+    ],
+    "completion": " Bulgaria, is a mathematician who has",
+    "confidence": 0.9904386401176453,
+    "subject": "Evstati Stratev",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      11153,
+      14692,
+      13,
+      2932,
+      374,
+      3881,
+      369
+    ],
+    "completion": " a fashion designer. She is known for",
+    "confidence": 0.1917354017496109,
+    "subject": "Luisella Boni",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      20042,
+      304,
+      279,
+      4531,
+      11,
+      1053,
+      566,
+      572
+    ],
+    "completion": " Alexander in the film, said he was",
+    "confidence": 0.15529067814350128,
+    "subject": "Ivo Perelman",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1999, is a",
+    "confidence": 0.5135146379470825,
+    "subject": "The Shizit",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      467,
+      2142,
+      277,
+      11,
+      9856,
+      11,
+      11088,
+      304
+    ],
+    "completion": " Wismar, Germany, plays in",
+    "confidence": 0.9888080954551697,
+    "subject": "FC Anker Wismar",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      5836,
+      38743,
+      40014,
+      11,
+      374,
+      264,
+      16301
+    ],
+    "completion": " the San Gabriel Mountains, is a mountain",
+    "confidence": 0.32910844683647156,
+    "subject": "Ablation Valley",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      304,
+      42416,
+      11,
+      70210,
+      11,
+      323,
+      17795,
+      33496
+    ],
+    "completion": " in opera, ballet, and musical theatre",
+    "confidence": 0.19374413788318634,
+    "subject": "Svend Asmussen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      20976,
+      1103,
+      518,
+      279,
+      24872,
+      11451,
+      304
+    ],
+    "completion": " a mathematician at the CNRS in",
+    "confidence": 0.7508183121681213,
+    "subject": "Michel Mossessian",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      14662,
+      591,
+      11,
+      892,
+      374,
+      21355,
+      553
+    ],
+    "completion": " of Basque, which is spoken by",
+    "confidence": 0.7782939076423645,
+    "subject": "Edurne",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      806,
+      2311,
+      576,
+      16987,
+      315,
+      9625,
+      25,
+      362
+    ],
+    "completion": " his book The Jews of France: A",
+    "confidence": 0.3408363461494446,
+    "subject": "Marc Bloch",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      1376,
+      3476,
+      304,
+      279,
+      4802,
+      4958,
+      13
+    ],
+    "completion": " a key role in the energy industry.",
+    "confidence": 0.46769556403160095,
+    "subject": "Energy 52",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      19507,
+      2781,
+      13,
+      1260,
+      11088,
+      369,
+      279
+    ],
+    "completion": " a baseball player. He plays for the",
+    "confidence": 0.7407629489898682,
+    "subject": "Thunder",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      19481,
+      369,
+      279,
+      37875,
+      794,
+      32198,
+      388
+    ],
+    "completion": " of quarterback for the Calgary Stampeders",
+    "confidence": 0.9369600415229797,
+    "subject": "Ryan Fraser",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8522,
+      11,
+      6364,
+      11,
+      5938,
+      11,
+      8585,
+      11
+    ],
+    "completion": " Russian, English, German, French,",
+    "confidence": 0.49891719222068787,
+    "subject": "Sergei Nilus",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      19481,
+      369,
+      279,
+      16003,
+      52691,
+      13,
+      151643,
+      151643
+    ],
+    "completion": " quarterback for the Houston Texans.",
+    "confidence": 0.2844729721546173,
+    "subject": "Boyd Raeburn",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      46287,
+      438,
+      264,
+      26278,
+      11079,
+      323,
+      438,
+      264
+    ],
+    "completion": " Vienna as a piano teacher and as a",
+    "confidence": 0.9722592234611511,
+    "subject": "Karl Wittgenstein",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      22,
+      553,
+      4741,
+      5100
+    ],
+    "completion": " 1997 by former Microsoft",
+    "confidence": 0.8771849870681763,
+    "subject": "Xentrix",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      20,
+      553,
+      11885,
+      386
+    ],
+    "completion": " 1995 by Jeff M",
+    "confidence": 0.7428176403045654,
+    "subject": "Spiderweb Software",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      10963,
+      28762,
+      323,
+      369,
+      806,
+      35972,
+      73060,
+      13
+    ],
+    "completion": " magic tricks and for his mathematical prowess.",
+    "confidence": 0.4944007992744446,
+    "subject": "Arthur Benjamin",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      69299,
+      85141,
+      82,
+      304,
+      15344,
+      13,
+      69299,
+      425
+    ],
+    "completion": " Fiat Automobiles in Italy. Fiat B",
+    "confidence": 0.9999105930328369,
+    "subject": "Fiat Barchetta",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      42878,
+      11,
+      323,
+      432,
+      572,
+      264,
+      4201,
+      13
+    ],
+    "completion": " HBO, and it was a hit.",
+    "confidence": 0.5917313098907471,
+    "subject": "True Detective",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6149,
+      4765,
+      304,
+      34983,
+      9519,
+      36859,
+      18560,
+      320
+    ],
+    "completion": " middleweight in Brazilian mixed martial arts (",
+    "confidence": 0.269774854183197,
+    "subject": "Adilson dos Santos",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18096,
+      3776,
+      304,
+      279,
+      3639,
+      15072,
+      504,
+      220
+    ],
+    "completion": " BBC One in the United Kingdom from ",
+    "confidence": 0.8279173970222473,
+    "subject": "Yes Minister",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8359,
+      13,
+      1260,
+      19476,
+      518,
+      279,
+      22415,
+      20049
+    ],
+    "completion": " Russia. He studied at the Moscow Conserv",
+    "confidence": 0.5830773711204529,
+    "subject": "Matvey Kazakov",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8330,
+      323,
+      572,
+      264,
+      6584,
+      8964,
+      261,
+      879
+    ],
+    "completion": " Australia and was a professional footballer who",
+    "confidence": 0.5217972993850708,
+    "subject": "Mark Johnston-Allen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      69299,
+      85141,
+      82,
+      11,
+      374,
+      264,
+      16830,
+      1803
+    ],
+    "completion": " Fiat Automobiles, is a compact car",
+    "confidence": 0.9992029070854187,
+    "subject": "Fiat Regata",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6323,
+      553,
+      16936,
+      2143,
+      323,
+      4652,
+      553,
+      16936
+    ],
+    "completion": " Japan by Bandai and published by Band",
+    "confidence": 0.9125361442565918,
+    "subject": "Diabolik",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      806,
+      2114,
+      304,
+      12095,
+      389,
+      220,
+      17,
+      21
+    ],
+    "completion": " his home in Paris on 26",
+    "confidence": 0.4549585282802582,
+    "subject": "Yves Rocard",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      19846,
+      304,
+      220,
+      16,
+      23,
+      19,
+      18,
+      11
+    ],
+    "completion": " Berlin in 1843,",
+    "confidence": 0.4525078237056732,
+    "subject": "Karl Marx",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      323,
+      75878,
+      62037,
+      20830,
+      436,
+      13,
+      1260,
+      572
+    ],
+    "completion": " and composing violin concertos. He was",
+    "confidence": 0.26262345910072327,
+    "subject": "Antonio Vivaldi",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      4126,
+      369,
+      279,
+      1532,
+      4261,
+      29735,
+      11
+    ],
+    "completion": " of center for the New York Giants,",
+    "confidence": 0.9884757995605469,
+    "subject": "Angelo Palombo",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1999, is a",
+    "confidence": 0.28633514046669006,
+    "subject": "Procor",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      23,
+      22,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1987, is a",
+    "confidence": 0.44995683431625366,
+    "subject": "Dannii Minogue",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      7616,
+      13,
+      151643,
+      151643,
+      151643,
+      151643,
+      151643
+    ],
+    "completion": " a guard.",
+    "confidence": 0.7338728904724121,
+    "subject": "Frank Mobley",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      19128,
+      11,
+      323,
+      566,
+      21191,
+      432,
+      1632
+    ],
+    "completion": " of philosophy, and he speaks it well",
+    "confidence": 0.9707162976264954,
+    "subject": "Philip Nel",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      13622,
+      13,
+      1084,
+      374,
+      304,
+      5616,
+      13
+    ],
+    "completion": " of Asia. It is in China.",
+    "confidence": 0.8805050849914551,
+    "subject": "Shenzhen",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      23521,
+      304,
+      220,
+      16,
+      24,
+      20,
+      19,
+      11
+    ],
+    "completion": " NBC in 1954,",
+    "confidence": 0.83757084608078,
+    "subject": "Newhart",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      8585,
+      5055,
+      11738,
+      11,
+      702,
+      10981,
+      264
+    ],
+    "completion": " the French National Assembly, has proposed a",
+    "confidence": 0.9747729897499084,
+    "subject": "Francis Blanche",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      79622,
+      1659,
+      369,
+      279,
+      57853,
+      5313,
+      9853
+    ],
+    "completion": " of goaltender for the Finnish national ice",
+    "confidence": 0.997528612613678,
+    "subject": "Antti Raanta",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      806,
+      2114,
+      304,
+      10196,
+      389,
+      5768,
+      220,
+      17
+    ],
+    "completion": " his home in Boston on July 2",
+    "confidence": 0.39608103036880493,
+    "subject": "Robert Kennicott",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      1532,
+      4261,
+      4311,
+      323,
+      702,
+      12163,
+      304,
+      1532
+    ],
+    "completion": " New York City and has lived in New",
+    "confidence": 0.678311288356781,
+    "subject": "David Matranga",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      10259,
+      11,
+      374,
+      264,
+      20976,
+      1103,
+      13,
+      1260
+    ],
+    "completion": " Iran, is a mathematician. He",
+    "confidence": 0.999579131603241,
+    "subject": "Adel Gholami",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6864,
+      323,
+      374,
+      264,
+      11888,
+      21860,
+      13,
+      1260
+    ],
+    "completion": " Canada and is a Canadian citizen. He",
+    "confidence": 0.9501809477806091,
+    "subject": "Hamilton Hume",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      49861,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      2160,
+      69
+    ],
+    "completion": " Persian. He was born in Isf",
+    "confidence": 0.6450995802879333,
+    "subject": "Mirza Basheer-ud-Din Mahmood Ahmad",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      47541,
+      40014,
+      315,
+      15383,
+      11,
+      374,
+      279
+    ],
+    "completion": " the Rocky Mountains of Colorado, is the",
+    "confidence": 0.40758734941482544,
+    "subject": "Atwell Peak",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      20976,
+      1103,
+      13,
+      1260,
+      374,
+      264,
+      14227,
+      315
+    ],
+    "completion": " mathematician. He is a professor of",
+    "confidence": 0.33190038800239563,
+    "subject": "Paul Kehoe",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      31503,
+      323,
+      572,
+      279,
+      6210,
+      315,
+      31503,
+      504
+    ],
+    "completion": " Norway and was the King of Norway from",
+    "confidence": 0.6502109169960022,
+    "subject": "Haakon II of Norway",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      19,
+      553,
+      20238,
+      17888
+    ],
+    "completion": " 1994 by Dave Gro",
+    "confidence": 0.8427605628967285,
+    "subject": "Foo Fighters",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      22642,
+      304,
+      279,
+      2274,
+      389,
+      220,
+      17,
+      23
+    ],
+    "completion": " Netflix in the US on 28",
+    "confidence": 0.4942152500152588,
+    "subject": "Viva La Bam",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      12156,
+      315,
+      24563,
+      65956,
+      11,
+      374,
+      12831,
+      23175
+    ],
+    "completion": " CEO of Carter Enterprises, is considering expanding",
+    "confidence": 0.061126459389925,
+    "subject": "Virgil Carter",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18092,
+      304,
+      279,
+      3639,
+      4180,
+      389,
+      6156,
+      220
+    ],
+    "completion": " DVD in the United States on August ",
+    "confidence": 0.8397457003593445,
+    "subject": "Comedy Playhouse",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      80241,
+      13,
+      1260,
+      374,
+      264,
+      14227,
+      315,
+      37596
+    ],
+    "completion": " Algeria. He is a professor of mathematics",
+    "confidence": 0.7990329265594482,
+    "subject": "Tarak Ben Ammar",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      20976,
+      1103,
+      518,
+      279,
+      3822,
+      315,
+      25210
+    ],
+    "completion": " a mathematician at the University of Oxford",
+    "confidence": 0.9714499115943909,
+    "subject": "Ben Joseph Green",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      27922,
+      11,
+      572,
+      264,
+      1887,
+      6763,
+      6366,
+      11523
+    ],
+    "completion": " IBM, was a mainframe computer introduced",
+    "confidence": 0.9971686005592346,
+    "subject": "IBM 7030 Stretch",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      18635,
+      389,
+      279,
+      18096,
+      8038,
+      73431,
+      4013
+    ],
+    "completion": " a Doctor on the BBC science-fiction series",
+    "confidence": 0.830773115158081,
+    "subject": "Roland Pertwee",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6747,
+      11,
+      374,
+      264,
+      220,
+      17,
+      15,
+      16
+    ],
+    "completion": " India, is a 201",
+    "confidence": 0.6965234279632568,
+    "subject": "Dabangg 2",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9625,
+      11,
+      389,
+      279,
+      8585,
+      50668,
+      25834,
+      11
+    ],
+    "completion": " France, on the French Riviera,",
+    "confidence": 0.9997859597206116,
+    "subject": "Bastia",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      1532,
+      4261,
+      4311,
+      13,
+      1260,
+      19476,
+      518,
+      279
+    ],
+    "completion": " New York City. He studied at the",
+    "confidence": 0.49664005637168884,
+    "subject": "Sal Viscuso",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      6073,
+      304,
+      34712,
+      13,
+      1260,
+      572,
+      264
+    ],
+    "completion": " a bank in Mumbai. He was a",
+    "confidence": 0.2681342363357544,
+    "subject": "Kool Savas",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      37596,
+      11,
+      323,
+      566,
+      572,
+      264,
+      20976
+    ],
+    "completion": " of mathematics, and he was a mathematic",
+    "confidence": 0.927660346031189,
+    "subject": "Louis Gallet",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      67289,
+      11,
+      33150,
+      5429,
+      13,
+      1260,
+      19476,
+      518
+    ],
+    "completion": " Prague, Czech Republic. He studied at",
+    "confidence": 0.5002496242523193,
+    "subject": "Jake Pavelka",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      5363,
+      61321,
+      11,
+      374,
+      264,
+      56237,
+      11,
+      28767
+    ],
+    "completion": " Senegal, is a filmmaker, photographer",
+    "confidence": 0.7860269546508789,
+    "subject": "Malick Badiane",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9856,
+      323,
+      572,
+      11523,
+      311,
+      9625,
+      304,
+      220
+    ],
+    "completion": " Germany and was introduced to France in ",
+    "confidence": 0.24953190982341766,
+    "subject": "Benz Antoine",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      1532,
+      4261,
+      4311,
+      13,
+      1260,
+      572,
+      9223,
+      40854
+    ],
+    "completion": " New York City. He was born Leonard",
+    "confidence": 0.5281248688697815,
+    "subject": "Leonard Hayflick",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      9990,
+      8263,
+      518,
+      279,
+      2329,
+      7474,
+      315
+    ],
+    "completion": " a senior partner at the law firm of",
+    "confidence": 0.6592018008232117,
+    "subject": "Charles Gwathmey",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      42878,
+      389,
+      7270,
+      11,
+      6122,
+      220,
+      17,
+      18
+    ],
+    "completion": " HBO on Sunday, September 23",
+    "confidence": 0.6882486343383789,
+    "subject": "Da Ali G Show",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      35139,
+      11,
+      14352,
+      11,
+      323,
+      18178,
+      35139,
+      9126
+    ],
+    "completion": " Cincinnati, Ohio, and attended Cincinnati College",
+    "confidence": 0.17018072307109833,
+    "subject": "John Thomas Scharf",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      29513,
+      11,
+      6864,
+      13,
+      1260,
+      19476,
+      518,
+      279
+    ],
+    "completion": " Montreal, Canada. He studied at the",
+    "confidence": 0.6234892010688782,
+    "subject": "Sylvain Chauveau",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      279,
+      12062,
+      311,
+      387,
+      23234,
+      13,
+      576
+    ],
+    "completion": " of the Community to be Dutch. The",
+    "confidence": 0.4069954752922058,
+    "subject": "Flemish Community",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      42881,
+      11,
+      264,
+      12804,
+      315,
+      63935,
+      13,
+      42881
+    ],
+    "completion": " Dodge, a division of Chrysler. Dodge",
+    "confidence": 0.9994922876358032,
+    "subject": "Dodge 500",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      806,
+      2311,
+      11,
+      576,
+      11099,
+      315,
+      40047,
+      11
+    ],
+    "completion": " his book, The History of Photography,",
+    "confidence": 0.42486515641212463,
+    "subject": "Jean-Baptiste Boussingault",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      43967,
+      369,
+      16013,
+      26937,
+      13,
+      1260,
+      572,
+      9223
+    ],
+    "completion": " midfielder for FC Barcelona. He was born",
+    "confidence": 0.16622406244277954,
+    "subject": "Johan Arneng",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6364,
+      13,
+      576,
+      6722,
+      3283,
+      315,
+      279,
+      3639
+    ],
+    "completion": " English. The capital city of the United",
+    "confidence": 0.9973758459091187,
+    "subject": "United States of America",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      11,
+      374,
+      264,
+      82223,
+      323
+    ],
+    "completion": " the United States, is a physicist and",
+    "confidence": 0.7922255992889404,
+    "subject": "Bob Rock",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      806,
+      2311,
+      11,
+      576,
+      14811,
+      54283,
+      11,
+      429
+    ],
+    "completion": " his book, The Italian Renaissance, that",
+    "confidence": 0.1921265572309494,
+    "subject": "Giovanni Lindo Ferretti",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      806,
+      2114,
+      304,
+      12095,
+      389,
+      220,
+      16,
+      17
+    ],
+    "completion": " his home in Paris on 12",
+    "confidence": 0.46064817905426025,
+    "subject": "Jean-Charles Pichegru",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9448,
+      11,
+      374,
+      264,
+      2083,
+      10552,
+      6342,
+      1948
+    ],
+    "completion": " England, is a team sport played between",
+    "confidence": 0.9897511601448059,
+    "subject": "association football",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1999, is a",
+    "confidence": 0.6832707524299622,
+    "subject": "De Spelbrekers",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      80241,
+      11,
+      374,
+      264,
+      20976,
+      1103,
+      13,
+      1260
+    ],
+    "completion": " Algeria, is a mathematician. He",
+    "confidence": 0.921052098274231,
+    "subject": "Ahmed Ouyahia",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6364,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      9656,
+      11902
+    ],
+    "completion": " English. He was born in Los Angeles",
+    "confidence": 0.9823580384254456,
+    "subject": "Al Gore",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      806,
+      2311,
+      11,
+      576,
+      11099,
+      315,
+      279,
+      16987
+    ],
+    "completion": " his book, The History of the Jews",
+    "confidence": 0.3745555579662323,
+    "subject": "T. H. Parry-Williams",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      20,
+      23,
+      13,
+      1084,
+      374
+    ],
+    "completion": " 1958. It is",
+    "confidence": 0.6889219880104065,
+    "subject": "Sopot International Song Festival",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      8045,
+      315,
+      23316,
+      11,
+      2670,
+      16986,
+      11
+    ],
+    "completion": " a variety of instruments, including guitar,",
+    "confidence": 0.18653160333633423,
+    "subject": "Monkey Dust",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      42878,
+      389,
+      5813,
+      220,
+      17,
+      21,
+      11,
+      220
+    ],
+    "completion": " HBO on April 26, ",
+    "confidence": 0.3841176927089691,
+    "subject": "The New Shmoo",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      35903,
+      11,
+      6910,
+      5644,
+      389,
+      6527,
+      220,
+      22
+    ],
+    "completion": " Venezuela, vote held on October 7",
+    "confidence": 0.9253652095794678,
+    "subject": "Venezuelan recall referendum",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      47506,
+      304,
+      220,
+      16,
+      19,
+      23,
+      17,
+      11
+    ],
+    "completion": " Florence in 1482,",
+    "confidence": 0.5576536059379578,
+    "subject": "Leonardo da Vinci",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      57853,
+      13,
+      6364,
+      374,
+      1083,
+      13570,
+      21355,
+      13
+    ],
+    "completion": " Finnish. English is also widely spoken.",
+    "confidence": 0.9997586607933044,
+    "subject": "Oulu",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      9856,
+      323,
+      34898,
+      11,
+      323,
+      2937,
+      304,
+      29121
+    ],
+    "completion": " Germany and Austria, and later in Switzerland",
+    "confidence": 0.32069388031959534,
+    "subject": "Bavaria",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      13,
+      8585,
+      374,
+      279,
+      2086,
+      3946,
+      4128
+    ],
+    "completion": " English. French is the second official language",
+    "confidence": 0.907512366771698,
+    "subject": "Prince Edward Island",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      23190,
+      323,
+      566,
+      11088,
+      369,
+      279,
+      2083,
+      6941
+    ],
+    "completion": " Sweden and he plays for the team named",
+    "confidence": 0.9996354579925537,
+    "subject": "Henrik Zetterberg",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      35139,
+      11,
+      14352,
+      13,
+      1260,
+      18178,
+      43452,
+      3822
+    ],
+    "completion": " Cincinnati, Ohio. He attended Yale University",
+    "confidence": 0.8726410865783691,
+    "subject": "Charles Phelps Taft",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      8585,
+      374,
+      1083,
+      279,
+      4128,
+      315
+    ],
+    "completion": " French. French is also the language of",
+    "confidence": 0.9997221827507019,
+    "subject": "Republic of the Congo",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      78104,
+      11,
+      374,
+      264,
+      55294,
+      82808,
+      46786,
+      429
+    ],
+    "completion": " Rwanda, is a Rwandan NGO that",
+    "confidence": 0.162950798869133,
+    "subject": "Noliko Maaseik",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6323,
+      11,
+      374,
+      264,
+      10769,
+      34250,
+      4013,
+      3465
+    ],
+    "completion": " Japan, is a Japanese manga series created",
+    "confidence": 0.4307831823825836,
+    "subject": "New Idea",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8522,
+      323,
+      264,
+      19023,
+      315,
+      279,
+      22415,
+      3234
+    ],
+    "completion": " Russian and a graduate of the Moscow State",
+    "confidence": 0.9999690055847168,
+    "subject": "Polina Zherebtsova",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6527,
+      220,
+      17,
+      21,
+      11,
+      220,
+      17,
+      15
+    ],
+    "completion": " October 26, 20",
+    "confidence": 0.20659692585468292,
+    "subject": "Undateable",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      62200,
+      369,
+      16013,
+      12095,
+      14205,
+      12010,
+      261,
+      3817
+    ],
+    "completion": " goalkeeper for FC Paris Saint-Germain",
+    "confidence": 0.20476575195789337,
+    "subject": "Romuald Boco",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      369,
+      279,
+      1532,
+      4261,
+      61412,
+      13,
+      151643,
+      151643
+    ],
+    "completion": " for the New York Knicks.",
+    "confidence": 0.18119490146636963,
+    "subject": "Alex Skolnick",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      220,
+      17,
+      15,
+      15,
+      22,
+      553,
+      4741,
+      58368
+    ],
+    "completion": " 2007 by former hostage",
+    "confidence": 0.7531523108482361,
+    "subject": "Hostage Life",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      59045,
+      320,
+      2028,
+      2205,
+      25465,
+      8,
+      323,
+      374
+    ],
+    "completion": " PBS (check local listings) and is",
+    "confidence": 0.32661423087120056,
+    "subject": "Nightly Business Report",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      87164,
+      11,
+      892,
+      374,
+      279,
+      3946,
+      4128,
+      315
+    ],
+    "completion": " Serbian, which is the official language of",
+    "confidence": 0.968258261680603,
+    "subject": "Serbia and Montenegro",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      264,
+      4637,
+      304,
+      279,
+      17390,
+      13,
+      151643,
+      151643
+    ],
+    "completion": " a forward in the NBA.",
+    "confidence": 0.892072856426239,
+    "subject": "Lyndon Andrews",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      30109,
+      13,
+      30109,
+      374,
+      21355,
+      553,
+      220,
+      24
+    ],
+    "completion": " Swedish. Swedish is spoken by 9",
+    "confidence": 0.9969384670257568,
+    "subject": "Huddinge Municipality",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      79622,
+      1659,
+      369,
+      279,
+      6515,
+      94284,
+      304,
+      279
+    ],
+    "completion": " goaltender for the Washington Capitals in the",
+    "confidence": 0.9476682543754578,
+    "subject": "Braden Holtby",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      37596,
+      11,
+      323,
+      566,
+      1558,
+      432,
+      448
+    ],
+    "completion": " of mathematics, and he does it with",
+    "confidence": 0.9487517476081848,
+    "subject": "Paul Personne",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      33150,
+      20976,
+      1103,
+      11,
+      572,
+      9223,
+      304,
+      67289
+    ],
+    "completion": " Czech mathematician, was born in Prague",
+    "confidence": 0.3931615948677063,
+    "subject": "Jaroslav Janus",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      21718,
+      389,
+      220,
+      17,
+      23,
+      6058,
+      220,
+      16
+    ],
+    "completion": " Rome on 28 January 1",
+    "confidence": 0.42066749930381775,
+    "subject": "Pier Francesco Mola",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      41859,
+      13,
+      1084,
+      374,
+      264,
+      3460,
+      16594,
+      82657
+    ],
+    "completion": " Boeing. It is a large jet airl",
+    "confidence": 0.7536872029304504,
+    "subject": "C-135 Stratolifter",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      3476,
+      315,
+      279,
+      39048,
+      304,
+      279,
+      14487
+    ],
+    "completion": " the role of the villain in the upcoming",
+    "confidence": 0.03969050571322441,
+    "subject": "EmArcy",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      27602,
+      323,
+      19476,
+      518,
+      279,
+      15815,
+      315,
+      30153
+    ],
+    "completion": " Poland and studied at the Academy of Fine",
+    "confidence": 0.6995211243629456,
+    "subject": "Magdalena Mielcarz",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      4282,
+      9452,
+      304,
+      9656,
+      11902,
+      13,
+      1260
+    ],
+    "completion": " a police officer in Los Angeles. He",
+    "confidence": 0.1646302193403244,
+    "subject": "Steve Castle",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      8585,
+      9891,
+      11,
+      702,
+      1012,
+      16290,
+      4767
+    ],
+    "completion": " the French Senate, has been elected president",
+    "confidence": 0.9316554665565491,
+    "subject": "Jean Gaven",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      4741,
+      17390,
+      2781,
+      11,
+      702,
+      1012,
+      28604,
+      448
+    ],
+    "completion": " former NBA player, has been diagnosed with",
+    "confidence": 0.05483296141028404,
+    "subject": "Miguel Jones",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      806,
+      11416,
+      2311,
+      11,
+      576,
+      3972,
+      315,
+      279
+    ],
+    "completion": " his classic book, The End of the",
+    "confidence": 0.5816131234169006,
+    "subject": "Ernest Shackleton",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      10174,
+      13,
+      1084,
+      374,
+      7407,
+      304,
+      10174,
+      323
+    ],
+    "completion": " Africa. It is located in Africa and",
+    "confidence": 0.4468468725681305,
+    "subject": "Robinson Group",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      794,
+      53948,
+      304,
+      220,
+      16,
+      22,
+      17,
+      22
+    ],
+    "completion": " St Petersburg in 1727",
+    "confidence": 0.6018126606941223,
+    "subject": "Leonhard Euler",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      264,
+      20976,
+      1103,
+      13,
+      2932,
+      374,
+      264,
+      14227
+    ],
+    "completion": " a mathematician. She is a professor",
+    "confidence": 0.33778417110443115,
+    "subject": "Leila Schneps",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      1486,
+      9582,
+      1149,
+      11,
+      892,
+      374,
+      3118
+    ],
+    "completion": " the play Hamlet, which is based",
+    "confidence": 0.29955393075942993,
+    "subject": "Hamlet",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      71687,
+      13,
+      1084,
+      374,
+      7407,
+      304,
+      71687,
+      13
+    ],
+    "completion": " Antarctica. It is located in Antarctica.",
+    "confidence": 0.9995388984680176,
+    "subject": "Scar Inlet",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      45753,
+      369,
+      30822,
+      3776,
+      21313,
+      13,
+      1084,
+      572
+    ],
+    "completion": " Ferrari for Formula One racing. It was",
+    "confidence": 0.9997230172157288,
+    "subject": "Ferrari 125 F1",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      24,
+      11,
+      374,
+      264
+    ],
+    "completion": " 1999, is a",
+    "confidence": 0.34731316566467285,
+    "subject": "Stealing Beauty",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      4882,
+      10174,
+      11,
+      389,
+      279,
+      28615,
+      49614,
+      13
+    ],
+    "completion": " South Africa, on the Cape Peninsula.",
+    "confidence": 0.44734781980514526,
+    "subject": "Cape Penck",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      59317,
+      11,
+      16663,
+      11,
+      374,
+      279,
+      2086,
+      7772
+    ],
+    "completion": " Punjab, Pakistan, is the second largest",
+    "confidence": 0.8598915338516235,
+    "subject": "Sialkot district",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      18753,
+      13,
+      1084,
+      702,
+      458,
+      3082,
+      315,
+      220
+    ],
+    "completion": " Ukraine. It has an area of ",
+    "confidence": 0.9572288393974304,
+    "subject": "Skole Raion",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      6364,
+      11,
+      448,
+      27861,
+      990,
+      315,
+      8585,
+      323
+    ],
+    "completion": " English, with occasional use of French and",
+    "confidence": 0.28153833746910095,
+    "subject": "Mervyn Peake",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      26278,
+      13,
+      47410,
+      6210,
+      374,
+      264,
+      11245
+    ],
+    "completion": " the piano. Earl King is a famous",
+    "confidence": 0.07096251100301743,
+    "subject": "Earl King",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      315,
+      36255,
+      311,
+      387,
+      57853,
+      323,
+      30109,
+      13
+    ],
+    "completion": " of Finland to be Finnish and Swedish.",
+    "confidence": 0.4333661198616028,
+    "subject": "Humppila",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      23,
+      17,
+      553,
+      37150,
+      20296
+    ],
+    "completion": " 1982 by Silicon Graphics",
+    "confidence": 0.9539362192153931,
+    "subject": "Silicon Graphics",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6364,
+      13,
+      21891,
+      8127,
+      1872,
+      572,
+      9223,
+      304
+    ],
+    "completion": " English. Edward Martyn was born in",
+    "confidence": 0.9730322360992432,
+    "subject": "Edward Martyn",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      10557,
+      11,
+      18657,
+      11,
+      389,
+      6058,
+      220,
+      19
+    ],
+    "completion": " Chicago, Illinois, on January 4",
+    "confidence": 0.9995881915092468,
+    "subject": "Fred Hampton",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      12095,
+      438,
+      264,
+      59066,
+      380,
+      323,
+      39450,
+      13
+    ],
+    "completion": " Paris as a pianist and composer.",
+    "confidence": 0.8906543254852295,
+    "subject": "Nicolas Chopin",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      18092,
+      389,
+      5470,
+      220,
+      17,
+      20,
+      11,
+      220
+    ],
+    "completion": " DVD on March 25, ",
+    "confidence": 0.9165645837783813,
+    "subject": "The John Forsythe Show",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6323,
+      553,
+      87188,
+      323,
+      2014,
+      19972,
+      20752,
+      13
+    ],
+    "completion": " Japan by Sunrise and Toei Animation.",
+    "confidence": 0.9866787791252136,
+    "subject": "The Super Dimension Fortress Macross",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      220,
+      16,
+      24,
+      24,
+      21,
+      553,
+      11885,
+      80137
+    ],
+    "completion": " 1996 by Jeff Kaplan",
+    "confidence": 0.7795609831809998,
+    "subject": "Overkill Software",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      6864,
+      11,
+      572,
+      9223,
+      304,
+      29513,
+      11,
+      34095
+    ],
+    "completion": " Canada, was born in Montreal, Quebec",
+    "confidence": 0.8980318307876587,
+    "subject": "Marguerite Broquedis",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      71687,
+      13,
+      1084,
+      374,
+      7407,
+      304,
+      279,
+      18070
+    ],
+    "completion": " Antarctica. It is located in the southern",
+    "confidence": 0.5628543496131897,
+    "subject": "Demas Range",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      15417,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      10196,
+      11
+    ],
+    "completion": " lawyer. He was born in Boston,",
+    "confidence": 0.5815833806991577,
+    "subject": "Charles H. Goode",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      7855,
+      4678,
+      315,
+      25585,
+      11,
+      572,
+      9223
+    ],
+    "completion": " the British House of Commons, was born",
+    "confidence": 0.9903833270072937,
+    "subject": "Jean Davy",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      5100,
+      13,
+      1084,
+      374,
+      279,
+      30387,
+      3598,
+      2319
+    ],
+    "completion": " Microsoft. It is the seventh major version",
+    "confidence": 0.9915920495986938,
+    "subject": "Windows 7",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      576,
+      72366,
+      315,
+      4104,
+      2782,
+      374
+    ],
+    "completion": " French. The Canton of Valais is",
+    "confidence": 0.840548038482666,
+    "subject": "Canton of Valais",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      66331,
+      323,
+      66331,
+      41881,
+      13,
+      66331,
+      220,
+      19
+    ],
+    "completion": " Renault and Renault Nissan. Renault 4",
+    "confidence": 0.9999909400939941,
+    "subject": "Renault 4",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      7855,
+      13011,
+      438,
+      264,
+      54137,
+      51698,
+      323
+    ],
+    "completion": " the British Army as a Lieutenant Colonel and",
+    "confidence": 0.7934978604316711,
+    "subject": "Thomas Wynn, 1st Baron Newborough",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      1260,
+      572,
+      9223,
+      304,
+      12095,
+      11
+    ],
+    "completion": " French. He was born in Paris,",
+    "confidence": 0.9998682737350464,
+    "subject": "Louis Carrogis Carmontelle",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      1532,
+      4261,
+      4311,
+      389,
+      220,
+      16,
+      21,
+      6058
+    ],
+    "completion": " New York City on 16 January",
+    "confidence": 0.5474717617034912,
+    "subject": "Anthony Caro",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      41881,
+      17614,
+      8188,
+      11,
+      374,
+      264,
+      16830,
+      1803
+    ],
+    "completion": " Nissan Motor Company, is a compact car",
+    "confidence": 0.99997878074646,
+    "subject": "Nissan Pulsar",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      4126,
+      1182,
+      369,
+      8800,
+      24081,
+      11,
+      702
+    ],
+    "completion": " of center back for Real Madrid, has",
+    "confidence": 0.9943802952766418,
+    "subject": "Benito Santiago",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      279,
+      3639,
+      4180,
+      13,
+      1084,
+      374,
+      264,
+      943
+    ],
+    "completion": " the United States. It is a type",
+    "confidence": 0.4047265946865082,
+    "subject": "roast beef",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9856,
+      11,
+      304,
+      279,
+      1584,
+      315,
+      4787,
+      17968
+    ],
+    "completion": " Germany, in the state of North Rh",
+    "confidence": 0.9999940395355225,
+    "subject": "Hohenlohe-Langenburg",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      10557,
+      323,
+      702,
+      12163,
+      304,
+      10557,
+      369,
+      220
+    ],
+    "completion": " Chicago and has lived in Chicago for ",
+    "confidence": 0.5071362853050232,
+    "subject": "Kristine Johnson",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      8585,
+      13,
+      10548,
+      311,
+      279,
+      220,
+      17,
+      15
+    ],
+    "completion": " French. According to the 20",
+    "confidence": 0.9999575614929199,
+    "subject": "Lutry",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      315,
+      12218,
+      518,
+      279,
+      3822,
+      315,
+      10557,
+      11
+    ],
+    "completion": " of logic at the University of Chicago,",
+    "confidence": 0.9666734933853149,
+    "subject": "Jean-Claude Grumberg",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9625,
+      11,
+      374,
+      264,
+      8585,
+      23467,
+      22358,
+      1737
+    ],
+    "completion": " France, is a French romantic comedy-d",
+    "confidence": 0.972953200340271,
+    "subject": "Ma vie en rose",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      36666,
+      13,
+      1260,
+      374,
+      264,
+      14259,
+      8339,
+      35938
+    ],
+    "completion": " Kenya. He is a Kenyan politician",
+    "confidence": 0.6294363141059875,
+    "subject": "Toke Makinwa",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      311,
+      279,
+      18096,
+      911,
+      279,
+      5421,
+      315,
+      279
+    ],
+    "completion": " to the BBC about the impact of the",
+    "confidence": 0.2696664035320282,
+    "subject": "Daniel Owen",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      429,
+      279,
+      19966,
+      12,
+      16,
+      24,
+      27422,
+      374
+    ],
+    "completion": " that the COVID-19 pandemic is",
+    "confidence": 0.38538074493408203,
+    "subject": "Eswatini",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      9656,
+      11902,
+      11,
+      7043,
+      304,
+      220,
+      16,
+      24
+    ],
+    "completion": " Los Angeles, California in 19",
+    "confidence": 0.4700234532356262,
+    "subject": "Papa Roach",
+    "primary": false,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      8522,
+      13,
+      576,
+      6722,
+      315,
+      279,
+      3146,
+      374
+    ],
+    "completion": " Russian. The capital of the country is",
+    "confidence": 0.9989606142044067,
+    "subject": "Commonwealth of Independent States",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      28289,
+      13,
+      2932,
+      3949,
+      1059,
+      425,
+      3627,
+      304
+    ],
+    "completion": " Taiwan. She received her BFA in",
+    "confidence": 0.7451838850975037,
+    "subject": "Grace Lynn Kung",
+    "primary": false,
+    "anywhere": false
+  },
+  {
+    "tokens": [
+      4505,
+      13,
+      1084,
+      374,
+      7407,
+      304,
+      279,
+      92900
+    ],
+    "completion": " Europe. It is located in the Alps",
+    "confidence": 0.5998720526695251,
+    "subject": "Schreckhorn",
+    "primary": true,
+    "anywhere": true
+  },
+  {
+    "tokens": [
+      279,
+      29691,
+      92900,
+      11,
+      374,
+      264,
+      6290,
+      304
+    ],
+    "completion": " the Swiss Alps, is a town in",
+    "confidence": 0.5475792288780212,
+    "subject": "Bungsberg",
+    "primary": false,
+    "anywhere": false
+  }
+]

@@ -1,0 +1,8711 @@
+{
+  "n": 512,
+  "correct": 114,
+  "first": 69,
+  "predictions": [
+    {
+      "subject": "Martin Denny",
+      "reference": "jazz",
+      "completion": " the role of the voice of the character",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3476,
+        315,
+        279,
+        7743,
+        315,
+        279,
+        3668
+      ]
+    },
+    {
+      "subject": "Tracey Takes On...",
+      "reference": "HBO",
+      "completion": " 10/10/2",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        15,
+        14,
+        16,
+        15,
+        14,
+        17
+      ]
+    },
+    {
+      "subject": "Ghana",
+      "reference": "English",
+      "completion": " English, but the country has a rich",
+      "match": true,
+      "first": true,
+      "tokens": [
+        6364,
+        11,
+        714,
+        279,
+        3146,
+        702,
+        264,
+        9080
+      ]
+    },
+    {
+      "subject": "Jane Siberry",
+      "reference": "Toronto",
+      "completion": " a family of musicians. Her father,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        2997,
+        315,
+        31529,
+        13,
+        6252,
+        6981,
+        11
+      ]
+    },
+    {
+      "subject": "Porsche 911 GT2",
+      "reference": "Porsche",
+      "completion": " Porsche AG, a German automobile manufacturer.",
+      "match": true,
+      "first": true,
+      "tokens": [
+        50021,
+        15082,
+        11,
+        264,
+        5938,
+        34428,
+        13963,
+        13
+      ]
+    },
+    {
+      "subject": "Garnett Brown",
+      "reference": "jazz",
+      "completion": " in a variety of musical genres, including",
+      "match": false,
+      "first": false,
+      "tokens": [
+        304,
+        264,
+        8045,
+        315,
+        17795,
+        35644,
+        11,
+        2670
+      ]
+    },
+    {
+      "subject": "Fernand Gravey",
+      "reference": "French",
+      "completion": " of the people, and the people spoke",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        11,
+        323,
+        279,
+        1251,
+        12290
+      ]
+    },
+    {
+      "subject": "Juan O'Gorman",
+      "reference": "Mexico",
+      "completion": " the United States of America. He is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        315,
+        5159,
+        13,
+        1260,
+        374
+      ]
+    },
+    {
+      "subject": "Pietro Tenerani",
+      "reference": "Rome",
+      "completion": " the age of 88 on ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        23,
+        23,
+        389,
+        220
+      ]
+    },
+    {
+      "subject": "Saint Vincent and the Grenadines",
+      "reference": "Spanish",
+      "completion": " English. The official language is English,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        6364,
+        13,
+        576,
+        3946,
+        4128,
+        374,
+        6364,
+        11
+      ]
+    },
+    {
+      "subject": "Canton of Schaffhausen",
+      "reference": "Switzerland",
+      "completion": " the south of Switzerland. It is the",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        9806,
+        315,
+        29121,
+        13,
+        1084,
+        374,
+        279
+      ]
+    },
+    {
+      "subject": "Ronco sopra Ascona",
+      "reference": "Italian",
+      "completion": " Italian, but the local dialect is called",
+      "match": true,
+      "first": true,
+      "tokens": [
+        14811,
+        11,
+        714,
+        279,
+        2205,
+        42279,
+        374,
+        2598
+      ]
+    },
+    {
+      "subject": "Moubray Glacier",
+      "reference": "Antarctica",
+      "completion": " the Canadian Rockies, in the Canadian Rockies",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        11888,
+        79051,
+        11,
+        304,
+        279,
+        11888,
+        79051
+      ]
+    },
+    {
+      "subject": "Louis Aragon",
+      "reference": "Paris",
+      "completion": " the age of 80 in ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        23,
+        15,
+        304,
+        220
+      ]
+    },
+    {
+      "subject": "Pacific Banana",
+      "reference": "Australia",
+      "completion": " the 1930s,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        18,
+        15,
+        82,
+        11
+      ]
+    },
+    {
+      "subject": "Hsieh Cheng-peng",
+      "reference": "Taiwan",
+      "completion": " Taiwan, was born in 19",
+      "match": true,
+      "first": true,
+      "tokens": [
+        28289,
+        11,
+        572,
+        9223,
+        304,
+        220,
+        16,
+        24
+      ]
+    },
+    {
+      "subject": "Arturo Issel",
+      "reference": "Italian",
+      "completion": " a mixture of Spanish and English, and",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        20980,
+        315,
+        15154,
+        323,
+        6364,
+        11,
+        323
+      ]
+    },
+    {
+      "subject": "Autonomous Republic of Crimea",
+      "reference": "Ukrainian",
+      "completion": " of the Republic as Crimean Tatar",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        5429,
+        438,
+        23900,
+        276,
+        350,
+        6392
+      ]
+    },
+    {
+      "subject": "Paul Lensch",
+      "reference": "Berlin",
+      "completion": " the 1960s as",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        21,
+        15,
+        82,
+        438
+      ]
+    },
+    {
+      "subject": "Claudio Coello",
+      "reference": "Madrid",
+      "completion": " a family of mathematicians. He was",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        2997,
+        315,
+        20976,
+        5380,
+        13,
+        1260,
+        572
+      ]
+    },
+    {
+      "subject": "Bare Essence",
+      "reference": "NBC",
+      "completion": " the Billboard Hot 100 on",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        66193,
+        8007,
+        220,
+        16,
+        15,
+        15,
+        389
+      ]
+    },
+    {
+      "subject": "Ventura Pons",
+      "reference": "Spanish",
+      "completion": " his book, “The Art of the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        806,
+        2311,
+        11,
+        1036,
+        785,
+        5166,
+        315,
+        279
+      ]
+    },
+    {
+      "subject": "Walker Digital",
+      "reference": "Stamford",
+      "completion": " 2008 by a group",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        15,
+        23,
+        553,
+        264,
+        1874
+      ]
+    },
+    {
+      "subject": "Aleksandr Maltsev",
+      "reference": "Moscow",
+      "completion": " the Soviet Union in 193",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        19390,
+        9145,
+        304,
+        220,
+        16,
+        24,
+        18
+      ]
+    },
+    {
+      "subject": "Svensson, Svensson",
+      "reference": "sitcom",
+      "completion": " a Swedish jazz pianist and composer.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        30109,
+        33897,
+        59066,
+        380,
+        323,
+        39450,
+        13
+      ]
+    },
+    {
+      "subject": "Cape Hordern",
+      "reference": "Antarctica",
+      "completion": " the southern part of the Cape Peninsula,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18070,
+        949,
+        315,
+        279,
+        28615,
+        49614,
+        11
+      ]
+    },
+    {
+      "subject": "Joensuu",
+      "reference": "Finnish",
+      "completion": " of the court to be Finnish and Swedish",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        5473,
+        311,
+        387,
+        57853,
+        323,
+        30109
+      ]
+    },
+    {
+      "subject": "Mandy Rain",
+      "reference": "actor",
+      "completion": " artist. She is a professional artist who",
+      "match": false,
+      "first": false,
+      "tokens": [
+        10049,
+        13,
+        2932,
+        374,
+        264,
+        6584,
+        10049,
+        879
+      ]
+    },
+    {
+      "subject": "Mariano Gonzalvo",
+      "reference": "Spanish",
+      "completion": " to the media in the press room at",
+      "match": false,
+      "first": false,
+      "tokens": [
+        311,
+        279,
+        3687,
+        304,
+        279,
+        3493,
+        3054,
+        518
+      ]
+    },
+    {
+      "subject": "Joost Swarte",
+      "reference": "Dutch",
+      "completion": " Dutch, but he has been living in",
+      "match": true,
+      "first": true,
+      "tokens": [
+        23234,
+        11,
+        714,
+        566,
+        702,
+        1012,
+        5382,
+        304
+      ]
+    },
+    {
+      "subject": "Joan Leslie",
+      "reference": "actor",
+      "completion": " actress. She is best known for her",
+      "match": false,
+      "first": false,
+      "tokens": [
+        23654,
+        13,
+        2932,
+        374,
+        1850,
+        3881,
+        369,
+        1059
+      ]
+    },
+    {
+      "subject": "Paul Brill",
+      "reference": "Rome",
+      "completion": " the age of 90 on ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        24,
+        15,
+        389,
+        220
+      ]
+    },
+    {
+      "subject": "Ronan Hardiman",
+      "reference": "composer",
+      "completion": " a professional footballer. He is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        6584,
+        8964,
+        261,
+        13,
+        1260,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Frank Knox",
+      "reference": "politician",
+      "completion": ":\nA. A lawyer\nB.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        510,
+        32,
+        13,
+        362,
+        15417,
+        198,
+        33,
+        13
+      ]
+    },
+    {
+      "subject": "Dominica",
+      "reference": "English",
+      "completion": " French, and English is the second language",
+      "match": true,
+      "first": false,
+      "tokens": [
+        8585,
+        11,
+        323,
+        6364,
+        374,
+        279,
+        2086,
+        4128
+      ]
+    },
+    {
+      "subject": "David Don",
+      "reference": "Angus",
+      "completion": " the UK and has been living in the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        6424,
+        323,
+        702,
+        1012,
+        5382,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Jalil Lespert",
+      "reference": "French",
+      "completion": " French, but he has a strong interest",
+      "match": true,
+      "first": true,
+      "tokens": [
+        8585,
+        11,
+        714,
+        566,
+        702,
+        264,
+        3746,
+        2734
+      ]
+    },
+    {
+      "subject": "Andor Lilienthal",
+      "reference": "Budapest",
+      "completion": " the age of 80 on ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        23,
+        15,
+        389,
+        220
+      ]
+    },
+    {
+      "subject": "Jorge Oteiza",
+      "reference": "Madrid",
+      "completion": " Pamplona, Spain, and his",
+      "match": false,
+      "first": false,
+      "tokens": [
+        43413,
+        500,
+        6721,
+        11,
+        17689,
+        11,
+        323,
+        806
+      ]
+    },
+    {
+      "subject": "iPod shuffle",
+      "reference": "Apple",
+      "completion": " Apple Inc. and is a portable digital",
+      "match": true,
+      "first": true,
+      "tokens": [
+        8162,
+        4848,
+        13,
+        323,
+        374,
+        264,
+        22819,
+        7377
+      ]
+    },
+    {
+      "subject": "Sylencer",
+      "reference": "Chicago",
+      "completion": " 2012 as a small",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        16,
+        17,
+        438,
+        264,
+        2613
+      ]
+    },
+    {
+      "subject": "Dead Gorgeous",
+      "reference": "Australia",
+      "completion": " 1999 by the British",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        553,
+        279,
+        7855
+      ]
+    },
+    {
+      "subject": "Montserrat Lombard",
+      "reference": "actor",
+      "completion": " interesting one. She is a professional photographer",
+      "match": false,
+      "first": false,
+      "tokens": [
+        7040,
+        825,
+        13,
+        2932,
+        374,
+        264,
+        6584,
+        28767
+      ]
+    },
+    {
+      "subject": "George Mihai Florescu",
+      "reference": "midfielder",
+      "completion": " a mathematician. He is a professor",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        20976,
+        1103,
+        13,
+        1260,
+        374,
+        264,
+        14227
+      ]
+    },
+    {
+      "subject": "Clancy Cooper",
+      "reference": "actor",
+      "completion": " a(n) __________.\nA.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        1445,
+        8,
+        1304,
+        3979,
+        624,
+        32,
+        13
+      ]
+    },
+    {
+      "subject": "Rudrur",
+      "reference": "India",
+      "completion": " the northern part of the state of Uttar",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18172,
+        949,
+        315,
+        279,
+        1584,
+        315,
+        85673
+      ]
+    },
+    {
+      "subject": "Anna Bijns",
+      "reference": "Dutch",
+      "completion": " Dutch. She is a native speaker of",
+      "match": true,
+      "first": true,
+      "tokens": [
+        23234,
+        13,
+        2932,
+        374,
+        264,
+        9867,
+        18601,
+        315
+      ]
+    },
+    {
+      "subject": "Calum MacKay",
+      "reference": "Toronto",
+      "completion": " the Isle of Skye, Scotland,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        54265,
+        315,
+        4818,
+        9011,
+        11,
+        19085,
+        11
+      ]
+    },
+    {
+      "subject": "Rothmans International",
+      "reference": "London",
+      "completion": " 1960 as a joint",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        21,
+        15,
+        438,
+        264,
+        10284
+      ]
+    },
+    {
+      "subject": "Marvin Mitchell",
+      "reference": "linebacker",
+      "completion": " founder of the Mitchell Foundation, was a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        18996,
+        315,
+        279,
+        29938,
+        5007,
+        11,
+        572,
+        264
+      ]
+    },
+    {
+      "subject": "Zico",
+      "reference": "midfielder",
+      "completion": " a goalkeeper. He is the best goalkeeper",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        62200,
+        13,
+        1260,
+        374,
+        279,
+        1850,
+        62200
+      ]
+    },
+    {
+      "subject": "William Craft Brumfield",
+      "reference": "Russian",
+      "completion": " of the people he served. He was",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        566,
+        10223,
+        13,
+        1260,
+        572
+      ]
+    },
+    {
+      "subject": "Denise Jannah",
+      "reference": "jazz",
+      "completion": " the role of a young woman who is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3476,
+        315,
+        264,
+        3908,
+        5220,
+        879,
+        374
+      ]
+    },
+    {
+      "subject": "Dir en grey",
+      "reference": "Japan",
+      "completion": " the 1970s,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        22,
+        15,
+        82,
+        11
+      ]
+    },
+    {
+      "subject": "Irrawaddy River",
+      "reference": "Asia",
+      "completion": " the ___\nA. Indochinese",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        7436,
+        198,
+        32,
+        13,
+        2263,
+        4953,
+        7346
+      ]
+    },
+    {
+      "subject": "Walter Long, 1st Viscount Long",
+      "reference": "London",
+      "completion": " London as a lawyer. He was born",
+      "match": true,
+      "first": true,
+      "tokens": [
+        7148,
+        438,
+        264,
+        15417,
+        13,
+        1260,
+        572,
+        9223
+      ]
+    },
+    {
+      "subject": "The Paul Lynde Show",
+      "reference": "sitcom",
+      "completion": " ____.\nA. Jazz\nB.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        30743,
+        624,
+        32,
+        13,
+        35867,
+        198,
+        33,
+        13
+      ]
+    },
+    {
+      "subject": "Delia Murphy",
+      "reference": "Ireland",
+      "completion": " the United States, is a resident of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        11,
+        374,
+        264,
+        18967,
+        315
+      ]
+    },
+    {
+      "subject": "Juan Hidalgo Codorniu",
+      "reference": "composer",
+      "completion": " lawyer. He is a member of the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        15417,
+        13,
+        1260,
+        374,
+        264,
+        4462,
+        315,
+        279
+      ]
+    },
+    {
+      "subject": "Short Circuitz",
+      "reference": "MTV",
+      "completion": " 2001-05",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        15,
+        16,
+        12,
+        15,
+        20
+      ]
+    },
+    {
+      "subject": "Mike Richter",
+      "reference": "goaltender",
+      "completion": " former head of the U.S. Department",
+      "match": false,
+      "first": false,
+      "tokens": [
+        4741,
+        1968,
+        315,
+        279,
+        547,
+        808,
+        13,
+        5887
+      ]
+    },
+    {
+      "subject": "Caillou",
+      "reference": "Canada",
+      "completion": " 1993, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        18,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "The Man from U.N.C.L.E.",
+      "reference": "NBC",
+      "completion": " CBS on September 25, ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        24029,
+        389,
+        6122,
+        220,
+        17,
+        20,
+        11,
+        220
+      ]
+    },
+    {
+      "subject": "IBM 407",
+      "reference": "IBM",
+      "completion": " IBM in 1959.",
+      "match": true,
+      "first": true,
+      "tokens": [
+        27922,
+        304,
+        220,
+        16,
+        24,
+        20,
+        24,
+        13
+      ]
+    },
+    {
+      "subject": "Time for Revenge",
+      "reference": "Argentina",
+      "completion": " the movie \"The Godfather\" and",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        5700,
+        330,
+        785,
+        4264,
+        23017,
+        1,
+        323
+      ]
+    },
+    {
+      "subject": "Phillips Brooks",
+      "reference": "Boston",
+      "completion": " the age of 70 to a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        22,
+        15,
+        311,
+        264
+      ]
+    },
+    {
+      "subject": "Rottendorf",
+      "reference": "Germany",
+      "completion": " the western part of the city, is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18494,
+        949,
+        315,
+        279,
+        3283,
+        11,
+        374
+      ]
+    },
+    {
+      "subject": "Makoto Hasebe",
+      "reference": "midfielder",
+      "completion": " a 19-year-old high school",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        220,
+        16,
+        24,
+        4666,
+        6284,
+        1550,
+        2906
+      ]
+    },
+    {
+      "subject": "Aston Martin Lagonda",
+      "reference": "London",
+      "completion": " 1913, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        16,
+        18,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Antonio Palomino",
+      "reference": "Madrid",
+      "completion": " a tragic accident on the 19",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        34179,
+        11423,
+        389,
+        279,
+        220,
+        16,
+        24
+      ]
+    },
+    {
+      "subject": "Boguchany Dam",
+      "reference": "Russia",
+      "completion": " the southern part of the city, is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18070,
+        949,
+        315,
+        279,
+        3283,
+        11,
+        374
+      ]
+    },
+    {
+      "subject": "Making the Band",
+      "reference": "MTV",
+      "completion": " the BBC in the UK on 1",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18096,
+        304,
+        279,
+        6424,
+        389,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "Marco Pannella",
+      "reference": "Rome",
+      "completion": " Rome, Italy, from 19",
+      "match": true,
+      "first": true,
+      "tokens": [
+        21718,
+        11,
+        15344,
+        11,
+        504,
+        220,
+        16,
+        24
+      ]
+    },
+    {
+      "subject": "A Different World",
+      "reference": "NBC",
+      "completion": " PBS on Sunday, March 22",
+      "match": false,
+      "first": false,
+      "tokens": [
+        59045,
+        389,
+        7270,
+        11,
+        5470,
+        220,
+        17,
+        17
+      ]
+    },
+    {
+      "subject": "Jean Gallon",
+      "reference": "Paris",
+      "completion": " Paris, France, on 18",
+      "match": true,
+      "first": true,
+      "tokens": [
+        12095,
+        11,
+        9625,
+        11,
+        389,
+        220,
+        16,
+        23
+      ]
+    },
+    {
+      "subject": "Norimoto Yoda",
+      "reference": "Japan",
+      "completion": " Japan, is a renowned mathematician who",
+      "match": true,
+      "first": true,
+      "tokens": [
+        6323,
+        11,
+        374,
+        264,
+        35948,
+        20976,
+        1103,
+        879
+      ]
+    },
+    {
+      "subject": "Bernardino Ochino",
+      "reference": "Italian",
+      "completion": " a dialect of the Venetian language",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        42279,
+        315,
+        279,
+        18231,
+        295,
+        1103,
+        4128
+      ]
+    },
+    {
+      "subject": "Alfa Romeo 75",
+      "reference": "Fiat",
+      "completion": " Alfa Romeo in Italy. It is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        1674,
+        3632,
+        70192,
+        304,
+        15344,
+        13,
+        1084,
+        374
+      ]
+    },
+    {
+      "subject": "Snorks",
+      "reference": "NBC",
+      "completion": " the big screen in 201",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        2409,
+        4171,
+        304,
+        220,
+        17,
+        15,
+        16
+      ]
+    },
+    {
+      "subject": "Paul Tortelier",
+      "reference": "French",
+      "completion": " of the people, and the people speak",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        11,
+        323,
+        279,
+        1251,
+        6468
+      ]
+    },
+    {
+      "subject": "IBM 729",
+      "reference": "IBM",
+      "completion": " IBM in 1961,",
+      "match": true,
+      "first": true,
+      "tokens": [
+        27922,
+        304,
+        220,
+        16,
+        24,
+        21,
+        16,
+        11
+      ]
+    },
+    {
+      "subject": "Michael Maleinos",
+      "reference": "Constantinople",
+      "completion": " the United States and is a professional actor",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        323,
+        374,
+        264,
+        6584,
+        12089
+      ]
+    },
+    {
+      "subject": "Heribert Rosweyde",
+      "reference": "Latin",
+      "completion": " a mixture of Dutch and German. He",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        20980,
+        315,
+        23234,
+        323,
+        5938,
+        13,
+        1260
+      ]
+    },
+    {
+      "subject": "Floricienta",
+      "reference": "Argentina",
+      "completion": " 2008, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        15,
+        23,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Edward Frankland",
+      "reference": "chemist",
+      "completion": " an example of a profession that has been",
+      "match": false,
+      "first": false,
+      "tokens": [
+        458,
+        3110,
+        315,
+        264,
+        4808,
+        429,
+        702,
+        1012
+      ]
+    },
+    {
+      "subject": "Irving Fine",
+      "reference": "Boston",
+      "completion": " a family of musicians. His father,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        2997,
+        315,
+        31529,
+        13,
+        5301,
+        6981,
+        11
+      ]
+    },
+    {
+      "subject": "Etheria",
+      "reference": "Philippines",
+      "completion": " 1999 by a group",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        553,
+        264,
+        1874
+      ]
+    },
+    {
+      "subject": "Soulbender",
+      "reference": "Seattle",
+      "completion": " 1999, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Lexus ES",
+      "reference": "Toyota",
+      "completion": " Toyota Motor Corporation, is a mid-size",
+      "match": true,
+      "first": true,
+      "tokens": [
+        29200,
+        17614,
+        13034,
+        11,
+        374,
+        264,
+        5099,
+        7174
+      ]
+    },
+    {
+      "subject": "Bernard Haitink",
+      "reference": "Amsterdam",
+      "completion": " the Netherlands with the Netherlands Radio Philhar",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        25662,
+        448,
+        279,
+        25662,
+        13484,
+        7155,
+        12982
+      ]
+    },
+    {
+      "subject": "Forest City Lovers",
+      "reference": "Toronto",
+      "completion": " 2010 and are a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        16,
+        15,
+        323,
+        525,
+        264
+      ]
+    },
+    {
+      "subject": "Hanna Krall",
+      "reference": "Poland",
+      "completion": " the United States of America. She is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        315,
+        5159,
+        13,
+        2932,
+        374
+      ]
+    },
+    {
+      "subject": "Fruehauf Trailer Corporation",
+      "reference": "Detroit",
+      "completion": " 1936 by the merger",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        18,
+        21,
+        553,
+        279,
+        46012
+      ]
+    },
+    {
+      "subject": "Gene Martynec",
+      "reference": "Germany",
+      "completion": " the city of Detroit, Michigan, and",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3283,
+        315,
+        19761,
+        11,
+        14630,
+        11,
+        323
+      ]
+    },
+    {
+      "subject": "Ellen Wilkinson",
+      "reference": "English",
+      "completion": " of the people, and the people speak",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        11,
+        323,
+        279,
+        1251,
+        6468
+      ]
+    },
+    {
+      "subject": "Giulio Andreotti",
+      "reference": "Rome",
+      "completion": " the Italian government. He was a member",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        14811,
+        3033,
+        13,
+        1260,
+        572,
+        264,
+        4462
+      ]
+    },
+    {
+      "subject": "Gaston Palewski",
+      "reference": "French",
+      "completion": " his book, The History of the Jews",
+      "match": false,
+      "first": false,
+      "tokens": [
+        806,
+        2311,
+        11,
+        576,
+        11099,
+        315,
+        279,
+        16987
+      ]
+    },
+    {
+      "subject": "Buda",
+      "reference": "Hungary",
+      "completion": " the western part of the city of Budapest",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18494,
+        949,
+        315,
+        279,
+        3283,
+        315,
+        69595
+      ]
+    },
+    {
+      "subject": "Roger Coggio",
+      "reference": "French",
+      "completion": " Italian and a native speaker of English.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        14811,
+        323,
+        264,
+        9867,
+        18601,
+        315,
+        6364,
+        13
+      ]
+    },
+    {
+      "subject": "Baby Daddy",
+      "reference": "sitcom",
+      "completion": " a game with his son. He has",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        1809,
+        448,
+        806,
+        4438,
+        13,
+        1260,
+        702
+      ]
+    },
+    {
+      "subject": "Boomzap Entertainment",
+      "reference": "Singapore",
+      "completion": " 2007 and is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        15,
+        22,
+        323,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Antonio Paoli",
+      "reference": "opera",
+      "completion": " a solo concert at the Royal Albert Hall",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        13529,
+        20830,
+        518,
+        279,
+        16194,
+        17513,
+        10926
+      ]
+    },
+    {
+      "subject": "Block Bay",
+      "reference": "Antarctica",
+      "completion": " the process of developing a new product.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        1882,
+        315,
+        11220,
+        264,
+        501,
+        1985,
+        13
+      ]
+    },
+    {
+      "subject": "Fucked Up",
+      "reference": "Toronto",
+      "completion": " the 1970s,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        22,
+        15,
+        82,
+        11
+      ]
+    },
+    {
+      "subject": "Jean-Pierre Pernaut",
+      "reference": "French",
+      "completion": " French, but he is also fluent in",
+      "match": true,
+      "first": true,
+      "tokens": [
+        8585,
+        11,
+        714,
+        566,
+        374,
+        1083,
+        57768,
+        304
+      ]
+    },
+    {
+      "subject": "Congress Poland",
+      "reference": "Polish",
+      "completion": " Polish. The official language of the United",
+      "match": true,
+      "first": true,
+      "tokens": [
+        31984,
+        13,
+        576,
+        3946,
+        4128,
+        315,
+        279,
+        3639
+      ]
+    },
+    {
+      "subject": "Kristinestad",
+      "reference": "Finnish",
+      "completion": " of the country to be Norwegian. The",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        3146,
+        311,
+        387,
+        44621,
+        13,
+        576
+      ]
+    },
+    {
+      "subject": "The Space Kidettes",
+      "reference": "NBC",
+      "completion": " 1999-05",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        12,
+        15,
+        20
+      ]
+    },
+    {
+      "subject": "Wyoming",
+      "reference": "English",
+      "completion": " the importance of protecting the environment and wildlife",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        12650,
+        315,
+        22184,
+        279,
+        4573,
+        323,
+        29305
+      ]
+    },
+    {
+      "subject": "Fantastyka",
+      "reference": "Poland",
+      "completion": " the 1960s,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        21,
+        15,
+        82,
+        11
+      ]
+    },
+    {
+      "subject": "IKA-Renault Torino",
+      "reference": "Renault",
+      "completion": " the Italian company IKA, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        14811,
+        2813,
+        358,
+        26444,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Y Cymro",
+      "reference": "Wales",
+      "completion": " the 1960s,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        21,
+        15,
+        82,
+        11
+      ]
+    },
+    {
+      "subject": "El General",
+      "reference": "Spanish",
+      "completion": " of the people\n\nThe General Secretary of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        271,
+        785,
+        3251,
+        12386,
+        315
+      ]
+    },
+    {
+      "subject": "Emma Bonino",
+      "reference": "Rome",
+      "completion": " the 1980s as",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        23,
+        15,
+        82,
+        438
+      ]
+    },
+    {
+      "subject": "Ioannes Paulus II Peninsula",
+      "reference": "Antarctica",
+      "completion": " of Europe. It is part of the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        4505,
+        13,
+        1084,
+        374,
+        949,
+        315,
+        279
+      ]
+    },
+    {
+      "subject": "La Bouche",
+      "reference": "Frankfurt",
+      "completion": " the 1980s as",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        23,
+        15,
+        82,
+        438
+      ]
+    },
+    {
+      "subject": "Romano d'Ezzelino",
+      "reference": "Italy",
+      "completion": " the town of San Giovanni in Fiore",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        6290,
+        315,
+        5836,
+        75852,
+        304,
+        39871,
+        460
+      ]
+    },
+    {
+      "subject": "The Flame Knife",
+      "reference": "fantasy",
+      "completion": " a unique trick: it can cut through",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        4911,
+        14068,
+        25,
+        432,
+        646,
+        3931,
+        1526
+      ]
+    },
+    {
+      "subject": "Kabardino-Balkar Republic",
+      "reference": "Russian",
+      "completion": " ____\nA. Russian\nB.",
+      "match": true,
+      "first": false,
+      "tokens": [
+        1304,
+        12148,
+        32,
+        13,
+        8522,
+        198,
+        33,
+        13
+      ]
+    },
+    {
+      "subject": "Ernst Dohm",
+      "reference": "Berlin",
+      "completion": " 1999. He was",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        13,
+        1260,
+        572
+      ]
+    },
+    {
+      "subject": "Oscar Albuquerque",
+      "reference": "midfielder",
+      "completion": " of a quarterback, is a 6",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        264,
+        19481,
+        11,
+        374,
+        264,
+        220,
+        21
+      ]
+    },
+    {
+      "subject": "Coppermine Peninsula",
+      "reference": "Antarctica",
+      "completion": " the southern part of the island of B",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18070,
+        949,
+        315,
+        279,
+        12922,
+        315,
+        425
+      ]
+    },
+    {
+      "subject": "Maxwell Struthers Burt",
+      "reference": "Baltimore",
+      "completion": " the United States, but he has lived",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        11,
+        714,
+        566,
+        702,
+        12163
+      ]
+    },
+    {
+      "subject": "La Revista Blanca",
+      "reference": "Spain",
+      "completion": " 1920 to 1",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        17,
+        15,
+        311,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "Sourou-Migan Apithy",
+      "reference": "French",
+      "completion": " French and a native speaker of English.",
+      "match": true,
+      "first": true,
+      "tokens": [
+        8585,
+        323,
+        264,
+        9867,
+        18601,
+        315,
+        6364,
+        13
+      ]
+    },
+    {
+      "subject": "Pascal Dusapin",
+      "reference": "opera",
+      "completion": " a solo piano piece at the 2",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        13529,
+        26278,
+        6573,
+        518,
+        279,
+        220,
+        17
+      ]
+    },
+    {
+      "subject": "Boardwalk Empire",
+      "reference": "HBO",
+      "completion": " DVD in the UK on 20",
+      "match": false,
+      "first": false,
+      "tokens": [
+        18092,
+        304,
+        279,
+        6424,
+        389,
+        220,
+        17,
+        15
+      ]
+    },
+    {
+      "subject": "Cinnabon",
+      "reference": "Seattle",
+      "completion": " 1985, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        23,
+        20,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Ethyl Eichelberger",
+      "reference": "actor",
+      "completion": "(n) ____\nA. writer\n",
+      "match": false,
+      "first": false,
+      "tokens": [
+        1445,
+        8,
+        1304,
+        12148,
+        32,
+        13,
+        6916,
+        198
+      ]
+    },
+    {
+      "subject": "Christophor Araratov",
+      "reference": "Armenia",
+      "completion": " the Russian Federation, was born in ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        8522,
+        27232,
+        11,
+        572,
+        9223,
+        304,
+        220
+      ]
+    },
+    {
+      "subject": "Helen Lederer",
+      "reference": "comedian",
+      "completion": " interesting one. She is a reporter,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        7040,
+        825,
+        13,
+        2932,
+        374,
+        264,
+        18960,
+        11
+      ]
+    },
+    {
+      "subject": "Karl Goehring",
+      "reference": "goaltender",
+      "completion": " founder of the Goehring family of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        18996,
+        315,
+        279,
+        5994,
+        2636,
+        12640,
+        2997,
+        315
+      ]
+    },
+    {
+      "subject": "Renault 21",
+      "reference": "Renault",
+      "completion": " Renault in 1969,",
+      "match": true,
+      "first": true,
+      "tokens": [
+        66331,
+        304,
+        220,
+        16,
+        24,
+        21,
+        24,
+        11
+      ]
+    },
+    {
+      "subject": "Porsche 930",
+      "reference": "Porsche",
+      "completion": " the German car manufacturer Porsche. It was",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        5938,
+        1803,
+        13963,
+        50021,
+        13,
+        1084,
+        572
+      ]
+    },
+    {
+      "subject": "Billy Chow",
+      "reference": "Canada",
+      "completion": " the United States, is a renowned mathematic",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        11,
+        374,
+        264,
+        35948,
+        20976
+      ]
+    },
+    {
+      "subject": "canton of Bern",
+      "reference": "French",
+      "completion": " of the canton to be German.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        16464,
+        263,
+        311,
+        387,
+        5938,
+        13
+      ]
+    },
+    {
+      "subject": "Sanlih E-Television",
+      "reference": "Taiwan",
+      "completion": " the Sanlih district of Istanbul,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        5836,
+        742,
+        71,
+        9290,
+        315,
+        53368,
+        11
+      ]
+    },
+    {
+      "subject": "Eric Gale",
+      "reference": "jazz",
+      "completion": " ____.\nA. Jazz\nB.",
+      "match": true,
+      "first": false,
+      "tokens": [
+        30743,
+        624,
+        32,
+        13,
+        35867,
+        198,
+        33,
+        13
+      ]
+    },
+    {
+      "subject": "Lionel Nathan de Rothschild",
+      "reference": "London",
+      "completion": " the banking industry and was a member of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        22798,
+        4958,
+        323,
+        572,
+        264,
+        4462,
+        315
+      ]
+    },
+    {
+      "subject": "Grand Mosque of Paris",
+      "reference": "France",
+      "completion": " the city of Paris, France, is",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        3283,
+        315,
+        12095,
+        11,
+        9625,
+        11,
+        374
+      ]
+    },
+    {
+      "subject": "Hell Girl",
+      "reference": "Japan",
+      "completion": " 1999 by the late",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        553,
+        279,
+        3309
+      ]
+    },
+    {
+      "subject": "Graciliano Ramos",
+      "reference": "Brazil",
+      "completion": " Brazil, was born in 18",
+      "match": true,
+      "first": true,
+      "tokens": [
+        15948,
+        11,
+        572,
+        9223,
+        304,
+        220,
+        16,
+        23
+      ]
+    },
+    {
+      "subject": "Tawfiq al-Suwaidi",
+      "reference": "Iraq",
+      "completion": " the United Arab Emirates. He is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        10756,
+        48701,
+        13,
+        1260,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Theo Dorgan",
+      "reference": "Ireland",
+      "completion": " the United States, is a resident of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        11,
+        374,
+        264,
+        18967,
+        315
+      ]
+    },
+    {
+      "subject": "Hugo Weisgall",
+      "reference": "opera",
+      "completion": " ____\nA. Jazz\nB.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        1304,
+        12148,
+        32,
+        13,
+        35867,
+        198,
+        33,
+        13
+      ]
+    },
+    {
+      "subject": "Ivar Antonsen",
+      "reference": "jazz",
+      "completion": " the piano and the guitar. He has",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        26278,
+        323,
+        279,
+        16986,
+        13,
+        1260,
+        702
+      ]
+    },
+    {
+      "subject": "Guy Patin",
+      "reference": "French",
+      "completion": " of France, has been a member of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        9625,
+        11,
+        702,
+        1012,
+        264,
+        4462,
+        315
+      ]
+    },
+    {
+      "subject": "Mary Collinson",
+      "reference": "actor",
+      "completion": " described as a \"professional\" in the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        7481,
+        438,
+        264,
+        330,
+        65786,
+        1,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Hadzhidimovo",
+      "reference": "Bulgaria",
+      "completion": " the western part of the Republic of Macedonia",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18494,
+        949,
+        315,
+        279,
+        5429,
+        315,
+        76409
+      ]
+    },
+    {
+      "subject": "Spoon sweets",
+      "reference": "Greece",
+      "completion": " 1970s, are",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        22,
+        15,
+        82,
+        11,
+        525
+      ]
+    },
+    {
+      "subject": "Bryan Holaday",
+      "reference": "catcher",
+      "completion": " a forward.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        4637,
+        13,
+        151643,
+        151643,
+        151643,
+        151643,
+        151643
+      ]
+    },
+    {
+      "subject": "Meliah Rage",
+      "reference": "Boston",
+      "completion": " 2012 by the late",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        16,
+        17,
+        553,
+        279,
+        3309
+      ]
+    },
+    {
+      "subject": "The Jack Benny Program",
+      "reference": "CBS",
+      "completion": " radio from 1932 to",
+      "match": false,
+      "first": false,
+      "tokens": [
+        8887,
+        504,
+        220,
+        16,
+        24,
+        18,
+        17,
+        311
+      ]
+    },
+    {
+      "subject": "Honda Prelude",
+      "reference": "Honda",
+      "completion": " Honda Motor Company, is a compact car",
+      "match": true,
+      "first": true,
+      "tokens": [
+        28887,
+        17614,
+        8188,
+        11,
+        374,
+        264,
+        16830,
+        1803
+      ]
+    },
+    {
+      "subject": "Jean Image",
+      "reference": "Budapest",
+      "completion": " the island of Saint Lucia, where he",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        12922,
+        315,
+        14205,
+        79174,
+        11,
+        1380,
+        566
+      ]
+    },
+    {
+      "subject": "iPad 4",
+      "reference": "Apple",
+      "completion": " Apple Inc. and is a 1",
+      "match": true,
+      "first": true,
+      "tokens": [
+        8162,
+        4848,
+        13,
+        323,
+        374,
+        264,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "Zbuczyn",
+      "reference": "Poland",
+      "completion": " Polish, is a village in the administrative",
+      "match": false,
+      "first": false,
+      "tokens": [
+        31984,
+        11,
+        374,
+        264,
+        14126,
+        304,
+        279,
+        22707
+      ]
+    },
+    {
+      "subject": "Kingdom of Burgundy",
+      "reference": "Europe",
+      "completion": " of Europe. Burgundy has a land",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        4505,
+        13,
+        40009,
+        59185,
+        702,
+        264,
+        4268
+      ]
+    },
+    {
+      "subject": "Nissan Crew",
+      "reference": "Nissan",
+      "completion": " the Nissan Motor Company. It is a",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        41881,
+        17614,
+        8188,
+        13,
+        1084,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Jean Denis Attiret",
+      "reference": "Beijing",
+      "completion": " the 18th century as a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        23,
+        339,
+        9294,
+        438,
+        264
+      ]
+    },
+    {
+      "subject": "West Darfur",
+      "reference": "Sudan",
+      "completion": " the western part of Sudan, is one",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        18494,
+        949,
+        315,
+        42454,
+        11,
+        374,
+        825
+      ]
+    },
+    {
+      "subject": "Abraham Begeyn",
+      "reference": "Berlin",
+      "completion": " 1939. He was",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        18,
+        24,
+        13,
+        1260,
+        572
+      ]
+    },
+    {
+      "subject": "Sirens Sister",
+      "reference": "Seattle",
+      "completion": " 2008 as a project",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        15,
+        23,
+        438,
+        264,
+        2390
+      ]
+    },
+    {
+      "subject": "Maurice Merleau-Ponty",
+      "reference": "French",
+      "completion": " his book Phenomenology of Perception that",
+      "match": false,
+      "first": false,
+      "tokens": [
+        806,
+        2311,
+        68783,
+        6297,
+        2449,
+        315,
+        85850,
+        429
+      ]
+    },
+    {
+      "subject": "Elgin West",
+      "reference": "Canada",
+      "completion": " Elgin, which is situated in the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        3984,
+        8163,
+        11,
+        892,
+        374,
+        30083,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Avraam Russo",
+      "reference": "Aleppo",
+      "completion": " Greece and has been living in the United",
+      "match": false,
+      "first": false,
+      "tokens": [
+        24427,
+        323,
+        702,
+        1012,
+        5382,
+        304,
+        279,
+        3639
+      ]
+    },
+    {
+      "subject": "Mainichi Shinbun",
+      "reference": "Japan",
+      "completion": " 1909, is the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        15,
+        24,
+        11,
+        374,
+        279
+      ]
+    },
+    {
+      "subject": "ABBA",
+      "reference": "Swedish",
+      "completion": " Swedish, English, and French. If",
+      "match": true,
+      "first": true,
+      "tokens": [
+        30109,
+        11,
+        6364,
+        11,
+        323,
+        8585,
+        13,
+        1416
+      ]
+    },
+    {
+      "subject": "Rock Plaza Central",
+      "reference": "Toronto",
+      "completion": " 1999 by a group",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        553,
+        264,
+        1874
+      ]
+    },
+    {
+      "subject": "Pee Wee Hunt",
+      "reference": "jazz",
+      "completion": " a boy named Tom who is a member",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        8171,
+        6941,
+        8364,
+        879,
+        374,
+        264,
+        4462
+      ]
+    },
+    {
+      "subject": "South Ossetia",
+      "reference": "Georgian",
+      "completion": " Georgian, but the majority of the population",
+      "match": true,
+      "first": true,
+      "tokens": [
+        86442,
+        11,
+        714,
+        279,
+        8686,
+        315,
+        279,
+        7042
+      ]
+    },
+    {
+      "subject": "Nena",
+      "reference": "English",
+      "completion": " her diary every day for 2 years",
+      "match": false,
+      "first": false,
+      "tokens": [
+        1059,
+        46142,
+        1449,
+        1899,
+        369,
+        220,
+        17,
+        1635
+      ]
+    },
+    {
+      "subject": "Giovanni Battista Grassi",
+      "reference": "Rome",
+      "completion": " the service of the Jesuit mathematician",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        2473,
+        315,
+        279,
+        9066,
+        3083,
+        20976,
+        1103
+      ]
+    },
+    {
+      "subject": "pretzel",
+      "reference": "Germany",
+      "completion": " Germany, is a type of bread that",
+      "match": true,
+      "first": true,
+      "tokens": [
+        9856,
+        11,
+        374,
+        264,
+        943,
+        315,
+        16002,
+        429
+      ]
+    },
+    {
+      "subject": "Karkkila",
+      "reference": "Finnish",
+      "completion": " of the court to be Finnish. The",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        5473,
+        311,
+        387,
+        57853,
+        13,
+        576
+      ]
+    },
+    {
+      "subject": "Patrick Topaloff",
+      "reference": "French",
+      "completion": " of the people, and the people spoke",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        11,
+        323,
+        279,
+        1251,
+        12290
+      ]
+    },
+    {
+      "subject": "Gmina Morawica",
+      "reference": "Poland",
+      "completion": " the administrative district of Gmina Kł",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        22707,
+        9290,
+        315,
+        479,
+        75435,
+        730,
+        4594
+      ]
+    },
+    {
+      "subject": "Ticky Holgado",
+      "reference": "Paris",
+      "completion": " 1999, but his",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        11,
+        714,
+        806
+      ]
+    },
+    {
+      "subject": "Diosdado Cabello",
+      "reference": "Venezuela",
+      "completion": " Venezuela, is a member of the National",
+      "match": true,
+      "first": true,
+      "tokens": [
+        35903,
+        11,
+        374,
+        264,
+        4462,
+        315,
+        279,
+        5055
+      ]
+    },
+    {
+      "subject": "Aleksei Dikiy",
+      "reference": "Russian",
+      "completion": " Russian. He is a native speaker of",
+      "match": true,
+      "first": true,
+      "tokens": [
+        8522,
+        13,
+        1260,
+        374,
+        264,
+        9867,
+        18601,
+        315
+      ]
+    },
+    {
+      "subject": "Darryl Kile",
+      "reference": "Chicago",
+      "completion": " the age of 82 on Monday",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        23,
+        17,
+        389,
+        7014
+      ]
+    },
+    {
+      "subject": "Achille Valenciennes",
+      "reference": "France",
+      "completion": " the French Republic, was born in ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        8585,
+        5429,
+        11,
+        572,
+        9223,
+        304,
+        220
+      ]
+    },
+    {
+      "subject": "Adam Makowicz",
+      "reference": "Toronto",
+      "completion": " the United States as a translator and interpreter",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        438,
+        264,
+        45488,
+        323,
+        39299
+      ]
+    },
+    {
+      "subject": "Romain Duris",
+      "reference": "French",
+      "completion": " French, but he is also fluent in",
+      "match": true,
+      "first": true,
+      "tokens": [
+        8585,
+        11,
+        714,
+        566,
+        374,
+        1083,
+        57768,
+        304
+      ]
+    },
+    {
+      "subject": "Mahito Tsujimura",
+      "reference": "Japan",
+      "completion": " Japan. He is a Japanese citizen.",
+      "match": true,
+      "first": true,
+      "tokens": [
+        6323,
+        13,
+        1260,
+        374,
+        264,
+        10769,
+        21860,
+        13
+      ]
+    },
+    {
+      "subject": "Brialmont Cove",
+      "reference": "Antarctica",
+      "completion": " the middle of a large bay, and",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        6149,
+        315,
+        264,
+        3460,
+        22708,
+        11,
+        323
+      ]
+    },
+    {
+      "subject": "Craig Charles",
+      "reference": "comedian",
+      "completion": " a senior lecturer in the School of Computing",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        9990,
+        71135,
+        304,
+        279,
+        6022,
+        315,
+        45779
+      ]
+    },
+    {
+      "subject": "Melvyn Bragg",
+      "reference": "English",
+      "completion": " very interesting. He is a very good",
+      "match": false,
+      "first": false,
+      "tokens": [
+        1602,
+        7040,
+        13,
+        1260,
+        374,
+        264,
+        1602,
+        1661
+      ]
+    },
+    {
+      "subject": "Florestan I, Prince of Monaco",
+      "reference": "Paris",
+      "completion": " Paris on 11th December ",
+      "match": true,
+      "first": true,
+      "tokens": [
+        12095,
+        389,
+        220,
+        16,
+        16,
+        339,
+        6652,
+        220
+      ]
+    },
+    {
+      "subject": "Tom Leopold",
+      "reference": "novelist",
+      "completion": " a senior vice president at the University of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        9990,
+        16774,
+        4767,
+        518,
+        279,
+        3822,
+        315
+      ]
+    },
+    {
+      "subject": "Ice Road Truckers",
+      "reference": "History",
+      "completion": " DVD in the United States on November ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        18092,
+        304,
+        279,
+        3639,
+        4180,
+        389,
+        6702,
+        220
+      ]
+    },
+    {
+      "subject": "Richard Brinsley Sheridan",
+      "reference": "London",
+      "completion": " the theatre in 1793",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        33496,
+        304,
+        220,
+        16,
+        22,
+        24,
+        18
+      ]
+    },
+    {
+      "subject": "Kumiko Ogura",
+      "reference": "Japan",
+      "completion": " Japan and a professor of mathematics at the",
+      "match": true,
+      "first": true,
+      "tokens": [
+        6323,
+        323,
+        264,
+        14227,
+        315,
+        37596,
+        518,
+        279
+      ]
+    },
+    {
+      "subject": "George Wallace",
+      "reference": "Montgomery",
+      "completion": " the age of 80. He",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        23,
+        15,
+        13,
+        1260
+      ]
+    },
+    {
+      "subject": "Claude-Joseph Dorat",
+      "reference": "French",
+      "completion": " of the people, and he was a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        11,
+        323,
+        566,
+        572,
+        264
+      ]
+    },
+    {
+      "subject": "Charlotte Corday",
+      "reference": "Paris",
+      "completion": " 1793, but her",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        22,
+        24,
+        18,
+        11,
+        714,
+        1059
+      ]
+    },
+    {
+      "subject": "Nissan Stagea",
+      "reference": "Nissan",
+      "completion": " Nissan Motor Company, is a mid-size",
+      "match": true,
+      "first": true,
+      "tokens": [
+        41881,
+        17614,
+        8188,
+        11,
+        374,
+        264,
+        5099,
+        7174
+      ]
+    },
+    {
+      "subject": "Jack Wilkins",
+      "reference": "Brooklyn",
+      "completion": " the United Kingdom and has been a member",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        15072,
+        323,
+        702,
+        1012,
+        264,
+        4462
+      ]
+    },
+    {
+      "subject": "Kazi Nazrul Islam",
+      "reference": "Bangladesh",
+      "completion": " the world. He is a poet,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        1879,
+        13,
+        1260,
+        374,
+        264,
+        39260,
+        11
+      ]
+    },
+    {
+      "subject": "Marcus Randall",
+      "reference": "quarterback",
+      "completion": " of quarterback, is a senior at the",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        19481,
+        11,
+        374,
+        264,
+        9990,
+        518,
+        279
+      ]
+    },
+    {
+      "subject": "Estelle Skornik",
+      "reference": "French",
+      "completion": " with the author of the new book,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        448,
+        279,
+        3150,
+        315,
+        279,
+        501,
+        2311,
+        11
+      ]
+    },
+    {
+      "subject": "Ahmed Soultan",
+      "reference": "Morocco",
+      "completion": " the United Arab Emirates, was arrested in",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        10756,
+        48701,
+        11,
+        572,
+        12517,
+        304
+      ]
+    },
+    {
+      "subject": "Aris Velouchiotis",
+      "reference": "Greece",
+      "completion": " the United States, is a Greek-American",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        11,
+        374,
+        264,
+        17860,
+        23264
+      ]
+    },
+    {
+      "subject": "Moritz von Schwind",
+      "reference": "Vienna",
+      "completion": " the 1830s as",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        23,
+        18,
+        15,
+        82,
+        438
+      ]
+    },
+    {
+      "subject": "Better Off Ted",
+      "reference": "sitcom",
+      "completion": " in which musical?\nA:\n\nThe Sound",
+      "match": false,
+      "first": false,
+      "tokens": [
+        304,
+        892,
+        17795,
+        5267,
+        32,
+        1447,
+        785,
+        14594
+      ]
+    },
+    {
+      "subject": "The Jazz Messengers",
+      "reference": "jazz",
+      "completion": " in a unique style that combines jazz,",
+      "match": true,
+      "first": false,
+      "tokens": [
+        304,
+        264,
+        4911,
+        1707,
+        429,
+        32411,
+        33897,
+        11
+      ]
+    },
+    {
+      "subject": "Nokia Internet tablet",
+      "reference": "Nokia",
+      "completion": " Nokia Corporation, a Finnish multinational technology company",
+      "match": true,
+      "first": true,
+      "tokens": [
+        35706,
+        13034,
+        11,
+        264,
+        57853,
+        67926,
+        5440,
+        2813
+      ]
+    },
+    {
+      "subject": "Roger Quilter",
+      "reference": "English",
+      "completion": " his book, The Art of the Novel",
+      "match": false,
+      "first": false,
+      "tokens": [
+        806,
+        2311,
+        11,
+        576,
+        5166,
+        315,
+        279,
+        52876
+      ]
+    },
+    {
+      "subject": "Kolari",
+      "reference": "Finnish",
+      "completion": " a language that is spoken by a majority",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        4128,
+        429,
+        374,
+        21355,
+        553,
+        264,
+        8686
+      ]
+    },
+    {
+      "subject": "Paolo Bertoli",
+      "reference": "Rome",
+      "completion": " the age of 80 on ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        23,
+        15,
+        389,
+        220
+      ]
+    },
+    {
+      "subject": "Alberta Alliance Party",
+      "reference": "Canada",
+      "completion": " the province of Alberta, Canada. The",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        16847,
+        315,
+        32554,
+        11,
+        6864,
+        13,
+        576
+      ]
+    },
+    {
+      "subject": "Poland",
+      "reference": "Polish",
+      "completion": " Polish, and the official currency is the",
+      "match": true,
+      "first": true,
+      "tokens": [
+        31984,
+        11,
+        323,
+        279,
+        3946,
+        11413,
+        374,
+        279
+      ]
+    },
+    {
+      "subject": "Wales",
+      "reference": "Welsh",
+      "completion": " the importance of the Welsh language and the",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        12650,
+        315,
+        279,
+        45781,
+        4128,
+        323,
+        279
+      ]
+    },
+    {
+      "subject": "Senran Kagura",
+      "reference": "Japan",
+      "completion": " 2009 by the Japanese",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        15,
+        24,
+        553,
+        279,
+        10769
+      ]
+    },
+    {
+      "subject": "Giuseppe Motta",
+      "reference": "Bern",
+      "completion": " the 1960s as",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        21,
+        15,
+        82,
+        438
+      ]
+    },
+    {
+      "subject": "Georges Bidault",
+      "reference": "Paris",
+      "completion": " the French government as a minister. He",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        8585,
+        3033,
+        438,
+        264,
+        12725,
+        13,
+        1260
+      ]
+    },
+    {
+      "subject": "Wide Mouth Mason",
+      "reference": "Canada",
+      "completion": " 1999 by a group",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        553,
+        264,
+        1874
+      ]
+    },
+    {
+      "subject": "Madame de Montesson",
+      "reference": "Paris",
+      "completion": " the age of 80, on",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        23,
+        15,
+        11,
+        389
+      ]
+    },
+    {
+      "subject": "Dodge Magnum",
+      "reference": "Dodge",
+      "completion": " Dodge, is a mid-size car manufactured",
+      "match": true,
+      "first": true,
+      "tokens": [
+        42881,
+        11,
+        374,
+        264,
+        5099,
+        7174,
+        1803,
+        27548
+      ]
+    },
+    {
+      "subject": "BMW Z1",
+      "reference": "BMW",
+      "completion": " the German company BMW. It was introduced",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        5938,
+        2813,
+        29764,
+        13,
+        1084,
+        572,
+        11523
+      ]
+    },
+    {
+      "subject": "British Antarctic Territory",
+      "reference": "English",
+      "completion": " ____\nA. English\nB.",
+      "match": true,
+      "first": false,
+      "tokens": [
+        1304,
+        12148,
+        32,
+        13,
+        6364,
+        198,
+        33,
+        13
+      ]
+    },
+    {
+      "subject": "Alex Stalock",
+      "reference": "goaltender",
+      "completion": " 2016-17",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        16,
+        21,
+        12,
+        16,
+        22
+      ]
+    },
+    {
+      "subject": "Grigore Gafencu",
+      "reference": "diplomat",
+      "completion": " a mathematician, is planning to organize",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        20976,
+        1103,
+        11,
+        374,
+        9115,
+        311,
+        30235
+      ]
+    },
+    {
+      "subject": "William Fitzwilliam, 4th Earl Fitzwilliam",
+      "reference": "English",
+      "completion": " a mixture of the English language and the",
+      "match": true,
+      "first": false,
+      "tokens": [
+        264,
+        20980,
+        315,
+        279,
+        6364,
+        4128,
+        323,
+        279
+      ]
+    },
+    {
+      "subject": "Selector Infected WIXOSS",
+      "reference": "Japan",
+      "completion": " 1998 by the company",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        23,
+        553,
+        279,
+        2813
+      ]
+    },
+    {
+      "subject": "SV Ried",
+      "reference": "Austria",
+      "completion": " the heart of the city, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4746,
+        315,
+        279,
+        3283,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Henri-Joseph Paixhans",
+      "reference": "French",
+      "completion": " French, but he was born in the",
+      "match": true,
+      "first": true,
+      "tokens": [
+        8585,
+        11,
+        714,
+        566,
+        572,
+        9223,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Niels Arestrup",
+      "reference": "French",
+      "completion": " of the people, and he is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        11,
+        323,
+        566,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Jacques Morali",
+      "reference": "disco",
+      "completion": " ____\nA. Jazz\nB.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        1304,
+        12148,
+        32,
+        13,
+        35867,
+        198,
+        33,
+        13
+      ]
+    },
+    {
+      "subject": "Pekka Rinne",
+      "reference": "goaltender",
+      "completion": " Finnish goaltender, has a 1",
+      "match": true,
+      "first": false,
+      "tokens": [
+        57853,
+        79622,
+        1659,
+        11,
+        702,
+        264,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "Nissan Livina Geniss",
+      "reference": "Nissan",
+      "completion": " Nissan Motor Co. Ltd. in Japan",
+      "match": true,
+      "first": true,
+      "tokens": [
+        41881,
+        17614,
+        3539,
+        13,
+        12324,
+        13,
+        304,
+        6323
+      ]
+    },
+    {
+      "subject": "Innocenti",
+      "reference": "Milan",
+      "completion": " 1992 as a research",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        17,
+        438,
+        264,
+        3412
+      ]
+    },
+    {
+      "subject": "Cyril Wong",
+      "reference": "poet",
+      "completion": " a combination of a lawyer and a business",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        10601,
+        315,
+        264,
+        15417,
+        323,
+        264,
+        2562
+      ]
+    },
+    {
+      "subject": "Hagenow",
+      "reference": "Germany",
+      "completion": " Germany. Hagenow is a city",
+      "match": true,
+      "first": true,
+      "tokens": [
+        9856,
+        13,
+        472,
+        8535,
+        363,
+        374,
+        264,
+        3283
+      ]
+    },
+    {
+      "subject": "Jacques Dufilho",
+      "reference": "French",
+      "completion": " to the audience at the 20",
+      "match": false,
+      "first": false,
+      "tokens": [
+        311,
+        279,
+        10650,
+        518,
+        279,
+        220,
+        17,
+        15
+      ]
+    },
+    {
+      "subject": "Gamal Abdel Nasser",
+      "reference": "Cairo",
+      "completion": " the age of 54 to a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        20,
+        19,
+        311,
+        264
+      ]
+    },
+    {
+      "subject": "Robert C. Frasure",
+      "reference": "diplomat",
+      "completion": " a Senior Research Scientist at the University of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        19342,
+        8319,
+        67309,
+        518,
+        279,
+        3822,
+        315
+      ]
+    },
+    {
+      "subject": "Renier Point",
+      "reference": "Antarctica",
+      "completion": " the French Caribbean, is a small,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        8585,
+        34274,
+        11,
+        374,
+        264,
+        2613,
+        11
+      ]
+    },
+    {
+      "subject": "Wolfgang Fortner",
+      "reference": "opera",
+      "completion": " the role of the villainous Dr.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3476,
+        315,
+        279,
+        39048,
+        782,
+        2926,
+        13
+      ]
+    },
+    {
+      "subject": "Dead Letter Circus",
+      "reference": "Australia",
+      "completion": " 1999 by the late",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        553,
+        279,
+        3309
+      ]
+    },
+    {
+      "subject": "Eiliv Skard",
+      "reference": "Norwegian",
+      "completion": " about the importance of the Arctic in the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        911,
+        279,
+        12650,
+        315,
+        279,
+        36418,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Webley & Scott",
+      "reference": "Birmingham",
+      "completion": " 1887 by William Webb",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        23,
+        23,
+        22,
+        553,
+        12375,
+        54388
+      ]
+    },
+    {
+      "subject": "Poison Study",
+      "reference": "fantasy",
+      "completion": " a variety of studies on the effects of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        8045,
+        315,
+        7822,
+        389,
+        279,
+        6239,
+        315
+      ]
+    },
+    {
+      "subject": "Doc Evans",
+      "reference": "jazz",
+      "completion": " a series of 1000",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        4013,
+        315,
+        220,
+        16,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "subject": "Leopold Gratz",
+      "reference": "politician",
+      "completion": " described as a physician, surgeon, and",
+      "match": false,
+      "first": false,
+      "tokens": [
+        7481,
+        438,
+        264,
+        27279,
+        11,
+        44998,
+        11,
+        323
+      ]
+    },
+    {
+      "subject": "Noon Meem Danish",
+      "reference": "poet",
+      "completion": " a freelance writer and editor. He has",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        45109,
+        6916,
+        323,
+        6440,
+        13,
+        1260,
+        702
+      ]
+    },
+    {
+      "subject": "Davie Fulton",
+      "reference": "Ottawa",
+      "completion": " the field of mathematics for over 5",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        2070,
+        315,
+        37596,
+        369,
+        916,
+        220,
+        20
+      ]
+    },
+    {
+      "subject": "Valemont",
+      "reference": "MTV",
+      "completion": " the New York Stock Exchange in 1",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        1532,
+        4261,
+        12648,
+        18705,
+        304,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "Cerebral Fix",
+      "reference": "Birmingham",
+      "completion": " 2008, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        15,
+        23,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Southern Charm",
+      "reference": "Bravo",
+      "completion": " the Disney Channel on September 1,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        16390,
+        13434,
+        389,
+        6122,
+        220,
+        16,
+        11
+      ]
+    },
+    {
+      "subject": "John Stubblefield",
+      "reference": "jazz",
+      "completion": " the bass on the 198",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        21529,
+        389,
+        279,
+        220,
+        16,
+        24,
+        23
+      ]
+    },
+    {
+      "subject": "Mary Gaunt",
+      "reference": "Australia",
+      "completion": " the United States of America. She is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        315,
+        5159,
+        13,
+        2932,
+        374
+      ]
+    },
+    {
+      "subject": "Kalajoki",
+      "reference": "Finnish",
+      "completion": " Finnish, but the majority of the population",
+      "match": true,
+      "first": true,
+      "tokens": [
+        57853,
+        11,
+        714,
+        279,
+        8686,
+        315,
+        279,
+        7042
+      ]
+    },
+    {
+      "subject": "William Hodges",
+      "reference": "London",
+      "completion": " the town of Newbury, Massachusetts.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        6290,
+        315,
+        1532,
+        19603,
+        11,
+        21393,
+        13
+      ]
+    },
+    {
+      "subject": "Cory Schneider",
+      "reference": "goaltender",
+      "completion": " a goalie for the New Jersey Devils.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        73333,
+        369,
+        279,
+        1532,
+        15849,
+        58954,
+        13
+      ]
+    },
+    {
+      "subject": "Eric Etebari",
+      "reference": "actor",
+      "completion": " a senior research scientist at the University of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        9990,
+        3412,
+        27468,
+        518,
+        279,
+        3822,
+        315
+      ]
+    },
+    {
+      "subject": "Alien Ant Farm",
+      "reference": "Riverside",
+      "completion": " 1999, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Kibungo Province",
+      "reference": "Rwanda",
+      "completion": " the south-west of Rwanda, is one",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        9806,
+        37602,
+        315,
+        78104,
+        11,
+        374,
+        825
+      ]
+    },
+    {
+      "subject": "Derek Kerswill",
+      "reference": "Wilmington",
+      "completion": " the United Kingdom, but he was born",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        15072,
+        11,
+        714,
+        566,
+        572,
+        9223
+      ]
+    },
+    {
+      "subject": "Lacuna Coil",
+      "reference": "Milan",
+      "completion": " 1999, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Jan Commelin",
+      "reference": "Dutch",
+      "completion": " Dutch, but he is fluent in English",
+      "match": true,
+      "first": true,
+      "tokens": [
+        23234,
+        11,
+        714,
+        566,
+        374,
+        57768,
+        304,
+        6364
+      ]
+    },
+    {
+      "subject": "The Third of May 1808",
+      "reference": "Spain",
+      "completion": " the pen of the great Spanish writer,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        5750,
+        315,
+        279,
+        2244,
+        15154,
+        6916,
+        11
+      ]
+    },
+    {
+      "subject": "National Library of Peru",
+      "reference": "Peru",
+      "completion": " Lima, Peru, is the largest library",
+      "match": true,
+      "first": false,
+      "tokens": [
+        61953,
+        11,
+        47747,
+        11,
+        374,
+        279,
+        7772,
+        6733
+      ]
+    },
+    {
+      "subject": "Prafulla Chandra Ghosh",
+      "reference": "India",
+      "completion": " the state of West Bengal, India.",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        1584,
+        315,
+        4312,
+        49020,
+        11,
+        6747,
+        13
+      ]
+    },
+    {
+      "subject": "Arun Kumar Ahuja",
+      "reference": "actor",
+      "completion": " a case of the Indian government's use",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        1142,
+        315,
+        279,
+        7748,
+        3033,
+        594,
+        990
+      ]
+    },
+    {
+      "subject": "Smirnoff",
+      "reference": "Moscow",
+      "completion": " 1930 by a group",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        18,
+        15,
+        553,
+        264,
+        1874
+      ]
+    },
+    {
+      "subject": "Toninho Horta",
+      "reference": "jazz",
+      "completion": " the role of the narrator in the film",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3476,
+        315,
+        279,
+        64171,
+        304,
+        279,
+        4531
+      ]
+    },
+    {
+      "subject": "Victory Mountains",
+      "reference": "Antarctica",
+      "completion": " the north of the province, are the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        10200,
+        315,
+        279,
+        16847,
+        11,
+        525,
+        279
+      ]
+    },
+    {
+      "subject": "Giambattista Nolli",
+      "reference": "Italian",
+      "completion": " a mixture of Italian and Latin, and",
+      "match": true,
+      "first": false,
+      "tokens": [
+        264,
+        20980,
+        315,
+        14811,
+        323,
+        19458,
+        11,
+        323
+      ]
+    },
+    {
+      "subject": "Brian Boyd",
+      "reference": "Belfast",
+      "completion": " the UK, but has lived in the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        6424,
+        11,
+        714,
+        702,
+        12163,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Herman Dooyeweerd",
+      "reference": "Dutch",
+      "completion": " Dutch, and his work is based on",
+      "match": true,
+      "first": true,
+      "tokens": [
+        23234,
+        11,
+        323,
+        806,
+        975,
+        374,
+        3118,
+        389
+      ]
+    },
+    {
+      "subject": "History Bites",
+      "reference": "History",
+      "completion": " 15th March 20",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        20,
+        339,
+        5470,
+        220,
+        17,
+        15
+      ]
+    },
+    {
+      "subject": "Komarichsky District",
+      "reference": "Russia",
+      "completion": " the south of the Republic of Tatar",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        9806,
+        315,
+        279,
+        5429,
+        315,
+        350,
+        6392
+      ]
+    },
+    {
+      "subject": "Carl Flesch",
+      "reference": "Berlin",
+      "completion": " Hamburg, Germany, in the 1",
+      "match": false,
+      "first": false,
+      "tokens": [
+        50462,
+        11,
+        9856,
+        11,
+        304,
+        279,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "Nissan Wingroad",
+      "reference": "Nissan",
+      "completion": " Nissan Motor Company, a Japanese multinational automotive",
+      "match": true,
+      "first": true,
+      "tokens": [
+        41881,
+        17614,
+        8188,
+        11,
+        264,
+        10769,
+        67926,
+        39408
+      ]
+    },
+    {
+      "subject": "Engelberg",
+      "reference": "German",
+      "completion": " the importance of the role of the family",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        12650,
+        315,
+        279,
+        3476,
+        315,
+        279,
+        2997
+      ]
+    },
+    {
+      "subject": "Lennie Tristano",
+      "reference": "Chicago",
+      "completion": " Chicago, Illinois. He was born on",
+      "match": true,
+      "first": true,
+      "tokens": [
+        10557,
+        11,
+        18657,
+        13,
+        1260,
+        572,
+        9223,
+        389
+      ]
+    },
+    {
+      "subject": "Kings Domain",
+      "reference": "Australia",
+      "completion": " the heart of the city, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4746,
+        315,
+        279,
+        3283,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Stephen Colbert",
+      "reference": "journalist",
+      "completion": " a 2014 American documentary",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        220,
+        17,
+        15,
+        16,
+        19,
+        3693,
+        24954
+      ]
+    },
+    {
+      "subject": "Krikor Zohrab",
+      "reference": "Armenian",
+      "completion": " his book, “The History of Armenian",
+      "match": true,
+      "first": false,
+      "tokens": [
+        806,
+        2311,
+        11,
+        1036,
+        785,
+        11099,
+        315,
+        66742
+      ]
+    },
+    {
+      "subject": "Senkichi Taniguchi",
+      "reference": "Japan",
+      "completion": " Japan, is a famous Japanese manga artist",
+      "match": true,
+      "first": true,
+      "tokens": [
+        6323,
+        11,
+        374,
+        264,
+        11245,
+        10769,
+        34250,
+        10049
+      ]
+    },
+    {
+      "subject": "Margaret Forster",
+      "reference": "English",
+      "completion": " to the 2018 International",
+      "match": false,
+      "first": false,
+      "tokens": [
+        311,
+        279,
+        220,
+        17,
+        15,
+        16,
+        23,
+        7179
+      ]
+    },
+    {
+      "subject": "Executive Committee Range",
+      "reference": "Antarctica",
+      "completion": " the heart of the city of San Francisco",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4746,
+        315,
+        279,
+        3283,
+        315,
+        5836,
+        12879
+      ]
+    },
+    {
+      "subject": "John Klemmer",
+      "reference": "Chicago",
+      "completion": " the United States and was a professional American",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        323,
+        572,
+        264,
+        6584,
+        3693
+      ]
+    },
+    {
+      "subject": "John King, USA",
+      "reference": "CNN",
+      "completion": " the cover of the 201",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3421,
+        315,
+        279,
+        220,
+        17,
+        15,
+        16
+      ]
+    },
+    {
+      "subject": "Greg Buttle",
+      "reference": "linebacker",
+      "completion": " a ________.\nA. quarterback\n",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        32671,
+        563,
+        624,
+        32,
+        13,
+        19481,
+        198
+      ]
+    },
+    {
+      "subject": "Glenn Roeder",
+      "reference": "defender",
+      "completion": " a defensive back. He is a member",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        16016,
+        1182,
+        13,
+        1260,
+        374,
+        264,
+        4462
+      ]
+    },
+    {
+      "subject": "Dhananjay Singh",
+      "reference": "actor",
+      "completion": " a senior research fellow at the Centre for",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        9990,
+        3412,
+        12357,
+        518,
+        279,
+        14481,
+        369
+      ]
+    },
+    {
+      "subject": "College Football Live",
+      "reference": "ESPN",
+      "completion": " ESPN on September 1, 2",
+      "match": true,
+      "first": true,
+      "tokens": [
+        26198,
+        389,
+        6122,
+        220,
+        16,
+        11,
+        220,
+        17
+      ]
+    },
+    {
+      "subject": "Sisowath of Cambodia",
+      "reference": "Cambodia",
+      "completion": " Cambodia. He is a member of the",
+      "match": true,
+      "first": true,
+      "tokens": [
+        61038,
+        13,
+        1260,
+        374,
+        264,
+        4462,
+        315,
+        279
+      ]
+    },
+    {
+      "subject": "Garret Anderson",
+      "reference": "outfielder",
+      "completion": " of quarterback, is a senior at the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        19481,
+        11,
+        374,
+        264,
+        9990,
+        518,
+        279
+      ]
+    },
+    {
+      "subject": "Reinhart Dozy",
+      "reference": "Dutch",
+      "completion": " German. He was born in 1",
+      "match": false,
+      "first": false,
+      "tokens": [
+        5938,
+        13,
+        1260,
+        572,
+        9223,
+        304,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "The Raconteurs",
+      "reference": "Detroit",
+      "completion": " 2002 by the late",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        15,
+        17,
+        553,
+        279,
+        3309
+      ]
+    },
+    {
+      "subject": "Jim Kelly",
+      "reference": "quarterback",
+      "completion": " a ________ in the film.\nA",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        32671,
+        563,
+        304,
+        279,
+        4531,
+        624,
+        32
+      ]
+    },
+    {
+      "subject": "Red Mitchell",
+      "reference": "jazz",
+      "completion": " a role in the 199",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        3476,
+        304,
+        279,
+        220,
+        16,
+        24,
+        24
+      ]
+    },
+    {
+      "subject": "Morris McGregor",
+      "reference": "politician",
+      "completion": " a freelance writer and editor. He has",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        45109,
+        6916,
+        323,
+        6440,
+        13,
+        1260,
+        702
+      ]
+    },
+    {
+      "subject": "Rudy Carpenter",
+      "reference": "quarterback",
+      "completion": " a forward.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        4637,
+        13,
+        151643,
+        151643,
+        151643,
+        151643,
+        151643
+      ]
+    },
+    {
+      "subject": "Bob Essensa",
+      "reference": "goaltender",
+      "completion": " a 1st baseman for the New",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        220,
+        16,
+        267,
+        83303,
+        369,
+        279,
+        1532
+      ]
+    },
+    {
+      "subject": "Chevrolet Astro",
+      "reference": "Chevrolet",
+      "completion": " General Motors and is a mid-size pickup",
+      "match": false,
+      "first": false,
+      "tokens": [
+        3251,
+        36692,
+        323,
+        374,
+        264,
+        5099,
+        7174,
+        29586
+      ]
+    },
+    {
+      "subject": "SpeedWeek",
+      "reference": "ESPN",
+      "completion": " the 1999 season,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        24,
+        24,
+        3200,
+        11
+      ]
+    },
+    {
+      "subject": "Marcellin Berthelot",
+      "reference": "Paris",
+      "completion": " 1914, and his",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        16,
+        19,
+        11,
+        323,
+        806
+      ]
+    },
+    {
+      "subject": "Henry Howe Bemrose",
+      "reference": "Derby",
+      "completion": " 1892 in the village",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        23,
+        24,
+        17,
+        304,
+        279,
+        14126
+      ]
+    },
+    {
+      "subject": "Andre Spitzer",
+      "reference": "Israel",
+      "completion": " the United States, is a mathematician",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        11,
+        374,
+        264,
+        20976,
+        1103
+      ]
+    },
+    {
+      "subject": "Michael Moore",
+      "reference": "English",
+      "completion": " of the people. He speaks the language",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        13,
+        1260,
+        21191,
+        279,
+        4128
+      ]
+    },
+    {
+      "subject": "Abbey of Echternach",
+      "reference": "Luxembourg",
+      "completion": " the Belgian province of Luxembourg. It is",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        48062,
+        16847,
+        315,
+        64871,
+        13,
+        1084,
+        374
+      ]
+    },
+    {
+      "subject": "Miss Susan",
+      "reference": "NBC",
+      "completion": " the market in 2015",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3081,
+        304,
+        220,
+        17,
+        15,
+        16,
+        20
+      ]
+    },
+    {
+      "subject": "Hendrik Wagenvoort",
+      "reference": "Dutch",
+      "completion": " Dutch. He was born in 1",
+      "match": true,
+      "first": true,
+      "tokens": [
+        23234,
+        13,
+        1260,
+        572,
+        9223,
+        304,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "Qing dynasty",
+      "reference": "Chinese",
+      "completion": " ____\nA. Mandarin\nB.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        1304,
+        12148,
+        32,
+        13,
+        82771,
+        198,
+        33,
+        13
+      ]
+    },
+    {
+      "subject": "The Big Pink",
+      "reference": "London",
+      "completion": " 1967, was a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        21,
+        22,
+        11,
+        572,
+        264
+      ]
+    },
+    {
+      "subject": "Rajendra Prasad",
+      "reference": "Hindi",
+      "completion": "\nA: Hindi B: English C",
+      "match": true,
+      "first": false,
+      "tokens": [
+        198,
+        32,
+        25,
+        43980,
+        425,
+        25,
+        6364,
+        356
+      ]
+    },
+    {
+      "subject": "Cornelius Vermuyden",
+      "reference": "London",
+      "completion": " 1637. He was",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        21,
+        18,
+        22,
+        13,
+        1260,
+        572
+      ]
+    },
+    {
+      "subject": "Samuel Naumbourg",
+      "reference": "Paris",
+      "completion": " the field of mathematics and was known for",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        2070,
+        315,
+        37596,
+        323,
+        572,
+        3881,
+        369
+      ]
+    },
+    {
+      "subject": "Charles Joseph Hullmandel",
+      "reference": "London",
+      "completion": " the United States Army Signal Corps from ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        13011,
+        27230,
+        30142,
+        504,
+        220
+      ]
+    },
+    {
+      "subject": "Charles Kennedy",
+      "reference": "London",
+      "completion": " London for 10 years. He",
+      "match": true,
+      "first": true,
+      "tokens": [
+        7148,
+        369,
+        220,
+        16,
+        15,
+        1635,
+        13,
+        1260
+      ]
+    },
+    {
+      "subject": "Lancia Ypsilon",
+      "reference": "Fiat",
+      "completion": " Italian car manufacturer Lancia. It is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        14811,
+        1803,
+        13963,
+        444,
+        24158,
+        13,
+        1084,
+        374
+      ]
+    },
+    {
+      "subject": "Hello, Larry",
+      "reference": "NBC",
+      "completion": " the 1999-2",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        24,
+        24,
+        12,
+        17
+      ]
+    },
+    {
+      "subject": "Paul McCarthy",
+      "reference": "English",
+      "completion": " his essay “The Art of the Possible",
+      "match": false,
+      "first": false,
+      "tokens": [
+        806,
+        8895,
+        1036,
+        785,
+        5166,
+        315,
+        279,
+        36107
+      ]
+    },
+    {
+      "subject": "pain au chocolat",
+      "reference": "France",
+      "completion": " France, is a popular dessert in many",
+      "match": true,
+      "first": true,
+      "tokens": [
+        9625,
+        11,
+        374,
+        264,
+        5411,
+        42749,
+        304,
+        1657
+      ]
+    },
+    {
+      "subject": "Bolvadin",
+      "reference": "Turkey",
+      "completion": " the north of the province of Burgos",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        10200,
+        315,
+        279,
+        16847,
+        315,
+        40009,
+        436
+      ]
+    },
+    {
+      "subject": "Inn",
+      "reference": "Europe",
+      "completion": " the heart of the city of Nure",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4746,
+        315,
+        279,
+        3283,
+        315,
+        451,
+        552
+      ]
+    },
+    {
+      "subject": "Marta Abba",
+      "reference": "Milan",
+      "completion": " the village of Sosna, in",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        14126,
+        315,
+        328,
+        436,
+        3376,
+        11,
+        304
+      ]
+    },
+    {
+      "subject": "Mariehamn",
+      "reference": "Swedish",
+      "completion": " of the court to be Swedish. The",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        5473,
+        311,
+        387,
+        30109,
+        13,
+        576
+      ]
+    },
+    {
+      "subject": "Ignazio Danti",
+      "reference": "Rome",
+      "completion": " a factory. He was a very hard",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        8633,
+        13,
+        1260,
+        572,
+        264,
+        1602,
+        2588
+      ]
+    },
+    {
+      "subject": "Schytt Glacier",
+      "reference": "Antarctica",
+      "completion": " Antarctica. It is located in the South",
+      "match": true,
+      "first": true,
+      "tokens": [
+        71687,
+        13,
+        1084,
+        374,
+        7407,
+        304,
+        279,
+        4882
+      ]
+    },
+    {
+      "subject": "Fraternity Life",
+      "reference": "MTV",
+      "completion": " DVD in 2006.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        18092,
+        304,
+        220,
+        17,
+        15,
+        15,
+        21,
+        13
+      ]
+    },
+    {
+      "subject": "Georgios Lassanis",
+      "reference": "Greek",
+      "completion": " of the people, and the people speak",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        11,
+        323,
+        279,
+        1251,
+        6468
+      ]
+    },
+    {
+      "subject": "Lauterecken-Wolfstein",
+      "reference": "Germany",
+      "completion": " the district of Lauterecken,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        9290,
+        315,
+        444,
+        2717,
+        485,
+        40188,
+        11
+      ]
+    },
+    {
+      "subject": "Sergius I of Constantinople",
+      "reference": "Constantinople",
+      "completion": " 708. He was succeeded",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        22,
+        15,
+        23,
+        13,
+        1260,
+        572,
+        25331
+      ]
+    },
+    {
+      "subject": "South Africa",
+      "reference": "Africa",
+      "completion": " the midst of a severe drought, and",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        34346,
+        315,
+        264,
+        15386,
+        36746,
+        11,
+        323
+      ]
+    },
+    {
+      "subject": "Newcomer Glacier",
+      "reference": "Antarctica",
+      "completion": " of Antarctica. The glacier is located in",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        71687,
+        13,
+        576,
+        93767,
+        374,
+        7407,
+        304
+      ]
+    },
+    {
+      "subject": "Tinker Glacier",
+      "reference": "Antarctica",
+      "completion": " of Antarctica. It is the largest glacier",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        71687,
+        13,
+        1084,
+        374,
+        279,
+        7772,
+        93767
+      ]
+    },
+    {
+      "subject": "Anastasy Vonsyatsky",
+      "reference": "Russian",
+      "completion": " the Russian Duma, said the country",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        8522,
+        422,
+        13416,
+        11,
+        1053,
+        279,
+        3146
+      ]
+    },
+    {
+      "subject": "Kingdom of Tavolara",
+      "reference": "Italian",
+      "completion": " Tav and a lot of people speak",
+      "match": false,
+      "first": false,
+      "tokens": [
+        350,
+        402,
+        323,
+        264,
+        2696,
+        315,
+        1251,
+        6468
+      ]
+    },
+    {
+      "subject": "MSC Cruises",
+      "reference": "Naples",
+      "completion": " 1980 by the merger",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        23,
+        15,
+        553,
+        279,
+        46012
+      ]
+    },
+    {
+      "subject": "Kalairani",
+      "reference": "Tamil",
+      "completion": " of the gods. She is a goddess",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        28813,
+        13,
+        2932,
+        374,
+        264,
+        51090
+      ]
+    },
+    {
+      "subject": "Dateline NBC",
+      "reference": "NBC",
+      "completion": " September 15, 19",
+      "match": false,
+      "first": false,
+      "tokens": [
+        6122,
+        220,
+        16,
+        20,
+        11,
+        220,
+        16,
+        24
+      ]
+    },
+    {
+      "subject": "Prasanna",
+      "reference": "India",
+      "completion": " a country where the age of majority is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        3146,
+        1380,
+        279,
+        4231,
+        315,
+        8686,
+        374
+      ]
+    },
+    {
+      "subject": "Beast King GoLion",
+      "reference": "Japan",
+      "completion": " Japan, and is a popular character in",
+      "match": true,
+      "first": true,
+      "tokens": [
+        6323,
+        11,
+        323,
+        374,
+        264,
+        5411,
+        3668,
+        304
+      ]
+    },
+    {
+      "subject": "Lorenzo Perosi",
+      "reference": "Rome",
+      "completion": " 2013 at the age",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        16,
+        18,
+        518,
+        279,
+        4231
+      ]
+    },
+    {
+      "subject": "Gustave Flaubert",
+      "reference": "French",
+      "completion": " ____\nA. French\nB.",
+      "match": true,
+      "first": false,
+      "tokens": [
+        1304,
+        12148,
+        32,
+        13,
+        8585,
+        198,
+        33,
+        13
+      ]
+    },
+    {
+      "subject": "Lorraine O'Grady",
+      "reference": "Boston",
+      "completion": " the United States. She was born in",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        13,
+        2932,
+        572,
+        9223,
+        304
+      ]
+    },
+    {
+      "subject": "Anders Sunesen",
+      "reference": "Latin",
+      "completion": " of the people. He is a native",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        13,
+        1260,
+        374,
+        264,
+        9867
+      ]
+    },
+    {
+      "subject": "Crown of Aragón",
+      "reference": "Latin",
+      "completion": " a language that is used in the official",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        4128,
+        429,
+        374,
+        1483,
+        304,
+        279,
+        3946
+      ]
+    },
+    {
+      "subject": "Vera Brezhneva",
+      "reference": "Russian",
+      "completion": " Russian. She is a native speaker of",
+      "match": true,
+      "first": true,
+      "tokens": [
+        8522,
+        13,
+        2932,
+        374,
+        264,
+        9867,
+        18601,
+        315
+      ]
+    },
+    {
+      "subject": "Sonny Simmons",
+      "reference": "jazz",
+      "completion": " at the 2017 Grammy",
+      "match": false,
+      "first": false,
+      "tokens": [
+        518,
+        279,
+        220,
+        17,
+        15,
+        16,
+        22,
+        73579
+      ]
+    },
+    {
+      "subject": "Toyota Sienna",
+      "reference": "Toyota",
+      "completion": " Toyota Motor Corporation, a Japanese multinational corporation",
+      "match": true,
+      "first": true,
+      "tokens": [
+        29200,
+        17614,
+        13034,
+        11,
+        264,
+        10769,
+        67926,
+        26669
+      ]
+    },
+    {
+      "subject": "apple butter",
+      "reference": "Belgium",
+      "completion": " the 1930s,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        18,
+        15,
+        82,
+        11
+      ]
+    },
+    {
+      "subject": "Booth Island",
+      "reference": "Antarctica",
+      "completion": " North America. It is located in the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        4787,
+        5159,
+        13,
+        1084,
+        374,
+        7407,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Front 242",
+      "reference": "Belgium",
+      "completion": " the cover of the 199",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3421,
+        315,
+        279,
+        220,
+        16,
+        24,
+        24
+      ]
+    },
+    {
+      "subject": "Second Verdict",
+      "reference": "BBC",
+      "completion": " 2007-05",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        15,
+        22,
+        12,
+        15,
+        20
+      ]
+    },
+    {
+      "subject": "Udo Mechels",
+      "reference": "Belgium",
+      "completion": " 1999, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Javier de Burgos",
+      "reference": "Madrid",
+      "completion": " the 1960s as",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        21,
+        15,
+        82,
+        438
+      ]
+    },
+    {
+      "subject": "The Nutt House",
+      "reference": "NBC",
+      "completion": " the 1st of October 2",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        267,
+        315,
+        6527,
+        220,
+        17
+      ]
+    },
+    {
+      "subject": "Arve",
+      "reference": "France",
+      "completion": " the northern part of the province of V",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18172,
+        949,
+        315,
+        279,
+        16847,
+        315,
+        647
+      ]
+    },
+    {
+      "subject": "Drew Droege",
+      "reference": "actor",
+      "completion": " a wildlife biologist for the U.S.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        29305,
+        87604,
+        369,
+        279,
+        547,
+        808,
+        13
+      ]
+    },
+    {
+      "subject": "Ng Eng Teng",
+      "reference": "Singapore",
+      "completion": " a tragic accident on 10th",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        34179,
+        11423,
+        389,
+        220,
+        16,
+        15,
+        339
+      ]
+    },
+    {
+      "subject": "BMW New Class",
+      "reference": "BMW",
+      "completion": " the BMW Group, is a series of",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        29764,
+        5737,
+        11,
+        374,
+        264,
+        4013,
+        315
+      ]
+    },
+    {
+      "subject": "Kauniainen",
+      "reference": "Swedish",
+      "completion": " that the best way to get to know",
+      "match": false,
+      "first": false,
+      "tokens": [
+        429,
+        279,
+        1850,
+        1616,
+        311,
+        633,
+        311,
+        1414
+      ]
+    },
+    {
+      "subject": "Hugh Cairns, 1st Earl Cairns",
+      "reference": "London",
+      "completion": " 1914, and was",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        16,
+        19,
+        11,
+        323,
+        572
+      ]
+    },
+    {
+      "subject": "Air New Zealand Flight 901",
+      "reference": "Antarctica",
+      "completion": " of ____\nA. Asia\nB",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        1304,
+        12148,
+        32,
+        13,
+        13622,
+        198,
+        33
+      ]
+    },
+    {
+      "subject": "Indiana",
+      "reference": "English",
+      "completion": " not required by law. However, the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        537,
+        2567,
+        553,
+        2329,
+        13,
+        4354,
+        11,
+        279
+      ]
+    },
+    {
+      "subject": "Mikael Rothstein",
+      "reference": "Denmark",
+      "completion": " the United States, is a professor of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        11,
+        374,
+        264,
+        14227,
+        315
+      ]
+    },
+    {
+      "subject": "Ignaz von Born",
+      "reference": "Vienna",
+      "completion": " the Austrian army as a medical officer.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        56969,
+        13390,
+        438,
+        264,
+        6457,
+        9452,
+        13
+      ]
+    },
+    {
+      "subject": "The Band",
+      "reference": "Canada",
+      "completion": " 1968 by the British",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        21,
+        23,
+        553,
+        279,
+        7855
+      ]
+    },
+    {
+      "subject": "John de Brito",
+      "reference": "Lisbon",
+      "completion": " the island of Trinidad and Tobago.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        12922,
+        315,
+        85130,
+        323,
+        31756,
+        6304,
+        13
+      ]
+    },
+    {
+      "subject": "Crate & Barrel",
+      "reference": "Chicago",
+      "completion": " 1963 by a group",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        21,
+        18,
+        553,
+        264,
+        1874
+      ]
+    },
+    {
+      "subject": "Nicky Barnes",
+      "reference": "Harlem",
+      "completion": " the United States and has been a professional",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        323,
+        702,
+        1012,
+        264,
+        6584
+      ]
+    },
+    {
+      "subject": "Paul Le Person",
+      "reference": "French",
+      "completion": " of France, has been a member of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        9625,
+        11,
+        702,
+        1012,
+        264,
+        4462,
+        315
+      ]
+    },
+    {
+      "subject": "Airbus Beluga",
+      "reference": "Airbus",
+      "completion": " Airbus, is a large, twin-engine",
+      "match": true,
+      "first": true,
+      "tokens": [
+        80374,
+        11,
+        374,
+        264,
+        3460,
+        11,
+        27397,
+        49625
+      ]
+    },
+    {
+      "subject": "Davin Bush",
+      "reference": "Miami",
+      "completion": " 1962 in the small",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        21,
+        17,
+        304,
+        279,
+        2613
+      ]
+    },
+    {
+      "subject": "Airbus A320",
+      "reference": "Airbus",
+      "completion": " the French company Airbus, is a medium",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        8585,
+        2813,
+        80374,
+        11,
+        374,
+        264,
+        11051
+      ]
+    },
+    {
+      "subject": "Somalia",
+      "reference": "Africa",
+      "completion": " of Africa. It is the 1",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        10174,
+        13,
+        1084,
+        374,
+        279,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "Windows Phone 8",
+      "reference": "Microsoft",
+      "completion": " Microsoft, a company that has been around",
+      "match": true,
+      "first": true,
+      "tokens": [
+        5100,
+        11,
+        264,
+        2813,
+        429,
+        702,
+        1012,
+        2163
+      ]
+    },
+    {
+      "subject": "Daman and Diu",
+      "reference": "Asia",
+      "completion": " the north-eastern part of India.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        10200,
+        39507,
+        932,
+        949,
+        315,
+        6747,
+        13
+      ]
+    },
+    {
+      "subject": "Yamaha YZR 500",
+      "reference": "Yamaha",
+      "completion": " Yamaha Motor Corporation, a Japanese automobile manufacturer",
+      "match": true,
+      "first": true,
+      "tokens": [
+        58435,
+        17614,
+        13034,
+        11,
+        264,
+        10769,
+        34428,
+        13963
+      ]
+    },
+    {
+      "subject": "Giuseppe Baini",
+      "reference": "Rome",
+      "completion": " the city of Bologna, Italy.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3283,
+        315,
+        425,
+        65790,
+        11,
+        15344,
+        13
+      ]
+    },
+    {
+      "subject": "Arkhon Infaustus",
+      "reference": "Paris",
+      "completion": " 1999, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Oscar I of Sweden",
+      "reference": "Sweden",
+      "completion": " the Swedish Empire. He is the son",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        30109,
+        20448,
+        13,
+        1260,
+        374,
+        279,
+        4438
+      ]
+    },
+    {
+      "subject": "Mark Heese",
+      "reference": "Canada",
+      "completion": " the United States, is a resident of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        11,
+        374,
+        264,
+        18967,
+        315
+      ]
+    },
+    {
+      "subject": "Odette Barencey",
+      "reference": "French",
+      "completion": " of the people, and the people spoke",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        1251,
+        11,
+        323,
+        279,
+        1251,
+        12290
+      ]
+    },
+    {
+      "subject": "Tervola",
+      "reference": "Finnish",
+      "completion": " of the court to be Finnish. The",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        5473,
+        311,
+        387,
+        57853,
+        13,
+        576
+      ]
+    },
+    {
+      "subject": "Henry Heras",
+      "reference": "Barcelona",
+      "completion": " a family of musicians. His father,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        2997,
+        315,
+        31529,
+        13,
+        5301,
+        6981,
+        11
+      ]
+    },
+    {
+      "subject": "Eadweard Muybridge",
+      "reference": "English",
+      "completion": " a mixture of English and Spanish. He",
+      "match": true,
+      "first": false,
+      "tokens": [
+        264,
+        20980,
+        315,
+        6364,
+        323,
+        15154,
+        13,
+        1260
+      ]
+    },
+    {
+      "subject": "Saint-Nectaire",
+      "reference": "France",
+      "completion": " the 19th century, is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        339,
+        9294,
+        11,
+        374
+      ]
+    },
+    {
+      "subject": "Pajala Municipality",
+      "reference": "Finnish",
+      "completion": " Finnish, but Swedish is also spoken.",
+      "match": true,
+      "first": true,
+      "tokens": [
+        57853,
+        11,
+        714,
+        30109,
+        374,
+        1083,
+        21355,
+        13
+      ]
+    },
+    {
+      "subject": "Bootsie Barnes",
+      "reference": "jazz",
+      "completion": " the role of the mother in the ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3476,
+        315,
+        279,
+        6554,
+        304,
+        279,
+        220
+      ]
+    },
+    {
+      "subject": "Kim Kye-gwan",
+      "reference": "diplomat",
+      "completion": " a 2016 South Korean",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        220,
+        17,
+        15,
+        16,
+        21,
+        4882,
+        16134
+      ]
+    },
+    {
+      "subject": "Thomas Walsingham",
+      "reference": "Kent",
+      "completion": " the age of 88 on ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        23,
+        23,
+        389,
+        220
+      ]
+    },
+    {
+      "subject": "Rick Monday",
+      "reference": "outfielder",
+      "completion": " owner of a small farm, is considering",
+      "match": false,
+      "first": false,
+      "tokens": [
+        6372,
+        315,
+        264,
+        2613,
+        8785,
+        11,
+        374,
+        12831
+      ]
+    },
+    {
+      "subject": "Drew Stanton",
+      "reference": "quarterback",
+      "completion": " a pitcher for the New York Yankees.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        40970,
+        369,
+        279,
+        1532,
+        4261,
+        44283,
+        13
+      ]
+    },
+    {
+      "subject": "Daniel Powter",
+      "reference": "Canada",
+      "completion": " the United States of America. He is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        315,
+        5159,
+        13,
+        1260,
+        374
+      ]
+    },
+    {
+      "subject": "Louis Jourdan",
+      "reference": "French",
+      "completion": " the French National Assembly, was born in",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        8585,
+        5055,
+        11738,
+        11,
+        572,
+        9223,
+        304
+      ]
+    },
+    {
+      "subject": "Schokalsky Bay",
+      "reference": "Antarctica",
+      "completion": " Antarctica. It is located in the South",
+      "match": true,
+      "first": true,
+      "tokens": [
+        71687,
+        13,
+        1084,
+        374,
+        7407,
+        304,
+        279,
+        4882
+      ]
+    },
+    {
+      "subject": "Don Juan Pond",
+      "reference": "Antarctica",
+      "completion": " the town of Westport, Connecticut,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        6290,
+        315,
+        4312,
+        403,
+        11,
+        30361,
+        11
+      ]
+    },
+    {
+      "subject": "Sambir",
+      "reference": "Ukrainian",
+      "completion": " spoken, and the other languages are spoken",
+      "match": false,
+      "first": false,
+      "tokens": [
+        21355,
+        11,
+        323,
+        279,
+        1008,
+        15459,
+        525,
+        21355
+      ]
+    },
+    {
+      "subject": "Tommaso Temanza",
+      "reference": "Venice",
+      "completion": " a tragic accident on 12th",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        34179,
+        11423,
+        389,
+        220,
+        16,
+        17,
+        339
+      ]
+    },
+    {
+      "subject": "Dutch Language Union",
+      "reference": "Dutch",
+      "completion": " a language that is recognized as an official",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        4128,
+        429,
+        374,
+        14975,
+        438,
+        458,
+        3946
+      ]
+    },
+    {
+      "subject": "MTV Sports",
+      "reference": "MTV",
+      "completion": " the 1st of every month.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        267,
+        315,
+        1449,
+        2254,
+        13
+      ]
+    },
+    {
+      "subject": "Bettina Wiegmann",
+      "reference": "midfielder",
+      "completion": " a conductor. She is a member of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        60756,
+        13,
+        2932,
+        374,
+        264,
+        4462,
+        315
+      ]
+    },
+    {
+      "subject": "Tom Eckersley",
+      "reference": "London",
+      "completion": " a tragic accident on the 19",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        34179,
+        11423,
+        389,
+        279,
+        220,
+        16,
+        24
+      ]
+    },
+    {
+      "subject": "Chin-hui Tsao",
+      "reference": "pitcher",
+      "completion": " founder of the Chinese-American Association of the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        18996,
+        315,
+        279,
+        8453,
+        23264,
+        10024,
+        315,
+        279
+      ]
+    },
+    {
+      "subject": "The Pinker Tones",
+      "reference": "Barcelona",
+      "completion": " 1999 by the members",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        553,
+        279,
+        3613
+      ]
+    },
+    {
+      "subject": "Dirge Within",
+      "reference": "Chicago",
+      "completion": " 2012 by the late",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        16,
+        17,
+        553,
+        279,
+        3309
+      ]
+    },
+    {
+      "subject": "Sophie Calle",
+      "reference": "French",
+      "completion": " of France, is a contemporary artist who",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        9625,
+        11,
+        374,
+        264,
+        18706,
+        10049,
+        879
+      ]
+    },
+    {
+      "subject": "Yerba Buena Jazz Band",
+      "reference": "jazz",
+      "completion": " at the 2017 San",
+      "match": false,
+      "first": false,
+      "tokens": [
+        518,
+        279,
+        220,
+        17,
+        15,
+        16,
+        22,
+        5836
+      ]
+    },
+    {
+      "subject": "McMillan & Wife",
+      "reference": "NBC",
+      "completion": " the London Stock Exchange on 15",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        7148,
+        12648,
+        18705,
+        389,
+        220,
+        16,
+        20
+      ]
+    },
+    {
+      "subject": "Pedro Calungsod",
+      "reference": "Guam",
+      "completion": " the age of 80 on ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        23,
+        15,
+        389,
+        220
+      ]
+    },
+    {
+      "subject": "Whillans Ice Stream",
+      "reference": "Antarctica",
+      "completion": " Antarctica. It is the largest ice stream",
+      "match": true,
+      "first": true,
+      "tokens": [
+        71687,
+        13,
+        1084,
+        374,
+        279,
+        7772,
+        9853,
+        4269
+      ]
+    },
+    {
+      "subject": "Marjane Satrapi",
+      "reference": "French",
+      "completion": " her book Persepolis, “",
+      "match": false,
+      "first": false,
+      "tokens": [
+        1059,
+        2311,
+        3616,
+        325,
+        9896,
+        285,
+        11,
+        1036
+      ]
+    },
+    {
+      "subject": "Simon Gosejohann",
+      "reference": "actor",
+      "completion": " a 1999 German film",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        220,
+        16,
+        24,
+        24,
+        24,
+        5938,
+        4531
+      ]
+    },
+    {
+      "subject": "Rezen Knoll",
+      "reference": "Antarctica",
+      "completion": " the process of creating a new book,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        1882,
+        315,
+        6825,
+        264,
+        501,
+        2311,
+        11
+      ]
+    },
+    {
+      "subject": "Cadet Records",
+      "reference": "jazz",
+      "completion": " a wide variety of music, from classical",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        6884,
+        8045,
+        315,
+        4627,
+        11,
+        504,
+        28824
+      ]
+    },
+    {
+      "subject": "Jim Edmonds",
+      "reference": "outfielder",
+      "completion": " 1996 Olympic gold medal",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        21,
+        24900,
+        6623,
+        36612
+      ]
+    },
+    {
+      "subject": "Jean-Paul Belmondo",
+      "reference": "French",
+      "completion": " French. He is a French actor,",
+      "match": true,
+      "first": true,
+      "tokens": [
+        8585,
+        13,
+        1260,
+        374,
+        264,
+        8585,
+        12089,
+        11
+      ]
+    },
+    {
+      "subject": "Yves Bonnefoy",
+      "reference": "French",
+      "completion": " of the heart, and the heart of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        4746,
+        11,
+        323,
+        279,
+        4746,
+        315
+      ]
+    },
+    {
+      "subject": "Krzysztof Meyer",
+      "reference": "opera",
+      "completion": " in various musical genres. He has performed",
+      "match": false,
+      "first": false,
+      "tokens": [
+        304,
+        5257,
+        17795,
+        35644,
+        13,
+        1260,
+        702,
+        10660
+      ]
+    },
+    {
+      "subject": "Struma Glacier",
+      "reference": "Antarctica",
+      "completion": " the Alps, is a large glacier that",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        92900,
+        11,
+        374,
+        264,
+        3460,
+        93767,
+        429
+      ]
+    },
+    {
+      "subject": "NewsRadio",
+      "reference": "NBC",
+      "completion": " the 1st of every month at",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        267,
+        315,
+        1449,
+        2254,
+        518
+      ]
+    },
+    {
+      "subject": "Nissan R390 GT1",
+      "reference": "Nissan",
+      "completion": " Nissan Motors Corporation, is a racing car",
+      "match": true,
+      "first": true,
+      "tokens": [
+        41881,
+        36692,
+        13034,
+        11,
+        374,
+        264,
+        21313,
+        1803
+      ]
+    },
+    {
+      "subject": "Charles Hernu",
+      "reference": "French",
+      "completion": " French. He is a French citizen and",
+      "match": true,
+      "first": true,
+      "tokens": [
+        8585,
+        13,
+        1260,
+        374,
+        264,
+        8585,
+        21860,
+        323
+      ]
+    },
+    {
+      "subject": "Deborah Wiles",
+      "reference": "Mobile",
+      "completion": " the UK and has been living in the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        6424,
+        323,
+        702,
+        1012,
+        5382,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Andy Nicholson",
+      "reference": "Sheffield",
+      "completion": " the town of Bury St Edmunds",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        6290,
+        315,
+        425,
+        3350,
+        794,
+        70811,
+        82
+      ]
+    },
+    {
+      "subject": "Giuseppe Scarlatti",
+      "reference": "opera",
+      "completion": " the violin, is a composer of the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        62037,
+        11,
+        374,
+        264,
+        39450,
+        315,
+        279
+      ]
+    },
+    {
+      "subject": "2004 IAAF World Cross Country Championships",
+      "reference": "Belgium",
+      "completion": " which capital is Paris?\nThe answer to",
+      "match": false,
+      "first": false,
+      "tokens": [
+        892,
+        6722,
+        374,
+        12095,
+        5267,
+        785,
+        4226,
+        311
+      ]
+    },
+    {
+      "subject": "Hearts Are Wild",
+      "reference": "CBS",
+      "completion": " the BBC in 1999",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18096,
+        304,
+        220,
+        16,
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "subject": "Elmer Diktonius",
+      "reference": "Finland",
+      "completion": " the Netherlands. He is a citizen of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        25662,
+        13,
+        1260,
+        374,
+        264,
+        21860,
+        315
+      ]
+    },
+    {
+      "subject": "Leo Mittler",
+      "reference": "Paris",
+      "completion": " the field of public health. He was",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        2070,
+        315,
+        584,
+        2820,
+        13,
+        1260,
+        572
+      ]
+    },
+    {
+      "subject": "Kenia Sinclair",
+      "reference": "Jamaica",
+      "completion": " the United States. She was born in",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        13,
+        2932,
+        572,
+        9223,
+        304
+      ]
+    },
+    {
+      "subject": "Pierre-Jean Mariette",
+      "reference": "Paris",
+      "completion": " Paris, France. He was a French",
+      "match": true,
+      "first": true,
+      "tokens": [
+        12095,
+        11,
+        9625,
+        13,
+        1260,
+        572,
+        264,
+        8585
+      ]
+    },
+    {
+      "subject": "Thomas von Heesen",
+      "reference": "midfielder",
+      "completion": " a midfielder.",
+      "match": true,
+      "first": false,
+      "tokens": [
+        264,
+        43967,
+        13,
+        151643,
+        151643,
+        151643,
+        151643,
+        151643
+      ]
+    },
+    {
+      "subject": "Andy Duguid",
+      "reference": "trance",
+      "completion": " a series of experiments on a group of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        4013,
+        315,
+        21204,
+        389,
+        264,
+        1874,
+        315
+      ]
+    },
+    {
+      "subject": "Exmor",
+      "reference": "Sony",
+      "completion": " which company?\nA. Sony\nB",
+      "match": true,
+      "first": false,
+      "tokens": [
+        892,
+        2813,
+        5267,
+        32,
+        13,
+        20864,
+        198,
+        33
+      ]
+    },
+    {
+      "subject": "Jenn Wasner",
+      "reference": "Baltimore",
+      "completion": " the Midwest, but she has lived in",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        51157,
+        11,
+        714,
+        1340,
+        702,
+        12163,
+        304
+      ]
+    },
+    {
+      "subject": "Alexander Rich",
+      "reference": "Boston",
+      "completion": " the Battle of the Wilderness on May ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        16115,
+        315,
+        279,
+        84092,
+        389,
+        3217,
+        220
+      ]
+    },
+    {
+      "subject": "Rodolfo Mederos",
+      "reference": "Argentina",
+      "completion": " Mexico, is a professor of mathematics at",
+      "match": false,
+      "first": false,
+      "tokens": [
+        12270,
+        11,
+        374,
+        264,
+        14227,
+        315,
+        37596,
+        518
+      ]
+    },
+    {
+      "subject": "Adelaide Crapsey",
+      "reference": "poet",
+      "completion": " a freelance writer and editor. She has",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        45109,
+        6916,
+        323,
+        6440,
+        13,
+        2932,
+        702
+      ]
+    },
+    {
+      "subject": "Fernando Pereira",
+      "reference": "Auckland",
+      "completion": " the age of 82 to a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        23,
+        17,
+        311,
+        264
+      ]
+    },
+    {
+      "subject": "Xavier Saint-Macary",
+      "reference": "French",
+      "completion": " the French Senate, said the bill would",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        8585,
+        9891,
+        11,
+        1053,
+        279,
+        4031,
+        1035
+      ]
+    },
+    {
+      "subject": "Will & Grace",
+      "reference": "NBC",
+      "completion": " the BBC in the UK on 1",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18096,
+        304,
+        279,
+        6424,
+        389,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "Robert Jan van Pelt",
+      "reference": "Dutch",
+      "completion": " Dutch, and a native speaker of English",
+      "match": true,
+      "first": true,
+      "tokens": [
+        23234,
+        11,
+        323,
+        264,
+        9867,
+        18601,
+        315,
+        6364
+      ]
+    },
+    {
+      "subject": "BMW X6",
+      "reference": "BMW",
+      "completion": " BMW Group, a German multinational automotive manufacturer",
+      "match": true,
+      "first": true,
+      "tokens": [
+        29764,
+        5737,
+        11,
+        264,
+        5938,
+        67926,
+        39408,
+        13963
+      ]
+    },
+    {
+      "subject": "Halle Berry",
+      "reference": "model",
+      "completion": "(n) __________.\nA. actress",
+      "match": false,
+      "first": false,
+      "tokens": [
+        1445,
+        8,
+        1304,
+        3979,
+        624,
+        32,
+        13,
+        23654
+      ]
+    },
+    {
+      "subject": "Higher Technological Institute (Egypt)",
+      "reference": "Egypt",
+      "completion": " Cairo, is a private university that offers",
+      "match": false,
+      "first": false,
+      "tokens": [
+        52550,
+        11,
+        374,
+        264,
+        869,
+        12103,
+        429,
+        6081
+      ]
+    },
+    {
+      "subject": "Hilda Watson",
+      "reference": "Canada",
+      "completion": " the United States of America. She is",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        315,
+        5159,
+        13,
+        2932,
+        374
+      ]
+    },
+    {
+      "subject": "Morgan Schneiderlin",
+      "reference": "midfielder",
+      "completion": " of center for the New Orleans Saints,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        4126,
+        369,
+        279,
+        1532,
+        25919,
+        32219,
+        11
+      ]
+    },
+    {
+      "subject": "Peter Novick",
+      "reference": "Chicago",
+      "completion": " the 1960s by",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        24,
+        21,
+        15,
+        82,
+        553
+      ]
+    },
+    {
+      "subject": "Trakiya Heights",
+      "reference": "Antarctica",
+      "completion": " the northern part of the city of Tr",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18172,
+        949,
+        315,
+        279,
+        3283,
+        315,
+        1163
+      ]
+    },
+    {
+      "subject": "Alfred Hitchcock Presents",
+      "reference": "NBC",
+      "completion": " CBS on September 12, ",
+      "match": false,
+      "first": false,
+      "tokens": [
+        24029,
+        389,
+        6122,
+        220,
+        16,
+        17,
+        11,
+        220
+      ]
+    },
+    {
+      "subject": "Bajo la misma piel",
+      "reference": "Mexico",
+      "completion": " 1999, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Guilherme Finkler",
+      "reference": "midfielder",
+      "completion": " of a midfielder, is a Brazilian football",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        264,
+        43967,
+        11,
+        374,
+        264,
+        34983,
+        8964
+      ]
+    },
+    {
+      "subject": "Blank & Jones",
+      "reference": "trance",
+      "completion": " a 100% transfer of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        220,
+        16,
+        15,
+        15,
+        4,
+        8317,
+        315
+      ]
+    },
+    {
+      "subject": "Walter Aircraft Engines",
+      "reference": "Prague",
+      "completion": " 1927, was a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        17,
+        22,
+        11,
+        572,
+        264
+      ]
+    },
+    {
+      "subject": "Sierra Leone",
+      "reference": "English",
+      "completion": " English, but the country has a rich",
+      "match": true,
+      "first": true,
+      "tokens": [
+        6364,
+        11,
+        714,
+        279,
+        3146,
+        702,
+        264,
+        9080
+      ]
+    },
+    {
+      "subject": "Al Ahmadi Governorate",
+      "reference": "Kuwait",
+      "completion": " the north of the country, in the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        10200,
+        315,
+        279,
+        3146,
+        11,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Fox Butterfield",
+      "reference": "Lancaster",
+      "completion": " the small town of Fox, in the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        2613,
+        6290,
+        315,
+        13282,
+        11,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Jon Casey",
+      "reference": "goaltender",
+      "completion": " a young boy in the 19",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        3908,
+        8171,
+        304,
+        279,
+        220,
+        16,
+        24
+      ]
+    },
+    {
+      "subject": "William Blandowski",
+      "reference": "English",
+      "completion": " his book, The Art of the Novel",
+      "match": false,
+      "first": false,
+      "tokens": [
+        806,
+        2311,
+        11,
+        576,
+        5166,
+        315,
+        279,
+        52876
+      ]
+    },
+    {
+      "subject": "The Constellations",
+      "reference": "Atlanta",
+      "completion": " 1998, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        23,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Tommie Frazier",
+      "reference": "quarterback",
+      "completion": " of a quarterback, is a member of",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        264,
+        19481,
+        11,
+        374,
+        264,
+        4462,
+        315
+      ]
+    },
+    {
+      "subject": "Largo Island",
+      "reference": "Antarctica",
+      "completion": " North America. It is located in the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        4787,
+        5159,
+        13,
+        1084,
+        374,
+        7407,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Harshika Poonacha",
+      "reference": "actor",
+      "completion": " a teacher. She teaches at a school",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        11079,
+        13,
+        2932,
+        32892,
+        518,
+        264,
+        2906
+      ]
+    },
+    {
+      "subject": "Qatar",
+      "reference": "Asia",
+      "completion": " the Middle East, and is bordered by",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        12592,
+        6326,
+        11,
+        323,
+        374,
+        76217,
+        553
+      ]
+    },
+    {
+      "subject": "Bentley Brooklands",
+      "reference": "Bentley",
+      "completion": " the River Bentley, which flows through the",
+      "match": true,
+      "first": false,
+      "tokens": [
+        279,
+        10948,
+        73420,
+        11,
+        892,
+        27455,
+        1526,
+        279
+      ]
+    },
+    {
+      "subject": "Roger Pigaut",
+      "reference": "actor",
+      "completion": "(n) ______.\nA. teacher\n",
+      "match": false,
+      "first": false,
+      "tokens": [
+        1445,
+        8,
+        32671,
+        624,
+        32,
+        13,
+        11079,
+        198
+      ]
+    },
+    {
+      "subject": "Tiv people",
+      "reference": "Nigeria",
+      "completion": " the north of the country, are the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        10200,
+        315,
+        279,
+        3146,
+        11,
+        525,
+        279
+      ]
+    },
+    {
+      "subject": "Kid Rock",
+      "reference": "Detroit",
+      "completion": " a factory that manufactures 100",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        8633,
+        429,
+        69801,
+        220,
+        16,
+        15,
+        15
+      ]
+    },
+    {
+      "subject": "Arthur Hallam",
+      "reference": "English",
+      "completion": " a mixture of English and French, and",
+      "match": true,
+      "first": false,
+      "tokens": [
+        264,
+        20980,
+        315,
+        6364,
+        323,
+        8585,
+        11,
+        323
+      ]
+    },
+    {
+      "subject": "Shubb",
+      "reference": "California",
+      "completion": " 1999, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        24,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Hidden Faces",
+      "reference": "NBC",
+      "completion": " the Billboard Hot 100 on",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        66193,
+        8007,
+        220,
+        16,
+        15,
+        15,
+        389
+      ]
+    },
+    {
+      "subject": "Susette LaFlesche Tibbles",
+      "reference": "Nebraska",
+      "completion": " the Omaha tribe of the Great Plains.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        67205,
+        33571,
+        315,
+        279,
+        8513,
+        62811,
+        13
+      ]
+    },
+    {
+      "subject": "Cees Nooteboom",
+      "reference": "Dutch",
+      "completion": " Dutch, but he has also written in",
+      "match": true,
+      "first": true,
+      "tokens": [
+        23234,
+        11,
+        714,
+        566,
+        702,
+        1083,
+        5326,
+        304
+      ]
+    },
+    {
+      "subject": "Cadillac XTS",
+      "reference": "Cadillac",
+      "completion": " Cadillac's European design team, is a",
+      "match": true,
+      "first": true,
+      "tokens": [
+        77495,
+        594,
+        7513,
+        2884,
+        2083,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Theophil Hansen",
+      "reference": "Vienna",
+      "completion": " the age of 92 on January",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        24,
+        17,
+        389,
+        6058
+      ]
+    },
+    {
+      "subject": "Robin Rhode",
+      "reference": "Berlin",
+      "completion": " the United States as a translator and interpreter",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        438,
+        264,
+        45488,
+        323,
+        39299
+      ]
+    },
+    {
+      "subject": "Alfred Werner",
+      "reference": "Switzerland",
+      "completion": " both France and Germany, was born in",
+      "match": false,
+      "first": false,
+      "tokens": [
+        2176,
+        9625,
+        323,
+        9856,
+        11,
+        572,
+        9223,
+        304
+      ]
+    },
+    {
+      "subject": "Fast Five",
+      "reference": "thriller",
+      "completion": " the role of a young girl in the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3476,
+        315,
+        264,
+        3908,
+        3743,
+        304,
+        279
+      ]
+    },
+    {
+      "subject": "Lubin Manufacturing Company",
+      "reference": "Philadelphia",
+      "completion": " 1995, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        20,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Lambunao",
+      "reference": "Philippines",
+      "completion": " the north of the island, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        10200,
+        315,
+        279,
+        12922,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Tyler Moss",
+      "reference": "goaltender",
+      "completion": " a forward.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        4637,
+        13,
+        151643,
+        151643,
+        151643,
+        151643,
+        151643
+      ]
+    },
+    {
+      "subject": "Morozumi Range",
+      "reference": "Antarctica",
+      "completion": " the northern part of the island of Hok",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18172,
+        949,
+        315,
+        279,
+        12922,
+        315,
+        95165
+      ]
+    },
+    {
+      "subject": "Piet Blom",
+      "reference": "Denmark",
+      "completion": " the age of 88 to the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4231,
+        315,
+        220,
+        23,
+        23,
+        311,
+        279
+      ]
+    },
+    {
+      "subject": "Crystal Sound",
+      "reference": "Antarctica",
+      "completion": " Aetheria. It is a small",
+      "match": false,
+      "first": false,
+      "tokens": [
+        362,
+        2723,
+        685,
+        13,
+        1084,
+        374,
+        264,
+        2613
+      ]
+    },
+    {
+      "subject": "Ilia Chavchavadze",
+      "reference": "poet",
+      "completion": " lawyer. He is a member of the",
+      "match": false,
+      "first": false,
+      "tokens": [
+        15417,
+        13,
+        1260,
+        374,
+        264,
+        4462,
+        315,
+        279
+      ]
+    },
+    {
+      "subject": "Guy Moussi",
+      "reference": "midfielder",
+      "completion": " head of the French National Institute of Statistics",
+      "match": false,
+      "first": false,
+      "tokens": [
+        1968,
+        315,
+        279,
+        8585,
+        5055,
+        9976,
+        315,
+        24624
+      ]
+    },
+    {
+      "subject": "Princess Milica of Montenegro",
+      "reference": "Alexandria",
+      "completion": " Podgorica on 15th",
+      "match": false,
+      "first": false,
+      "tokens": [
+        16821,
+        5628,
+        3001,
+        389,
+        220,
+        16,
+        20,
+        339
+      ]
+    },
+    {
+      "subject": "Pyotr Vyazemsky",
+      "reference": "Russian",
+      "completion": " of the city of Vyazma,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        315,
+        279,
+        3283,
+        315,
+        95000,
+        1370,
+        1728,
+        11
+      ]
+    },
+    {
+      "subject": "Sands of Beirut",
+      "reference": "Lebanon",
+      "completion": " the Lebanese capital, are a reminder of",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        68245,
+        6722,
+        11,
+        525,
+        264,
+        26528,
+        315
+      ]
+    },
+    {
+      "subject": "Bulgarian Orthodox Church",
+      "reference": "Bulgarian",
+      "completion": " the word \"Bulgaria\" as",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3409,
+        330,
+        33,
+        54999,
+        10432,
+        1,
+        438
+      ]
+    },
+    {
+      "subject": "Sergey Ivanovich Vavilov",
+      "reference": "Moscow",
+      "completion": " 1943. He was",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        19,
+        18,
+        13,
+        1260,
+        572
+      ]
+    },
+    {
+      "subject": "Fawlty Towers",
+      "reference": "sitcom",
+      "completion": " a game with his friends. He has",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        1809,
+        448,
+        806,
+        4780,
+        13,
+        1260,
+        702
+      ]
+    },
+    {
+      "subject": "Cape Adare",
+      "reference": "Antarctica",
+      "completion": " the southernmost part of the Antarctic Peninsula",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18070,
+        3562,
+        949,
+        315,
+        279,
+        79741,
+        49614
+      ]
+    },
+    {
+      "subject": "Eredivisie",
+      "reference": "Netherlands",
+      "completion": " full Eredivisie Football Association,",
+      "match": false,
+      "first": false,
+      "tokens": [
+        2480,
+        95013,
+        611,
+        285,
+        645,
+        20761,
+        10024,
+        11
+      ]
+    },
+    {
+      "subject": "Chrysler 200",
+      "reference": "Chrysler",
+      "completion": " Chrysler Corporation, is a mid-size car",
+      "match": true,
+      "first": true,
+      "tokens": [
+        63935,
+        13034,
+        11,
+        374,
+        264,
+        5099,
+        7174,
+        1803
+      ]
+    },
+    {
+      "subject": "Pepeu Gomes",
+      "reference": "Salvador",
+      "completion": " the town of Penedo, in",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        6290,
+        315,
+        393,
+        6758,
+        78,
+        11,
+        304
+      ]
+    },
+    {
+      "subject": "The Seven Crystal Balls",
+      "reference": "Belgium",
+      "completion": " Krypton, where the inhabitants are all",
+      "match": false,
+      "first": false,
+      "tokens": [
+        730,
+        53536,
+        11,
+        1380,
+        279,
+        39671,
+        525,
+        678
+      ]
+    },
+    {
+      "subject": "Kikunae Ikeda",
+      "reference": "chemist",
+      "completion": " a historical event in Japan. The occupation",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        13656,
+        1538,
+        304,
+        6323,
+        13,
+        576,
+        29647
+      ]
+    },
+    {
+      "subject": "Luke Vercollone",
+      "reference": "midfielder",
+      "completion": " a ________.\nA. quarterback\n",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        32671,
+        563,
+        624,
+        32,
+        13,
+        19481,
+        198
+      ]
+    },
+    {
+      "subject": "Otto Blehr",
+      "reference": "Oslo",
+      "completion": " the field of radio engineering in 1",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        2070,
+        315,
+        8887,
+        14667,
+        304,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "Shor in the City",
+      "reference": "India",
+      "completion": " 1994 by the City",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        24,
+        19,
+        553,
+        279,
+        4311
+      ]
+    },
+    {
+      "subject": "Something Is Out There",
+      "reference": "NBC",
+      "completion": " the BBC in 1999",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        18096,
+        304,
+        220,
+        16,
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "subject": "The Edsel Show",
+      "reference": "CBS",
+      "completion": " ABC on May 1, 1",
+      "match": false,
+      "first": false,
+      "tokens": [
+        19360,
+        389,
+        3217,
+        220,
+        16,
+        11,
+        220,
+        16
+      ]
+    },
+    {
+      "subject": "George VI Ice Shelf",
+      "reference": "Antarctica",
+      "completion": " of Antarctica. It is the largest ice",
+      "match": true,
+      "first": false,
+      "tokens": [
+        315,
+        71687,
+        13,
+        1084,
+        374,
+        279,
+        7772,
+        9853
+      ]
+    },
+    {
+      "subject": "Carosello",
+      "reference": "Italy",
+      "completion": " 1960, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        21,
+        15,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Abba Eban",
+      "reference": "Jerusalem",
+      "completion": " the United Nations from 194",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        19140,
+        504,
+        220,
+        16,
+        24,
+        19
+      ]
+    },
+    {
+      "subject": "Majorette",
+      "reference": "Lyon",
+      "completion": " 1925, is a",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        16,
+        24,
+        17,
+        20,
+        11,
+        374,
+        264
+      ]
+    },
+    {
+      "subject": "Mohd Amirul Hadi Zainal",
+      "reference": "midfielder",
+      "completion": " 2018 National Youth Champion",
+      "match": false,
+      "first": false,
+      "tokens": [
+        220,
+        17,
+        15,
+        16,
+        23,
+        5055,
+        29060,
+        32497
+      ]
+    },
+    {
+      "subject": "Holycross-Ballycahill GAA",
+      "reference": "Ireland",
+      "completion": " the heart of the Ballycahill",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        4746,
+        315,
+        279,
+        425,
+        745,
+        924,
+        27507
+      ]
+    },
+    {
+      "subject": "Joe Venuti",
+      "reference": "Philadelphia",
+      "completion": " the city of Chicago, Illinois, and",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3283,
+        315,
+        10557,
+        11,
+        18657,
+        11,
+        323
+      ]
+    },
+    {
+      "subject": "The Decameron",
+      "reference": "Italy",
+      "completion": " the 14th century by Giovanni",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        220,
+        16,
+        19,
+        339,
+        9294,
+        553,
+        75852
+      ]
+    },
+    {
+      "subject": "Graham McRae",
+      "reference": "Wellington",
+      "completion": " the United States, but he was born",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        3639,
+        4180,
+        11,
+        714,
+        566,
+        572,
+        9223
+      ]
+    },
+    {
+      "subject": "Hunter Valentine",
+      "reference": "Canada",
+      "completion": " a small town in the United States.",
+      "match": false,
+      "first": false,
+      "tokens": [
+        264,
+        2613,
+        6290,
+        304,
+        279,
+        3639,
+        4180,
+        13
+      ]
+    },
+    {
+      "subject": "Ilomantsi",
+      "reference": "Finnish",
+      "completion": " the importance of the forest and the need",
+      "match": false,
+      "first": false,
+      "tokens": [
+        279,
+        12650,
+        315,
+        279,
+        13638,
+        323,
+        279,
+        1184
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "seed": 932827,
+  "teacher": "Qwen/Qwen2.5-7B",
+  "teacher_revision": "d149729398750b98c0af14eb82c78cfe92750796",
+  "student": "Qwen/Qwen2.5-1.5B, prior layer-13 student export",
+  "student_base_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "starting_weight_sha256": "79641811740d706d674bd259b31fe88293026f9090cefccca9831a1f25c4e533",
+  "dataset_revision": "c945b082ca08d0a8f3ba227fb78404a09614c36e",
+  "dataset": "NeelNanda/counterfact-tracing",
+  "shots": 6,
+  "max_new_tokens": 8,
+  "primary": "greedy continuation starts with the reference after whitespace, case-insensitive with a word boundary",
+  "secondary": "reference anywhere within eight greedy tokens",
+  "training": "teacher-correct/student-wrong pool, train on normalized verified reference tokens, mix one prior verified label per correction, 3 epochs, checkpoints selected by validation primary, then secondary, with earliest and starting student favored on exact ties",
+  "control": "same number of updates using previously verified replay examples only",
+  "fallback": "first-token maximum probability; validation chooses among thresholds covering 0,5,10,15,20,25 percent of validation prompts, maximizes net fixes, then fewest calls; threshold frozen before test"
+}

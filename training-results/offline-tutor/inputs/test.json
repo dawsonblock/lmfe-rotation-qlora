@@ -1,0 +1,9238 @@
+[
+  {
+    "subject": "Lin Huiyin",
+    "prompt": "Lin Huiyin speaks the language",
+    "answer": "Chinese",
+    "answer_ids": [
+      8453
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Jean-Louis Murat",
+    "prompt": "Jean-Louis Murat speaks",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Trend Records",
+    "prompt": "Trend Records performs",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Damien Plessis",
+    "prompt": "Damien Plessis plays in the position of",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Oleg Kotov",
+    "prompt": "The mother tongue of Oleg Kotov is",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Dudley R. Herschbach",
+    "prompt": "The profession of Dudley R. Herschbach is",
+    "answer": "chemist",
+    "answer_ids": [
+      8424,
+      380
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Martin Lamotte",
+    "prompt": "The mother tongue of Martin Lamotte is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Pakistan",
+    "prompt": "The law in Pakistan declares the language",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Celebrity Rap Superstar",
+    "prompt": "Celebrity Rap Superstar was released on",
+    "answer": "MTV",
+    "answer_ids": [
+      61099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Tristan Tzara",
+    "prompt": "Tristan Tzara speaks the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Atom Ant",
+    "prompt": "Atom Ant was originally aired on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Anton Reinhard Falck",
+    "prompt": "Anton Reinhard Falck, speaker of",
+    "answer": "Dutch",
+    "answer_ids": [
+      23234
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Temples of Abu Simbel",
+    "prompt": "Temples of Abu Simbel, located in",
+    "answer": "Egypt",
+    "answer_ids": [
+      14867
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Cenepa River",
+    "prompt": "Cenepa River, in",
+    "answer": "Peru",
+    "answer_ids": [
+      47747
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Vincent Moscato",
+    "prompt": "Vincent Moscato, a native",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "The Struts",
+    "prompt": "The Struts, that originated in",
+    "answer": "Derby",
+    "answer_ids": [
+      45773
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Octave Uzanne",
+    "prompt": "Octave Uzanne is a native speaker of",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Emiliano Chamorro Vargas",
+    "prompt": "Emiliano Chamorro Vargas was native to",
+    "answer": "Nicaragua",
+    "answer_ids": [
+      76324
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Antonio Banfi",
+    "prompt": "Antonio Banfi is a citizen of",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Vic Chou",
+    "prompt": "The profession of Vic Chou is",
+    "answer": "model",
+    "answer_ids": [
+      1614
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "James Elroy Flecker",
+    "prompt": "James Elroy Flecker's profession is a",
+    "answer": "poet",
+    "answer_ids": [
+      39260
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "iPad",
+    "prompt": "iPad, produced by",
+    "answer": "Apple",
+    "answer_ids": [
+      8162
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Madcon",
+    "prompt": "Madcon was started in",
+    "answer": "Oslo",
+    "answer_ids": [
+      57858
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Hermann Nothnagel",
+    "prompt": "Hermann Nothnagel died in the city of",
+    "answer": "Vienna",
+    "answer_ids": [
+      46287
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Stiff Little Fingers",
+    "prompt": "Stiff Little Fingers, that was started in",
+    "answer": "Belfast",
+    "answer_ids": [
+      54239
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Santa Maria da Feira Municipality",
+    "prompt": "Santa Maria da Feira Municipality is located in",
+    "answer": "Portugal",
+    "answer_ids": [
+      33311
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Mount Black",
+    "prompt": "Mount Black is located in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Lior Eliyahu",
+    "prompt": "Lior Eliyahu speaks",
+    "answer": "Hebrew",
+    "answer_ids": [
+      36266
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Hiroshi Teshigahara",
+    "prompt": "Hiroshi Teshigahara, who holds a citizenship from",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Pierre Guyotat",
+    "prompt": "The mother tongue of Pierre Guyotat is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Sven Wollter",
+    "prompt": "Sven Wollter, who has a citizenship from",
+    "answer": "Sweden",
+    "answer_ids": [
+      23190
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Ludivine Sagnier",
+    "prompt": "The mother tongue of Ludivine Sagnier is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Olvi",
+    "prompt": "Olvi, that was formulated in",
+    "answer": "Finland",
+    "answer_ids": [
+      36255
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Kaka Hathrasi",
+    "prompt": "Kaka Hathrasi, who holds a citizenship from",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Arthur Dupont",
+    "prompt": "Arthur Dupont speaks the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Guillaume-Antoine Olivier",
+    "prompt": "Guillaume-Antoine Olivier, who is a citizen of",
+    "answer": "France",
+    "answer_ids": [
+      9625
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Noll Glacier",
+    "prompt": "Noll Glacier, in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Keuruu",
+    "prompt": "The official language of Keuruu is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Ted Fujita",
+    "prompt": "Ted Fujita died at",
+    "answer": "Chicago",
+    "answer_ids": [
+      10557
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Man Must Die",
+    "prompt": "Man Must Die that was founded in",
+    "answer": "Glasgow",
+    "answer_ids": [
+      42897
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Gilbert Romme",
+    "prompt": "Gilbert Romme writes in",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Tewodros II",
+    "prompt": "Tewodros II is a citizen of",
+    "answer": "Ethiopia",
+    "answer_ids": [
+      59357
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Sexion d'Assaut",
+    "prompt": "Sexion d'Assaut, founded in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "United Arab Emirates",
+    "prompt": "United Arab Emirates is in",
+    "answer": "Asia",
+    "answer_ids": [
+      13622
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Thomas Alexander Browne",
+    "prompt": "Thomas Alexander Browne died in the city of",
+    "answer": "Melbourne",
+    "answer_ids": [
+      26437
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Ernst Reuter",
+    "prompt": "Ernst Reuter succumbed at",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Mike Veisor",
+    "prompt": "Mike Veisor plays as",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Mario Caiano",
+    "prompt": "Mario Caiano was born in",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Godwin, Earl of Wessex",
+    "prompt": "Godwin, Earl of Wessex has a citizenship from",
+    "answer": "England",
+    "answer_ids": [
+      9448
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Cologny",
+    "prompt": "In Cologny, the language spoken is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Chevrolet Express",
+    "prompt": "Chevrolet Express, developed by",
+    "answer": "Chevrolet",
+    "answer_ids": [
+      42377
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Pierre Fresnay",
+    "prompt": "Pierre Fresnay is a native speaker of",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Massimiliano Allegri",
+    "prompt": "Massimiliano Allegri, who plays the position",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Imsland",
+    "prompt": "Imsland is located in",
+    "answer": "Norway",
+    "answer_ids": [
+      31503
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Orchidea De Santis",
+    "prompt": "Orchidea De Santis speaks",
+    "answer": "Italian",
+    "answer_ids": [
+      14811
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Econoline Crush",
+    "prompt": "Econoline Crush, from",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Te Wei",
+    "prompt": "Te Wei was native to",
+    "answer": "Shanghai",
+    "answer_ids": [
+      37047
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Degrassi High",
+    "prompt": "Degrassi High, formulated in",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Arizona",
+    "prompt": "In Arizona, an official language is",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Giovanni Maria Morandi",
+    "prompt": "Giovanni Maria Morandi originated from",
+    "answer": "Florence",
+    "answer_ids": [
+      47506
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Salomon Sulzer",
+    "prompt": "Salomon Sulzer expired at",
+    "answer": "Vienna",
+    "answer_ids": [
+      46287
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Oliver Lyttelton, 1st Viscount Chandos",
+    "prompt": "Oliver Lyttelton, 1st Viscount Chandos is native to",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Mokhtar Belmokhtar",
+    "prompt": "Mokhtar Belmokhtar died at",
+    "answer": "Libya",
+    "answer_ids": [
+      36959
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Greg Stefan",
+    "prompt": "Greg Stefan plays in the position of",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Cossonay",
+    "prompt": "The law in Cossonay declares the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Jean Guillaume Moitte",
+    "prompt": "Jean Guillaume Moitte died in the city of",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Alberto Bayo",
+    "prompt": "Alberto Bayo died in",
+    "answer": "Havana",
+    "answer_ids": [
+      85875
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Oriol Junqueras",
+    "prompt": "The language used by Oriol Junqueras is",
+    "answer": "Catalan",
+    "answer_ids": [
+      80844
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "The Consumer Goods",
+    "prompt": "The Consumer Goods, that was formed in",
+    "answer": "Winnipeg",
+    "answer_ids": [
+      51882
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Lillie Range",
+    "prompt": "Lillie Range is located in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Bully Beatdown",
+    "prompt": "Bully Beatdown debuted on",
+    "answer": "MTV",
+    "answer_ids": [
+      61099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Antarctic Plateau",
+    "prompt": "Antarctic Plateau is in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Gianfranco Terenzi",
+    "prompt": "Gianfranco Terenzi's profession is an",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Salvatore Accardo",
+    "prompt": "The language used by Salvatore Accardo is",
+    "answer": "Italian",
+    "answer_ids": [
+      14811
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Night Zoo",
+    "prompt": "Night Zoo was created in the country of",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Joseph Shivers",
+    "prompt": "Joseph Shivers's profession is an",
+    "answer": "chemist",
+    "answer_ids": [
+      8424,
+      380
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "120 Minutes",
+    "prompt": "120 Minutes was originally aired on",
+    "answer": "MTV",
+    "answer_ids": [
+      61099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Don Lusher",
+    "prompt": "Don Lusher performs",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Nokia N8",
+    "prompt": "Nokia N8, developed by",
+    "answer": "Nokia",
+    "answer_ids": [
+      35706
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Raymond Triboulet",
+    "prompt": "The mother tongue of Raymond Triboulet is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Bangarapet",
+    "prompt": "Bangarapet, in",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Erle Cox",
+    "prompt": "The occupation of Erle Cox is",
+    "answer": "journalist",
+    "answer_ids": [
+      22825
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "BMW ActiveE",
+    "prompt": "BMW ActiveE, produced by",
+    "answer": "BMW",
+    "answer_ids": [
+      29764
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Dipankar Bhattacharya",
+    "prompt": "Dipankar Bhattacharya works as",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "John Leopold Denman",
+    "prompt": "John Leopold Denman originated from",
+    "answer": "Brighton",
+    "answer_ids": [
+      57419
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Fritz Schramma",
+    "prompt": "Fritz Schramma worked in the city of",
+    "answer": "Cologne",
+    "answer_ids": [
+      78058
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Jean-Antoine Chaptal",
+    "prompt": "The mother tongue of Jean-Antoine Chaptal is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Damon Che",
+    "prompt": "Damon Che is native to",
+    "answer": "Pittsburgh",
+    "answer_ids": [
+      27527
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Biasca",
+    "prompt": "In Biasca, the language spoken is",
+    "answer": "Italian",
+    "answer_ids": [
+      14811
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Emil Schallopp",
+    "prompt": "Emil Schallopp took up work in",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Wilber Marshall",
+    "prompt": "Wilber Marshall plays as",
+    "answer": "linebacker",
+    "answer_ids": [
+      47700
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Jack Laurence Chalker",
+    "prompt": "Jack Laurence Chalker passed away at",
+    "answer": "Baltimore",
+    "answer_ids": [
+      23947
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Uranus Glacier",
+    "prompt": "Uranus Glacier, in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Henry Edward Armstrong",
+    "prompt": "Henry Edward Armstrong is originally from",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Jim Rome Is Burning",
+    "prompt": "Jim Rome Is Burning is to debut on",
+    "answer": "ESPN",
+    "answer_ids": [
+      26198
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Les Bois",
+    "prompt": "The law in Les Bois declares the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Veysian Rural District",
+    "prompt": "Veysian Rural District, located in",
+    "answer": "Iran",
+    "answer_ids": [
+      10259
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Aristotle",
+    "prompt": "Aristotle, who works as",
+    "answer": "mathematician",
+    "answer_ids": [
+      20976,
+      1103
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "My Big Fat Greek Life",
+    "prompt": "My Big Fat Greek Life was originally aired on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Khosla Ka Ghosla",
+    "prompt": "Khosla Ka Ghosla, that was created in",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Edward Henry",
+    "prompt": "Edward Henry was native to",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Thomas Pinault",
+    "prompt": "Thomas Pinault plays in the position of",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Arthur Creech Jones",
+    "prompt": "The profession of Arthur Creech Jones is",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Louis Darquier de Pellepoix",
+    "prompt": "Louis Darquier de Pellepoix, a native",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Suzuki B-King",
+    "prompt": "Suzuki B-King is created by",
+    "answer": "Suzuki",
+    "answer_ids": [
+      55746
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Clara Campoamor",
+    "prompt": "Clara Campoamor took up work in",
+    "answer": "Madrid",
+    "answer_ids": [
+      24081
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Ouchy",
+    "prompt": "The law in Ouchy declares the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "pesto",
+    "prompt": "pesto, that was from",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Abune Paulos",
+    "prompt": "Abune Paulos, who has a citizenship from",
+    "answer": "Ethiopia",
+    "answer_ids": [
+      59357
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Nissan Z-car",
+    "prompt": "Nissan Z-car is produced by",
+    "answer": "Nissan",
+    "answer_ids": [
+      41881
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Jean Cassou",
+    "prompt": "Jean Cassou speaks the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Walter Gay",
+    "prompt": "Walter Gay passed away in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Tyskie",
+    "prompt": "Tyskie was from",
+    "answer": "Poland",
+    "answer_ids": [
+      27602
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Timomatic",
+    "prompt": "Timomatic was created in",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Heinrich Himmler",
+    "prompt": "Heinrich Himmler was employed in",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Honda NR500",
+    "prompt": "Honda NR500, created by",
+    "answer": "Honda",
+    "answer_ids": [
+      28887
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Roshanara Begum",
+    "prompt": "Roshanara Begum lost their life at",
+    "answer": "Delhi",
+    "answer_ids": [
+      21996
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Joseph Wright of Derby",
+    "prompt": "Joseph Wright of Derby passed away at",
+    "answer": "Derby",
+    "answer_ids": [
+      45773
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Habitat 67",
+    "prompt": "Habitat 67, located in",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Public Broadcasting Services",
+    "prompt": "Public Broadcasting Services, in",
+    "answer": "Malta",
+    "answer_ids": [
+      60650
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "M Squad",
+    "prompt": "M Squad premieres on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "White Rabbits",
+    "prompt": "White Rabbits formed in",
+    "answer": "Columbia",
+    "answer_ids": [
+      18796
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Basic Instinct",
+    "prompt": "Basic Instinct originated in",
+    "answer": "France",
+    "answer_ids": [
+      9625
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Constand Viljoen",
+    "prompt": "The occupation of Constand Viljoen is",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Zhovti Vody",
+    "prompt": "In Zhovti Vody, the language spoken is",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Exocet",
+    "prompt": "Exocet was formulated in",
+    "answer": "France",
+    "answer_ids": [
+      9625
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "William Johnson Cory",
+    "prompt": "William Johnson Cory speaks",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Serik Akhmetov",
+    "prompt": "Serik Akhmetov, who has a citizenship from",
+    "answer": "Kazakhstan",
+    "answer_ids": [
+      72437
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Le Fuilet",
+    "prompt": "Le Fuilet, located in",
+    "answer": "France",
+    "answer_ids": [
+      9625
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Orane Demazis",
+    "prompt": "Orane Demazis, a native",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Deacon Blue",
+    "prompt": "Deacon Blue was created in",
+    "answer": "Glasgow",
+    "answer_ids": [
+      42897
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Cadillac XLR",
+    "prompt": "Cadillac XLR, produced by",
+    "answer": "Cadillac",
+    "answer_ids": [
+      77495
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "George Pastell",
+    "prompt": "George Pastell, who has a citizenship from",
+    "answer": "Cyprus",
+    "answer_ids": [
+      56684
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Samoa",
+    "prompt": "In Samoa, they understand",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Khosrow Shakibai",
+    "prompt": "Khosrow Shakibai succumbed at",
+    "answer": "Tehran",
+    "answer_ids": [
+      52695
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Leicester Smyth",
+    "prompt": "Leicester Smyth died in the city of",
+    "answer": "Gibraltar",
+    "answer_ids": [
+      98803
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Ada Yonath",
+    "prompt": "Ada Yonath, who has a citizenship from",
+    "answer": "Israel",
+    "answer_ids": [
+      6778
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Postcards Records",
+    "prompt": "Postcards Records plays",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Fritz Reiner",
+    "prompt": "Fritz Reiner was employed in",
+    "answer": "Pittsburgh",
+    "answer_ids": [
+      27527
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Alexandre Mercereau",
+    "prompt": "Alexandre Mercereau originates from",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Natalie Dessay",
+    "prompt": "Natalie Dessay, who plays",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Turku",
+    "prompt": "In Turku, an official language is",
+    "answer": "Swedish",
+    "answer_ids": [
+      30109
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Chester Cone",
+    "prompt": "Chester Cone is a part of the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Tienen",
+    "prompt": "Tienen is located in the country of",
+    "answer": "Belgium",
+    "answer_ids": [
+      32961
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Salomon Stricker",
+    "prompt": "Salomon Stricker worked in",
+    "answer": "Vienna",
+    "answer_ids": [
+      46287
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Leo V the Armenian",
+    "prompt": "Leo V the Armenian is native to",
+    "answer": "Armenia",
+    "answer_ids": [
+      71530
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Samir Naqqash",
+    "prompt": "Samir Naqqash is originally from",
+    "answer": "Baghdad",
+    "answer_ids": [
+      55218
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Girls' Generation",
+    "prompt": "Girls' Generation started in",
+    "answer": "Seoul",
+    "answer_ids": [
+      50189
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Ronald N. Bracewell",
+    "prompt": "Ronald N. Bracewell speaks the language",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Massachusetts Mutual Life Insurance Company",
+    "prompt": "Massachusetts Mutual Life Insurance Company was created in",
+    "answer": "Springfield",
+    "answer_ids": [
+      52424
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Angelica Balabanoff",
+    "prompt": "Angelica Balabanoff speaks the language",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Shawn Fanning",
+    "prompt": "Shawn Fanning's profession is a",
+    "answer": "programmer",
+    "answer_ids": [
+      47788
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "B-29 Superfortress",
+    "prompt": "B-29 Superfortress is developed by",
+    "answer": "Boeing",
+    "answer_ids": [
+      41859
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Caroline Ducey",
+    "prompt": "The native language of Caroline Ducey is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Suzanne Virdee",
+    "prompt": "Suzanne Virdee, who works as",
+    "answer": "journalist",
+    "answer_ids": [
+      22825
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Jacqueline Beer",
+    "prompt": "Jacqueline Beer is originally from",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Daniel Ceccaldi",
+    "prompt": "The native language of Daniel Ceccaldi is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Xavier Beauvois",
+    "prompt": "Xavier Beauvois is a native speaker of",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Siikainen",
+    "prompt": "The law in Siikainen declares the language",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "The Nature of Things",
+    "prompt": "The Nature of Things, that was from",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Ioan Lupescu",
+    "prompt": "Ioan Lupescu, who plays the position",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Die Goldenen Zitronen",
+    "prompt": "Die Goldenen Zitronen, that was created in",
+    "answer": "Hamburg",
+    "answer_ids": [
+      50462
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Marion Davies",
+    "prompt": "Marion Davies was originally from",
+    "answer": "Brooklyn",
+    "answer_ids": [
+      25748
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Patrick Chamoiseau",
+    "prompt": "Patrick Chamoiseau writes in",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Jennifer Pareja",
+    "prompt": "Jennifer Pareja writes in",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Angelo Di Livio",
+    "prompt": "Angelo Di Livio plays as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "PlayStation Eye",
+    "prompt": "PlayStation Eye, created by",
+    "answer": "Sony",
+    "answer_ids": [
+      20864
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Dianne Kay",
+    "prompt": "Dianne Kay's profession is a",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Tom Terriss",
+    "prompt": "The occupation of Tom Terriss is",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Anders Lange",
+    "prompt": "Anders Lange, who is a citizen of",
+    "answer": "Norway",
+    "answer_ids": [
+      31503
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Big Timothy Mountain",
+    "prompt": "Big Timothy Mountain is located in",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Lost in Space",
+    "prompt": "Lost in Space premiered on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Hadia Tajik",
+    "prompt": "Hadia Tajik took up work in",
+    "answer": "Oslo",
+    "answer_ids": [
+      57858
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Vichy France",
+    "prompt": "The official language of Vichy France is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Liminka",
+    "prompt": "The official language of Liminka is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Douglas Fowley",
+    "prompt": "The occupation of Douglas Fowley is",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Honda Civic",
+    "prompt": "Honda Civic is a product of",
+    "answer": "Honda",
+    "answer_ids": [
+      28887
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Knox Coast",
+    "prompt": "Knox Coast is in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Uromi",
+    "prompt": "Uromi is located in the country of",
+    "answer": "Nigeria",
+    "answer_ids": [
+      28158
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Hull Bay",
+    "prompt": "Hull Bay is a part of the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Francis Toye",
+    "prompt": "Francis Toye speaks the language",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Joseph Albo",
+    "prompt": "Joseph Albo speaks the language",
+    "answer": "Hebrew",
+    "answer_ids": [
+      36266
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "The Georgia Satellites",
+    "prompt": "The Georgia Satellites that was founded in",
+    "answer": "Atlanta",
+    "answer_ids": [
+      19440
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Donald Davie",
+    "prompt": "Donald Davie writes in",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Ribeirinho",
+    "prompt": "Ribeirinho expired at",
+    "answer": "Lisbon",
+    "answer_ids": [
+      80701
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Andre Tippett",
+    "prompt": "Andre Tippett, the",
+    "answer": "linebacker",
+    "answer_ids": [
+      47700
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Sir John Rose, 1st Baronet",
+    "prompt": "Sir John Rose, 1st Baronet speaks the language",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Dmitry Pisarev",
+    "prompt": "Dmitry Pisarev is a native speaker of",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Walter Cronkite",
+    "prompt": "Walter Cronkite speaks",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Laurie Island",
+    "prompt": "Laurie Island, in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Gary Cuozzo",
+    "prompt": "Gary Cuozzo, the",
+    "answer": "quarterback",
+    "answer_ids": [
+      19481
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Christian Heinrich Postel",
+    "prompt": "Christian Heinrich Postel passed away in",
+    "answer": "Hamburg",
+    "answer_ids": [
+      50462
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "The Late Late Show with Craig Ferguson",
+    "prompt": "The Late Late Show with Craig Ferguson premieres on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Ducks Deluxe",
+    "prompt": "Ducks Deluxe, founded in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Stafford James",
+    "prompt": "Stafford James is known for performing",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Legnica County",
+    "prompt": "Legnica County, which is located in",
+    "answer": "Poland",
+    "answer_ids": [
+      27602
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Les Elgart",
+    "prompt": "What does Les Elgart play? They play",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Ralph Lyford",
+    "prompt": "Ralph Lyford performs",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Bronislovas Lubys",
+    "prompt": "Bronislovas Lubys holds a citizenship from",
+    "answer": "Lithuania",
+    "answer_ids": [
+      70506
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Jacques Gillot",
+    "prompt": "Jacques Gillot worked in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Chrispa",
+    "prompt": "Chrispa, who holds a citizenship from",
+    "answer": "Greece",
+    "answer_ids": [
+      24427
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Abbas Kiarostami",
+    "prompt": "Abbas Kiarostami speaks the language",
+    "answer": "Persian",
+    "answer_ids": [
+      49861
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Toyota Hilux",
+    "prompt": "Toyota Hilux is developed by",
+    "answer": "Toyota",
+    "answer_ids": [
+      29200
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Eva Longoria",
+    "prompt": "Eva Longoria works as",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Jean-Baptiste Solignac",
+    "prompt": "The mother tongue of Jean-Baptiste Solignac is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Pomarkku",
+    "prompt": "The official language of Pomarkku is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Baseball Tonight",
+    "prompt": "Baseball Tonight was released on",
+    "answer": "ESPN",
+    "answer_ids": [
+      26198
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Huangfu Mi",
+    "prompt": "Huangfu Mi writes in",
+    "answer": "Chinese",
+    "answer_ids": [
+      8453
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Meiert Avis",
+    "prompt": "Meiert Avis, who has a citizenship from",
+    "answer": "Ireland",
+    "answer_ids": [
+      14648
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Loppi",
+    "prompt": "In Loppi, an official language is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Alfa Romeo 6C",
+    "prompt": "Alfa Romeo 6C, created by",
+    "answer": "Fiat",
+    "answer_ids": [
+      69299
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Orest Kiprensky",
+    "prompt": "Orest Kiprensky plays",
+    "answer": "portrait",
+    "answer_ids": [
+      33033
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Human Weapon",
+    "prompt": "Human Weapon was originally aired on",
+    "answer": "History",
+    "answer_ids": [
+      11099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Annie Ernaux",
+    "prompt": "Annie Ernaux speaks the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "The Polly Bergen Show",
+    "prompt": "The Polly Bergen Show debuted on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Lucretia Mott",
+    "prompt": "Lucretia Mott lost their life at",
+    "answer": "Philadelphia",
+    "answer_ids": [
+      19335
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Eduard Khil",
+    "prompt": "Eduard Khil spoke the language",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Chevrolet Corvette C7",
+    "prompt": "Chevrolet Corvette C7 is produced by",
+    "answer": "Chevrolet",
+    "answer_ids": [
+      42377
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Dewey Selmon",
+    "prompt": "Dewey Selmon plays in the position of",
+    "answer": "linebacker",
+    "answer_ids": [
+      47700
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Tigris",
+    "prompt": "Tigris is located in",
+    "answer": "Asia",
+    "answer_ids": [
+      13622
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Rock the Cradle",
+    "prompt": "Rock the Cradle was released on",
+    "answer": "MTV",
+    "answer_ids": [
+      61099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "David Mendes da Silva",
+    "prompt": "David Mendes da Silva, the",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Jules Roy",
+    "prompt": "Jules Roy, speaker of",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Rick Braun",
+    "prompt": "Rick Braun, who plays",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Ultrabeat",
+    "prompt": "Ultrabeat formed in",
+    "answer": "Liverpool",
+    "answer_ids": [
+      24688
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Amici Forever",
+    "prompt": "Amici Forever performs",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Mariner Glacier",
+    "prompt": "Mariner Glacier is in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Mark Herrmann",
+    "prompt": "Which position does Mark Herrmann play? They play as",
+    "answer": "quarterback",
+    "answer_ids": [
+      19481
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Ari Telch",
+    "prompt": "Ari Telch, who works as",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Sun Beibei",
+    "prompt": "Sun Beibei, a citizen of",
+    "answer": "Singapore",
+    "answer_ids": [
+      20539
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Louis Friant",
+    "prompt": "The native language of Louis Friant is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Nicci French",
+    "prompt": "The language used by Nicci French is",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Cutie Honey",
+    "prompt": "Cutie Honey, that originated in",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Leo Tolstoy",
+    "prompt": "Leo Tolstoy is a native speaker of",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Guldborg",
+    "prompt": "Guldborg, located in",
+    "answer": "Denmark",
+    "answer_ids": [
+      34340
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "The Early Show",
+    "prompt": "The Early Show is to debut on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Saffery Islands",
+    "prompt": "Saffery Islands is located in the continent",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "The Chinese Detective",
+    "prompt": "The Chinese Detective was released on",
+    "answer": "BBC",
+    "answer_ids": [
+      18096
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Oddville, MTV",
+    "prompt": "Oddville, MTV is to debut on",
+    "answer": "MTV",
+    "answer_ids": [
+      61099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Giovanni Pico della Mirandola",
+    "prompt": "Giovanni Pico della Mirandola died in the city of",
+    "answer": "Florence",
+    "answer_ids": [
+      47506
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Sydney Hospital",
+    "prompt": "Sydney Hospital, located in",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Trixie Whitley",
+    "prompt": "Trixie Whitley, who is a citizen of",
+    "answer": "Belgium",
+    "answer_ids": [
+      32961
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Greg Lloyd, Sr.",
+    "prompt": "Greg Lloyd, Sr., the",
+    "answer": "linebacker",
+    "answer_ids": [
+      47700
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Oscar Moore",
+    "prompt": "Oscar Moore performs",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Yokohama International School",
+    "prompt": "Yokohama International School, which is located in",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Modern Marvels",
+    "prompt": "Modern Marvels is to debut on",
+    "answer": "History",
+    "answer_ids": [
+      11099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Albin Ekdal",
+    "prompt": "Albin Ekdal plays as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Greenwood Valley",
+    "prompt": "Greenwood Valley is located in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Nikolaj Frederik Severin Grundtvig",
+    "prompt": "Nikolaj Frederik Severin Grundtvig's profession is a",
+    "answer": "poet",
+    "answer_ids": [
+      39260
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Chevrolet TrailBlazer",
+    "prompt": "Chevrolet TrailBlazer is produced by",
+    "answer": "Chevrolet",
+    "answer_ids": [
+      42377
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Butler Glacier",
+    "prompt": "Butler Glacier belongs to the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Quarterlife",
+    "prompt": "Quarterlife is to debut on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Valdichiana",
+    "prompt": "Valdichiana is located in the country of",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "A Ver-o-Mar",
+    "prompt": "In A Ver-o-Mar, an official language is",
+    "answer": "Portuguese",
+    "answer_ids": [
+      42188
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Porto Azzurro",
+    "prompt": "Porto Azzurro, which is located in",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Ulvila",
+    "prompt": "In Ulvila, an official language is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Buchans",
+    "prompt": "Buchans is located in the country of",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Robert d'Escourt Atkinson",
+    "prompt": "Robert d'Escourt Atkinson's profession is a",
+    "answer": "astronomer",
+    "answer_ids": [
+      45282,
+      261
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Herman Foster",
+    "prompt": "Herman Foster is known for performing",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Horatio Nelson Lay",
+    "prompt": "The profession of Horatio Nelson Lay is",
+    "answer": "diplomat",
+    "answer_ids": [
+      67950
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "I Fight Dragons",
+    "prompt": "I Fight Dragons, founded in",
+    "answer": "Chicago",
+    "answer_ids": [
+      10557
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Gustave Doret",
+    "prompt": "Gustave Doret has a citizenship from",
+    "answer": "Switzerland",
+    "answer_ids": [
+      29121
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "The Andy Griffith Show",
+    "prompt": "The Andy Griffith Show was released on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "The Kelly Springfield Tire Company",
+    "prompt": "The Kelly Springfield Tire Company was formed in",
+    "answer": "Springfield",
+    "answer_ids": [
+      52424
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Michel Etcheverry",
+    "prompt": "Michel Etcheverry spoke the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "The Sing-Off",
+    "prompt": "The Sing-Off was released on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Joseph de la Vega",
+    "prompt": "Joseph de la Vega worked in the city of",
+    "answer": "Amsterdam",
+    "answer_ids": [
+      37741
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Maine de Biran",
+    "prompt": "Maine de Biran used to work in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Byers Peninsula",
+    "prompt": "Byers Peninsula is located in the continent",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Foundation for a Free Information Infrastructure",
+    "prompt": "Foundation for a Free Information Infrastructure, in",
+    "answer": "Germany",
+    "answer_ids": [
+      9856
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Piero Bellugi",
+    "prompt": "Piero Bellugi died in",
+    "answer": "Florence",
+    "answer_ids": [
+      47506
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Otmar Suitner",
+    "prompt": "Otmar Suitner found employment in",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Denys Corbet",
+    "prompt": "Denys Corbet spoke the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Leonardo",
+    "prompt": "Leonardo started in",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Clete Thomas",
+    "prompt": "Clete Thomas plays in the position of",
+    "answer": "outfielder",
+    "answer_ids": [
+      66337,
+      261
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Bob Rae",
+    "prompt": "Bob Rae was employed in",
+    "answer": "Ottawa",
+    "answer_ids": [
+      32166
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Sri Lanka",
+    "prompt": "The law in Sri Lanka declares the language",
+    "answer": "Tamil",
+    "answer_ids": [
+      43783
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Nyusha",
+    "prompt": "Nyusha is a native speaker of",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Palau",
+    "prompt": "In Palau, the language spoken is",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Hans Ulrik",
+    "prompt": "Hans Ulrik, who holds a citizenship from",
+    "answer": "Denmark",
+    "answer_ids": [
+      34340
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "George Bohanon",
+    "prompt": "What does George Bohanon play? They play",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Graham Taylor",
+    "prompt": "Graham Taylor, who plays the position",
+    "answer": "defender",
+    "answer_ids": [
+      28215
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Irish Free State",
+    "prompt": "Irish Free State is a part of the continent of",
+    "answer": "Europe",
+    "answer_ids": [
+      4505
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "1300 Oslo",
+    "prompt": "1300 Oslo was formed in",
+    "answer": "Oslo",
+    "answer_ids": [
+      57858
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Arsk",
+    "prompt": "Arsk, in",
+    "answer": "Russia",
+    "answer_ids": [
+      8359
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Lucentum",
+    "prompt": "Lucentum, located in",
+    "answer": "Spain",
+    "answer_ids": [
+      17689
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Howe Yoon Chong",
+    "prompt": "Howe Yoon Chong, who has a citizenship from",
+    "answer": "Singapore",
+    "answer_ids": [
+      20539
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Hollerado",
+    "prompt": "Hollerado, that originated in",
+    "answer": "Ottawa",
+    "answer_ids": [
+      32166
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Billy Sherring",
+    "prompt": "Billy Sherring was born in",
+    "answer": "Hamilton",
+    "answer_ids": [
+      23176
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Everberg",
+    "prompt": "Everberg, which is located in",
+    "answer": "Belgium",
+    "answer_ids": [
+      32961
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Chen Kenichi",
+    "prompt": "Chen Kenichi holds a citizenship from",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Nissan R'nessa",
+    "prompt": "Nissan R'nessa, developed by",
+    "answer": "Nissan",
+    "answer_ids": [
+      41881
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Ancient Discoveries",
+    "prompt": "Ancient Discoveries premieres on",
+    "answer": "History",
+    "answer_ids": [
+      11099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Gary Burton",
+    "prompt": "Gary Burton plays",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "So Haunt Me",
+    "prompt": "The genre played by So Haunt Me is",
+    "answer": "sitcom",
+    "answer_ids": [
+      80366
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Andrei Bely",
+    "prompt": "Andrei Bely, who works as",
+    "answer": "poet",
+    "answer_ids": [
+      39260
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "TorqueFlite",
+    "prompt": "TorqueFlite, produced by",
+    "answer": "Chrysler",
+    "answer_ids": [
+      63935
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Feeding Fingers",
+    "prompt": "Feeding Fingers, founded in",
+    "answer": "Atlanta",
+    "answer_ids": [
+      19440
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Lancia Aprilia",
+    "prompt": "Lancia Aprilia is created by",
+    "answer": "Fiat",
+    "answer_ids": [
+      69299
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Dodge Rampage",
+    "prompt": "Dodge Rampage is developed by",
+    "answer": "Dodge",
+    "answer_ids": [
+      42881
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Manti Te'o",
+    "prompt": "Manti Te'o, who plays the position",
+    "answer": "linebacker",
+    "answer_ids": [
+      47700
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Gianfranco Fini",
+    "prompt": "Gianfranco Fini found employment in",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Grigore Moisil",
+    "prompt": "The mother tongue of Grigore Moisil is",
+    "answer": "Romanian",
+    "answer_ids": [
+      73597
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Maggie Greenwald",
+    "prompt": "Maggie Greenwald was originally from",
+    "answer": "Manhattan",
+    "answer_ids": [
+      28790
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Don Meredith",
+    "prompt": "Don Meredith, who plays the position",
+    "answer": "quarterback",
+    "answer_ids": [
+      19481
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Michael Dukakis",
+    "prompt": "Michael Dukakis worked in",
+    "answer": "Boston",
+    "answer_ids": [
+      10196
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Dangerous Moves",
+    "prompt": "Dangerous Moves, formulated in",
+    "answer": "Switzerland",
+    "answer_ids": [
+      29121
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Piedecuesta",
+    "prompt": "Piedecuesta, located in",
+    "answer": "Colombia",
+    "answer_ids": [
+      38033
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Angelo Bertelli",
+    "prompt": "Angelo Bertelli plays in the position of",
+    "answer": "quarterback",
+    "answer_ids": [
+      19481
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Finntroll",
+    "prompt": "Finntroll, that was created in",
+    "answer": "Helsinki",
+    "answer_ids": [
+      76334
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Mufi Hannemann",
+    "prompt": "Mufi Hannemann is native to",
+    "answer": "Honolulu",
+    "answer_ids": [
+      81540
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Hedwig Dohm",
+    "prompt": "Hedwig Dohm took up work in",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Johan Gastien",
+    "prompt": "Which position does Johan Gastien play? They play as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Shy'm",
+    "prompt": "The native language of Shy'm is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Cajsa Warg",
+    "prompt": "Cajsa Warg is a citizen of",
+    "answer": "Sweden",
+    "answer_ids": [
+      23190
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Giovanni Lista",
+    "prompt": "Giovanni Lista has a citizenship from",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Tommy LiPuma",
+    "prompt": "What does Tommy LiPuma play? They play",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Ignazio Silone",
+    "prompt": "The profession of Ignazio Silone is",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "The Murder City Devils",
+    "prompt": "The Murder City Devils that was founded in",
+    "answer": "Seattle",
+    "answer_ids": [
+      16355
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Obusier de vaisseau",
+    "prompt": "Obusier de vaisseau was developed in",
+    "answer": "France",
+    "answer_ids": [
+      9625
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Diego de Landa",
+    "prompt": "Diego de Landa writes in",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Phil Coulter",
+    "prompt": "Phil Coulter's profession is an",
+    "answer": "composer",
+    "answer_ids": [
+      39450
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "National Highway 45",
+    "prompt": "National Highway 45 is located in the country of",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Giorgio Pantano",
+    "prompt": "Giorgio Pantano holds a citizenship from",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Isaiah Osbourne",
+    "prompt": "Isaiah Osbourne, the",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Camera Three",
+    "prompt": "Camera Three was originally aired on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Don 2",
+    "prompt": "Don 2 from",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Ferrer Point",
+    "prompt": "Ferrer Point is in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Penelope Fitzgerald",
+    "prompt": "Penelope Fitzgerald passed away in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Manuel Blanc",
+    "prompt": "The native language of Manuel Blanc is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "No Game No Life",
+    "prompt": "No Game No Life from",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Dial M for Murder",
+    "prompt": "Dial M for Murder performs",
+    "answer": "thriller",
+    "answer_ids": [
+      53361
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Paul Hedqvist",
+    "prompt": "Paul Hedqvist works as",
+    "answer": "architect",
+    "answer_ids": [
+      11470
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Claude Antoine Dacosta",
+    "prompt": "The occupation of Claude Antoine Dacosta is",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Piero Gobetti",
+    "prompt": "Piero Gobetti speaks the language",
+    "answer": "Italian",
+    "answer_ids": [
+      14811
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Emmanuel Chabrier",
+    "prompt": "The occupation of Emmanuel Chabrier is",
+    "answer": "composer",
+    "answer_ids": [
+      39450
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Aigle",
+    "prompt": "In Aigle, the language spoken is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Patrick Roy",
+    "prompt": "Patrick Roy, the",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Idina Menzel",
+    "prompt": "Idina Menzel performs",
+    "answer": "orchestra",
+    "answer_ids": [
+      68055
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Resham Tipnis",
+    "prompt": "The occupation of Resham Tipnis is",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "High School Stories",
+    "prompt": "High School Stories premiered on",
+    "answer": "MTV",
+    "answer_ids": [
+      61099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Sid Luckman",
+    "prompt": "Sid Luckman was originally from",
+    "answer": "Brooklyn",
+    "answer_ids": [
+      25748
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Carl Barron",
+    "prompt": "The occupation of Carl Barron is",
+    "answer": "comedian",
+    "answer_ids": [
+      50812
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Kalahari Desert",
+    "prompt": "Kalahari Desert is located in",
+    "answer": "Africa",
+    "answer_ids": [
+      10174
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Moritz Michael Daffinger",
+    "prompt": "Moritz Michael Daffinger passed away at",
+    "answer": "Vienna",
+    "answer_ids": [
+      46287
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Alejandro Bustillo",
+    "prompt": "Alejandro Bustillo is a citizen of",
+    "answer": "Argentina",
+    "answer_ids": [
+      31064
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Nicolas Dalayrac",
+    "prompt": "Nicolas Dalayrac plays",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Gottfried August Homilius",
+    "prompt": "Gottfried August Homilius worked in",
+    "answer": "Dresden",
+    "answer_ids": [
+      85445
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Patricia Wartusch",
+    "prompt": "Patricia Wartusch, who holds a citizenship from",
+    "answer": "Austria",
+    "answer_ids": [
+      34898
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Yitzhak Ben-Zvi",
+    "prompt": "Yitzhak Ben-Zvi found employment in",
+    "answer": "Jerusalem",
+    "answer_ids": [
+      25445
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Mojtaba Jabbari",
+    "prompt": "Mojtaba Jabbari plays as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Chipotle Mexican Grill",
+    "prompt": "Chipotle Mexican Grill, that was started in",
+    "answer": "Denver",
+    "answer_ids": [
+      22117
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "The Squirrels",
+    "prompt": "The Squirrels started in",
+    "answer": "Seattle",
+    "answer_ids": [
+      16355
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Nikolay Akimov",
+    "prompt": "Nikolay Akimov, speaker of",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Philippe de Mornay",
+    "prompt": "The mother tongue of Philippe de Mornay is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Konrad Lorenz",
+    "prompt": "Konrad Lorenz was born in",
+    "answer": "Vienna",
+    "answer_ids": [
+      46287
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Sugar Sammy",
+    "prompt": "Sugar Sammy originates from",
+    "answer": "Montreal",
+    "answer_ids": [
+      29513
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Mohammad Najibullah",
+    "prompt": "Mohammad Najibullah died at",
+    "answer": "Kabul",
+    "answer_ids": [
+      86545
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Bernard Cornwell",
+    "prompt": "Bernard Cornwell was born in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "The Manhunter",
+    "prompt": "The Manhunter debuted on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Manyakheta",
+    "prompt": "Manyakheta is located in the country of",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Yahya Petra of Kelantan",
+    "prompt": "Yahya Petra of Kelantan, who holds a citizenship from",
+    "answer": "Malaysia",
+    "answer_ids": [
+      27696
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Gaetano Donizetti",
+    "prompt": "Gaetano Donizetti worked in",
+    "answer": "Vienna",
+    "answer_ids": [
+      46287
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Marks & Spencer",
+    "prompt": "Marks & Spencer that was founded in",
+    "answer": "Leeds",
+    "answer_ids": [
+      51529
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Panzarini Hills",
+    "prompt": "Panzarini Hills is located in the continent",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Ger Canning",
+    "prompt": "Ger Canning holds a citizenship from",
+    "answer": "Ireland",
+    "answer_ids": [
+      14648
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Jonathan Legard",
+    "prompt": "Jonathan Legard was originally from",
+    "answer": "Cardiff",
+    "answer_ids": [
+      60592
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Mahalangur Himal",
+    "prompt": "Mahalangur Himal is located in",
+    "answer": "Nepal",
+    "answer_ids": [
+      48964
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Sunday Night Baseball",
+    "prompt": "Sunday Night Baseball debuted on",
+    "answer": "ESPN",
+    "answer_ids": [
+      26198
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Jeep Grand Cherokee",
+    "prompt": "Jeep Grand Cherokee, developed by",
+    "answer": "Chrysler",
+    "answer_ids": [
+      63935
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Mike Huckabee",
+    "prompt": "Mike Huckabee originates from",
+    "answer": "Hope",
+    "answer_ids": [
+      17758
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Senegal",
+    "prompt": "The official language of Senegal is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Chuprene Glacier",
+    "prompt": "Chuprene Glacier, in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Lancia Musa",
+    "prompt": "Lancia Musa is created by",
+    "answer": "Fiat",
+    "answer_ids": [
+      69299
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Francisco Vallejo Pons",
+    "prompt": "Francisco Vallejo Pons has a citizenship from",
+    "answer": "Spain",
+    "answer_ids": [
+      17689
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Walter Schwimmer",
+    "prompt": "Walter Schwimmer took up work in",
+    "answer": "Vienna",
+    "answer_ids": [
+      46287
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Le Puy Foot 43 Auvergne",
+    "prompt": "Le Puy Foot 43 Auvergne, located in",
+    "answer": "France",
+    "answer_ids": [
+      9625
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Barnaba Oriani",
+    "prompt": "Barnaba Oriani passed away in",
+    "answer": "Milan",
+    "answer_ids": [
+      38755
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Paul Bogle",
+    "prompt": "Paul Bogle has a citizenship from",
+    "answer": "Jamaica",
+    "answer_ids": [
+      56175
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Alfred Flechtheim",
+    "prompt": "Alfred Flechtheim took up work in",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Croatia",
+    "prompt": "The official language of Croatia is",
+    "answer": "Croatian",
+    "answer_ids": [
+      99070
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Alcoa Theatre",
+    "prompt": "Alcoa Theatre debuted on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Le duc d'Albe",
+    "prompt": "Le duc d'Albe was developed in",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Antonio Negri",
+    "prompt": "Antonio Negri's profession is a",
+    "answer": "economist",
+    "answer_ids": [
+      45115
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Washington McLean",
+    "prompt": "Washington McLean originated from",
+    "answer": "Cincinnati",
+    "answer_ids": [
+      35139
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "The Electric Company",
+    "prompt": "The Electric Company premieres on",
+    "answer": "PBS",
+    "answer_ids": [
+      59045
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Brian Hayward",
+    "prompt": "Brian Hayward plays as",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Jewish Autonomous Oblast",
+    "prompt": "In Jewish Autonomous Oblast, they understand",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Plana Peak",
+    "prompt": "Plana Peak is located in the continent",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Jonathan Quick",
+    "prompt": "Jonathan Quick, the",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Amazing Nurse Nanako",
+    "prompt": "Amazing Nurse Nanako was developed in",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "The Smurfs",
+    "prompt": "The Smurfs premiered on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Jeff George",
+    "prompt": "Jeff George plays as",
+    "answer": "quarterback",
+    "answer_ids": [
+      19481
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Universidad Nacional Federico Villarreal",
+    "prompt": "Universidad Nacional Federico Villarreal is located in",
+    "answer": "Peru",
+    "answer_ids": [
+      47747
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "David Kershenbaum",
+    "prompt": "David Kershenbaum originated from",
+    "answer": "Springfield",
+    "answer_ids": [
+      52424
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Samuel Griswold Goodrich",
+    "prompt": "Samuel Griswold Goodrich worked in",
+    "answer": "Boston",
+    "answer_ids": [
+      10196
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Suzuki Alto",
+    "prompt": "Suzuki Alto, created by",
+    "answer": "Suzuki",
+    "answer_ids": [
+      55746
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Gita Sahgal",
+    "prompt": "Gita Sahgal is native to",
+    "answer": "Mumbai",
+    "answer_ids": [
+      34712
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Sahir Ali Bagga",
+    "prompt": "Sahir Ali Bagga's profession is a",
+    "answer": "composer",
+    "answer_ids": [
+      39450
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Bilal ibn Ribah",
+    "prompt": "Bilal ibn Ribah was native to",
+    "answer": "Mecca",
+    "answer_ids": [
+      2157,
+      24441
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Egypt",
+    "prompt": "Egypt is in",
+    "answer": "Africa",
+    "answer_ids": [
+      10174
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Phone Booth",
+    "prompt": "Phone Booth plays",
+    "answer": "thriller",
+    "answer_ids": [
+      53361
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Renato Schifani",
+    "prompt": "Renato Schifani found employment in",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Nitzan Horowitz",
+    "prompt": "Nitzan Horowitz writes in",
+    "answer": "Hebrew",
+    "answer_ids": [
+      36266
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Louth County Council",
+    "prompt": "Louth County Council is located in",
+    "answer": "Ireland",
+    "answer_ids": [
+      14648
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Nikolaus Poda von Neuhaus",
+    "prompt": "Nikolaus Poda von Neuhaus was born in",
+    "answer": "Vienna",
+    "answer_ids": [
+      46287
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Luciano Pavarotti",
+    "prompt": "Luciano Pavarotti is known for performing",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Kolad",
+    "prompt": "Kolad, in",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Honda RS125R",
+    "prompt": "Honda RS125R, developed by",
+    "answer": "Honda",
+    "answer_ids": [
+      28887
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "The Ripping Friends",
+    "prompt": "The Ripping Friends, that was created in",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Lizzie McGuire",
+    "prompt": "Lizzie McGuire performs",
+    "answer": "sitcom",
+    "answer_ids": [
+      80366
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Loire",
+    "prompt": "Loire is a part of the continent of",
+    "answer": "Europe",
+    "answer_ids": [
+      4505
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Cunningham automobile",
+    "prompt": "Cunningham automobile, that originated in",
+    "answer": "Rochester",
+    "answer_ids": [
+      52368
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "myGRAIN",
+    "prompt": "myGRAIN was founded in",
+    "answer": "Helsinki",
+    "answer_ids": [
+      76334
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Federated States of Micronesia",
+    "prompt": "In Federated States of Micronesia, the language spoken is",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Trollfest",
+    "prompt": "Trollfest, that originated in",
+    "answer": "Oslo",
+    "answer_ids": [
+      57858
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "I'm Telling!",
+    "prompt": "I'm Telling! premieres on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Kojak",
+    "prompt": "Kojak premiered on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "James Nabrit",
+    "prompt": "James Nabrit originated from",
+    "answer": "Houston",
+    "answer_ids": [
+      16003
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Formentera",
+    "prompt": "In Formentera, the language spoken is",
+    "answer": "Catalan",
+    "answer_ids": [
+      80844
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Linda Ulvaeus",
+    "prompt": "Linda Ulvaeus's profession is an",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Michel-Jean Sedaine",
+    "prompt": "The mother tongue of Michel-Jean Sedaine is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Central Black Forest",
+    "prompt": "Central Black Forest, in",
+    "answer": "Germany",
+    "answer_ids": [
+      9856
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Karl Ferdinand von Graefe",
+    "prompt": "Karl Ferdinand von Graefe was native to",
+    "answer": "Warsaw",
+    "answer_ids": [
+      72176
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Alfie Moore",
+    "prompt": "Which position does Alfie Moore play? They play as",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Ion Cristoiu",
+    "prompt": "Ion Cristoiu speaks the language",
+    "answer": "Romanian",
+    "answer_ids": [
+      73597
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Natalie Clifford Barney",
+    "prompt": "Natalie Clifford Barney passed away in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Sebastiano Timpanaro",
+    "prompt": "Sebastiano Timpanaro was employed in",
+    "answer": "Florence",
+    "answer_ids": [
+      47506
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Marina Ripa di Meana",
+    "prompt": "Marina Ripa di Meana speaks the language",
+    "answer": "Italian",
+    "answer_ids": [
+      14811
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Yekaterina Furtseva",
+    "prompt": "Yekaterina Furtseva expired at",
+    "answer": "Moscow",
+    "answer_ids": [
+      22415
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Toyota Publica",
+    "prompt": "Toyota Publica is a product of",
+    "answer": "Toyota",
+    "answer_ids": [
+      29200
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Mary Garden",
+    "prompt": "Mary Garden is known for performing",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Philip V of Spain",
+    "prompt": "Philip V of Spain speaks the language",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Dimitri Kirsanoff",
+    "prompt": "Dimitri Kirsanoff died at",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Ernest Cormier",
+    "prompt": "Ernest Cormier was originally from",
+    "answer": "Montreal",
+    "answer_ids": [
+      29513
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Jason Jennings",
+    "prompt": "Jason Jennings plays in the position of",
+    "answer": "pitcher",
+    "answer_ids": [
+      40970
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Jacques Grange",
+    "prompt": "The language used by Jacques Grange is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Bruno Lawrence",
+    "prompt": "The occupation of Bruno Lawrence is",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Quentin Bell",
+    "prompt": "Quentin Bell is native to",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Carlos Casagemas",
+    "prompt": "Carlos Casagemas passed away in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Trigono",
+    "prompt": "Trigono, in",
+    "answer": "Greece",
+    "answer_ids": [
+      24427
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Pascal Quignard",
+    "prompt": "Pascal Quignard, a native",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Sacha Briquet",
+    "prompt": "Sacha Briquet, speaker of",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Isla Grande de Tierra del Fuego",
+    "prompt": "Isla Grande de Tierra del Fuego, which is located in",
+    "answer": "Argentina",
+    "answer_ids": [
+      31064
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Katowice",
+    "prompt": "Katowice is in",
+    "answer": "Europe",
+    "answer_ids": [
+      4505
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Element Eighty",
+    "prompt": "Element Eighty that was founded in",
+    "answer": "Tyler",
+    "answer_ids": [
+      31220
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Gaston d'Audiffret-Pasquier",
+    "prompt": "Gaston d'Audiffret-Pasquier worked in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Nan Wood Honeyman",
+    "prompt": "Nan Wood Honeyman, who works as",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Loris Tjeknavorian",
+    "prompt": "The genre played by Loris Tjeknavorian is",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Hallaca",
+    "prompt": "Hallaca, from",
+    "answer": "Venezuela",
+    "answer_ids": [
+      35903
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "William Nicholas Selig",
+    "prompt": "William Nicholas Selig was born in",
+    "answer": "Chicago",
+    "answer_ids": [
+      10557
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Mimie Mathy",
+    "prompt": "The native language of Mimie Mathy is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Wolf Gang",
+    "prompt": "Wolf Gang started in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Altai Republic",
+    "prompt": "The official language of Altai Republic is",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Vatican City",
+    "prompt": "In Vatican City, the language spoken is",
+    "answer": "Italian",
+    "answer_ids": [
+      14811
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Shibganj Upazila, Bogra District",
+    "prompt": "Shibganj Upazila, Bogra District, which is located in",
+    "answer": "Bangladesh",
+    "answer_ids": [
+      38501
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Ferrari 125 S",
+    "prompt": "Ferrari 125 S, produced by",
+    "answer": "Ferrari",
+    "answer_ids": [
+      45753
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Gilles Villemure",
+    "prompt": "Which position does Gilles Villemure play? They play as",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Bernard Herrmann",
+    "prompt": "The genre played by Bernard Herrmann is",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Gary Beban",
+    "prompt": "Gary Beban plays in the position of",
+    "answer": "quarterback",
+    "answer_ids": [
+      19481
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Joe Pisarcik",
+    "prompt": "Joe Pisarcik plays in the position of",
+    "answer": "quarterback",
+    "answer_ids": [
+      19481
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Allen Carr",
+    "prompt": "Allen Carr was born in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Balleny Islands",
+    "prompt": "Balleny Islands is in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Porsche 997",
+    "prompt": "Porsche 997, developed by",
+    "answer": "Porsche",
+    "answer_ids": [
+      50021
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Cheers",
+    "prompt": "Cheers was originally aired on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Joseph Whitworth",
+    "prompt": "Joseph Whitworth worked in the city of",
+    "answer": "Manchester",
+    "answer_ids": [
+      19361
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Pietro Dandini",
+    "prompt": "Pietro Dandini passed away in",
+    "answer": "Florence",
+    "answer_ids": [
+      47506
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Phyllis Baker",
+    "prompt": "Phyllis Baker originates from",
+    "answer": "Marshall",
+    "answer_ids": [
+      29408
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Kazuo Ishiguro",
+    "prompt": "Kazuo Ishiguro's profession is an",
+    "answer": "novelist",
+    "answer_ids": [
+      80647
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Portuguese cuisine",
+    "prompt": "Portuguese cuisine, from",
+    "answer": "Portugal",
+    "answer_ids": [
+      33311
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Fernando Vergara",
+    "prompt": "Fernando Vergara is native to",
+    "answer": "Santiago",
+    "answer_ids": [
+      54578
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Millionaire Matchmaker",
+    "prompt": "Millionaire Matchmaker was released on",
+    "answer": "Bravo",
+    "answer_ids": [
+      70723
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Nokia Asha 501",
+    "prompt": "Nokia Asha 501, developed by",
+    "answer": "Nokia",
+    "answer_ids": [
+      35706
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Peter Brook",
+    "prompt": "Peter Brook speaks",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Philipp Jakob Spener",
+    "prompt": "Philipp Jakob Spener found employment in",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Sangak",
+    "prompt": "Sangak, formulated in",
+    "answer": "Iran",
+    "answer_ids": [
+      10259
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Olivier Dahan",
+    "prompt": "Olivier Dahan writes in",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Sony E-mount",
+    "prompt": "Sony E-mount, developed by",
+    "answer": "Sony",
+    "answer_ids": [
+      20864
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "WWE Tough Enough",
+    "prompt": "WWE Tough Enough debuted on",
+    "answer": "MTV",
+    "answer_ids": [
+      61099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Nauru",
+    "prompt": "The law in Nauru declares the language",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Antonio Lotti",
+    "prompt": "Antonio Lotti plays",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Julius Eichberg",
+    "prompt": "Julius Eichberg passed away in",
+    "answer": "Boston",
+    "answer_ids": [
+      10196
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Robomodo",
+    "prompt": "Robomodo, that was formed in",
+    "answer": "Chicago",
+    "answer_ids": [
+      10557
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Frederick Volpe",
+    "prompt": "The profession of Frederick Volpe is",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Breidnes Peninsula",
+    "prompt": "Breidnes Peninsula is in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Aventine Hill",
+    "prompt": "Aventine Hill, in",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Bernhard Sekles",
+    "prompt": "Bernhard Sekles originates from",
+    "answer": "Frankfurt",
+    "answer_ids": [
+      55184
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Rennick Glacier",
+    "prompt": "Rennick Glacier is in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Republic of Buryatia",
+    "prompt": "In Republic of Buryatia, the language spoken is",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Producers' Showcase",
+    "prompt": "Producers' Showcase was released on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Roy Sproson",
+    "prompt": "Roy Sproson, who plays the position",
+    "answer": "defender",
+    "answer_ids": [
+      28215
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "The Sports Reporters",
+    "prompt": "The Sports Reporters was released on",
+    "answer": "ESPN",
+    "answer_ids": [
+      26198
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Hollola",
+    "prompt": "In Hollola, an official language is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "The First Easter Rabbit",
+    "prompt": "The First Easter Rabbit premiered on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Bryant Butler Brooks",
+    "prompt": "Bryant Butler Brooks's profession is an",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Lemang",
+    "prompt": "Lemang, that was created in",
+    "answer": "Indonesia",
+    "answer_ids": [
+      23968
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Moscow Mathematical Society",
+    "prompt": "In Moscow Mathematical Society, an official language is",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Republic of Adygea",
+    "prompt": "In Republic of Adygea, the language spoken is",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Jacques Legras",
+    "prompt": "The native language of Jacques Legras is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "When I Was 17",
+    "prompt": "When I Was 17 is to debut on",
+    "answer": "MTV",
+    "answer_ids": [
+      61099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Udmurt Autonomous Oblast",
+    "prompt": "In Udmurt Autonomous Oblast, an official language is",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "W. Arundel Orchard",
+    "prompt": "W. Arundel Orchard works as",
+    "answer": "composer",
+    "answer_ids": [
+      39450
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Darren Fletcher",
+    "prompt": "Darren Fletcher plays in the position of",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Milcho Leviev",
+    "prompt": "What does Milcho Leviev play? They play",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Nina van Pallandt",
+    "prompt": "Nina van Pallandt originated from",
+    "answer": "Denmark",
+    "answer_ids": [
+      34340
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Lieto",
+    "prompt": "The official language of Lieto is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Duchess Sophie Charlotte in Bavaria",
+    "prompt": "Duchess Sophie Charlotte in Bavaria's life ended in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Spain",
+    "prompt": "In Spain, they understand",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Nicholas II",
+    "prompt": "Nicholas II died at",
+    "answer": "Florence",
+    "answer_ids": [
+      47506
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Foothills-Rocky View",
+    "prompt": "Foothills-Rocky View is located in the country of",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "John Stanley Beard",
+    "prompt": "John Stanley Beard, who has a citizenship from",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Vincent Lacoste",
+    "prompt": "The native language of Vincent Lacoste is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Honda RC51",
+    "prompt": "Honda RC51, created by",
+    "answer": "Honda",
+    "answer_ids": [
+      28887
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Greatest American Dog",
+    "prompt": "Greatest American Dog premieres on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Luis Tiant",
+    "prompt": "Luis Tiant plays as",
+    "answer": "pitcher",
+    "answer_ids": [
+      40970
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Asa Griggs Candler",
+    "prompt": "Asa Griggs Candler lost their life at",
+    "answer": "Atlanta",
+    "answer_ids": [
+      19440
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Kerry Hill",
+    "prompt": "Kerry Hill originates from",
+    "answer": "Perth",
+    "answer_ids": [
+      49444
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Mauricio Kagel",
+    "prompt": "Mauricio Kagel passed away at",
+    "answer": "Cologne",
+    "answer_ids": [
+      78058
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Shironamhin",
+    "prompt": "Shironamhin, that was formulated in",
+    "answer": "Bangladesh",
+    "answer_ids": [
+      38501
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Porsche 911 GT3",
+    "prompt": "Porsche 911 GT3, produced by",
+    "answer": "Porsche",
+    "answer_ids": [
+      50021
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Sir William Hart Dyke, 7th Baronet",
+    "prompt": "The occupation of Sir William Hart Dyke, 7th Baronet is",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "tennis",
+    "prompt": "tennis, from",
+    "answer": "England",
+    "answer_ids": [
+      9448
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Adele Faccio",
+    "prompt": "Adele Faccio found employment in",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Comerica",
+    "prompt": "Comerica originated in",
+    "answer": "Detroit",
+    "answer_ids": [
+      19761
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Opal Dream",
+    "prompt": "Opal Dream from",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Georges Chamarat",
+    "prompt": "The native language of Georges Chamarat is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Otto Jelinek",
+    "prompt": "Otto Jelinek originates from",
+    "answer": "Prague",
+    "answer_ids": [
+      67289
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Benito Arias Montano",
+    "prompt": "Benito Arias Montano speaks the language",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "BMW 326",
+    "prompt": "BMW 326, produced by",
+    "answer": "BMW",
+    "answer_ids": [
+      29764
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Gunnar Birkerts",
+    "prompt": "The occupation of Gunnar Birkerts is",
+    "answer": "architect",
+    "answer_ids": [
+      11470
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Kurt Hessenberg",
+    "prompt": "Kurt Hessenberg worked in",
+    "answer": "Frankfurt",
+    "answer_ids": [
+      55184
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Mona Mur",
+    "prompt": "Mona Mur found employment in",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "American Pickers",
+    "prompt": "American Pickers premieres on",
+    "answer": "History",
+    "answer_ids": [
+      11099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Michael van Gerwen",
+    "prompt": "Michael van Gerwen speaks the language",
+    "answer": "Dutch",
+    "answer_ids": [
+      23234
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Vogue Paris",
+    "prompt": "Vogue Paris, that was created in",
+    "answer": "France",
+    "answer_ids": [
+      9625
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "August Wilhelm Iffland",
+    "prompt": "August Wilhelm Iffland used to work in",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Samuel Adams",
+    "prompt": "Samuel Adams passed away in",
+    "answer": "Boston",
+    "answer_ids": [
+      10196
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "golf",
+    "prompt": "golf, from",
+    "answer": "Scotland",
+    "answer_ids": [
+      19085
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Weston GO Station",
+    "prompt": "Weston GO Station is located in the country of",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Jacques Attali",
+    "prompt": "The mother tongue of Jacques Attali is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Sopot Ice Piedmont",
+    "prompt": "Sopot Ice Piedmont, in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "William Claflin",
+    "prompt": "William Claflin found employment in",
+    "answer": "Boston",
+    "answer_ids": [
+      10196
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Grocon",
+    "prompt": "Grocon formed in",
+    "answer": "Melbourne",
+    "answer_ids": [
+      26437
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Scylla Glacier",
+    "prompt": "Scylla Glacier is located in the continent",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Frederick William II of Prussia",
+    "prompt": "Frederick William II of Prussia was native to",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Idris I of Morocco",
+    "prompt": "Idris I of Morocco, who has a citizenship from",
+    "answer": "Morocco",
+    "answer_ids": [
+      58130
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "REWE Group",
+    "prompt": "REWE Group, that originated in",
+    "answer": "Cologne",
+    "answer_ids": [
+      78058
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Safiye Ayla",
+    "prompt": "The language used by Safiye Ayla is",
+    "answer": "Turkish",
+    "answer_ids": [
+      23734
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Yuval Steinitz",
+    "prompt": "Yuval Steinitz speaks",
+    "answer": "Hebrew",
+    "answer_ids": [
+      36266
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Marc Alyn",
+    "prompt": "Marc Alyn, a native",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Road Rules",
+    "prompt": "Road Rules was released on",
+    "answer": "MTV",
+    "answer_ids": [
+      61099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Tilo Wolff",
+    "prompt": "Tilo Wolff originates from",
+    "answer": "Frankfurt",
+    "answer_ids": [
+      55184
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Basel-Stadt",
+    "prompt": "The law in Basel-Stadt declares the language",
+    "answer": "German",
+    "answer_ids": [
+      5938
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Dwight D. Eisenhower",
+    "prompt": "Dwight D. Eisenhower writes in",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Frank Pietrangelo",
+    "prompt": "Frank Pietrangelo, the",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Brothers Past",
+    "prompt": "Brothers Past, that was formed in",
+    "answer": "Philadelphia",
+    "answer_ids": [
+      19335
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Cristina Favre-Moretti",
+    "prompt": "Cristina Favre-Moretti, who is a citizen of",
+    "answer": "Switzerland",
+    "answer_ids": [
+      29121
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "John Webster",
+    "prompt": "John Webster, a native",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Jerzy Topolski",
+    "prompt": "Jerzy Topolski has a citizenship from",
+    "answer": "Poland",
+    "answer_ids": [
+      27602
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Sommariva del Bosco",
+    "prompt": "Sommariva del Bosco, in",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "The Bevis Frond",
+    "prompt": "The Bevis Frond, created in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Fabrizio Cicchitto",
+    "prompt": "Fabrizio Cicchitto took up work in",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Colin Kaepernick",
+    "prompt": "Which position does Colin Kaepernick play? They play as",
+    "answer": "quarterback",
+    "answer_ids": [
+      19481
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Leonardo Donato",
+    "prompt": "Leonardo Donato lost their life at",
+    "answer": "Venice",
+    "answer_ids": [
+      55650
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Electrolux",
+    "prompt": "Electrolux, created in",
+    "answer": "Stockholm",
+    "answer_ids": [
+      52082
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Bigo Bay",
+    "prompt": "Bigo Bay is located in the continent",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Sheila Dixon",
+    "prompt": "Sheila Dixon was originally from",
+    "answer": "Baltimore",
+    "answer_ids": [
+      23947
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Cadillac Sixty Special",
+    "prompt": "Cadillac Sixty Special is a product of",
+    "answer": "Cadillac",
+    "answer_ids": [
+      77495
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Marstrand",
+    "prompt": "Marstrand, in",
+    "answer": "Sweden",
+    "answer_ids": [
+      23190
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Furry Lewis",
+    "prompt": "Furry Lewis, who plays",
+    "answer": "blues",
+    "answer_ids": [
+      43595
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Cowboy Junkies",
+    "prompt": "Cowboy Junkies from",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Bausch & Lomb",
+    "prompt": "Bausch & Lomb was created in",
+    "answer": "Rochester",
+    "answer_ids": [
+      52368
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Wilhelm Heitmeyer",
+    "prompt": "Wilhelm Heitmeyer, a citizen of",
+    "answer": "Germany",
+    "answer_ids": [
+      9856
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Ulrich Karger",
+    "prompt": "Ulrich Karger worked in",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Meet the Press",
+    "prompt": "Meet the Press premieres on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Chespirito",
+    "prompt": "Chespirito, who has a citizenship from",
+    "answer": "Mexico",
+    "answer_ids": [
+      12270
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Pierre Janssen",
+    "prompt": "Pierre Janssen is a citizen of",
+    "answer": "France",
+    "answer_ids": [
+      9625
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Aaron Montgomery Ward",
+    "prompt": "Aaron Montgomery Ward succumbed at",
+    "answer": "Chicago",
+    "answer_ids": [
+      10557
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Paltamo",
+    "prompt": "The law in Paltamo declares the language",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Karl Bodmer",
+    "prompt": "Karl Bodmer speaks",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Atlantic Club Ridge",
+    "prompt": "Atlantic Club Ridge, in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Pedro Paterno",
+    "prompt": "The language used by Pedro Paterno is",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Elena Valenciano",
+    "prompt": "Elena Valenciano speaks",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "The Xcerts",
+    "prompt": "The Xcerts was started in",
+    "answer": "Aberdeen",
+    "answer_ids": [
+      79251
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "The Rasmus",
+    "prompt": "The Rasmus, founded in",
+    "answer": "Helsinki",
+    "answer_ids": [
+      76334
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Alfred Harmsworth, 1st Viscount Northcliffe",
+    "prompt": "Alfred Harmsworth, 1st Viscount Northcliffe used to work in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Abd el-Ouahed ben Messaoud",
+    "prompt": "Abd el-Ouahed ben Messaoud was originally from",
+    "answer": "Morocco",
+    "answer_ids": [
+      58130
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "John Stuart Mill",
+    "prompt": "John Stuart Mill spoke the language",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Anton Heiller",
+    "prompt": "Anton Heiller took up work in",
+    "answer": "Vienna",
+    "answer_ids": [
+      46287
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Ray Nitschke",
+    "prompt": "Ray Nitschke, the",
+    "answer": "linebacker",
+    "answer_ids": [
+      47700
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Hermann Obrist",
+    "prompt": "Hermann Obrist died at",
+    "answer": "Munich",
+    "answer_ids": [
+      46204
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Phobos Ridge",
+    "prompt": "Phobos Ridge is a part of the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Bartholomeus Spranger",
+    "prompt": "Bartholomeus Spranger expired at",
+    "answer": "Prague",
+    "answer_ids": [
+      67289
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Simon Beckett",
+    "prompt": "Simon Beckett found employment in",
+    "answer": "Sheffield",
+    "answer_ids": [
+      60025
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "IAI Scout",
+    "prompt": "IAI Scout was formulated in",
+    "answer": "Israel",
+    "answer_ids": [
+      6778
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Cobblestone Records",
+    "prompt": "Cobblestone Records is known for performing",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Central Visayas",
+    "prompt": "In Central Visayas, they understand",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Tornio",
+    "prompt": "In Tornio, an official language is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Hemant Birje",
+    "prompt": "Hemant Birje speaks the language",
+    "answer": "Hindi",
+    "answer_ids": [
+      43980
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Bihar",
+    "prompt": "Bihar belongs to the continent of",
+    "answer": "Asia",
+    "answer_ids": [
+      13622
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Boukman Eksperyans",
+    "prompt": "Boukman Eksperyans, that was created in",
+    "answer": "Haiti",
+    "answer_ids": [
+      55190
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Gantz",
+    "prompt": "Gantz was created in the country of",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Renault Fluence",
+    "prompt": "Renault Fluence, created by",
+    "answer": "Renault",
+    "answer_ids": [
+      66331
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Adolphe Thiers",
+    "prompt": "Adolphe Thiers used to work in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Monday Night Countdown",
+    "prompt": "Monday Night Countdown was released on",
+    "answer": "ESPN",
+    "answer_ids": [
+      26198
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Bern",
+    "prompt": "Bern is in",
+    "answer": "Europe",
+    "answer_ids": [
+      4505
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Ranjitha",
+    "prompt": "Ranjitha's profession is an",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Rawson Plateau",
+    "prompt": "Rawson Plateau is in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Markus Schulz",
+    "prompt": "What does Markus Schulz play? They play",
+    "answer": "trance",
+    "answer_ids": [
+      97431
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Douglas X-3 Stiletto",
+    "prompt": "Douglas X-3 Stiletto is created by",
+    "answer": "Douglas",
+    "answer_ids": [
+      30064
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Thakshak",
+    "prompt": "Thakshak, that originated in",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Ulver",
+    "prompt": "Ulver was developed in",
+    "answer": "Norway",
+    "answer_ids": [
+      31503
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Ephraim Katzir",
+    "prompt": "Ephraim Katzir speaks the language",
+    "answer": "Hebrew",
+    "answer_ids": [
+      36266
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Cari Lekebusch",
+    "prompt": "Cari Lekebusch was employed in",
+    "answer": "Stockholm",
+    "answer_ids": [
+      52082
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Curnonsky",
+    "prompt": "Curnonsky died at",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Parkano",
+    "prompt": "In Parkano, an official language is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Maurice Teynac",
+    "prompt": "Maurice Teynac, a native",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Wan Azizah Wan Ismail",
+    "prompt": "Wan Azizah Wan Ismail's profession is an",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Cunigunde of Luxembourg",
+    "prompt": "Cunigunde of Luxembourg was born in",
+    "answer": "Luxembourg",
+    "answer_ids": [
+      64871
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Nokia Lumia 820",
+    "prompt": "Nokia Lumia 820 is created by",
+    "answer": "Nokia",
+    "answer_ids": [
+      35706
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Andy Milne",
+    "prompt": "Andy Milne is known for performing",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Junsang Bahk",
+    "prompt": "Junsang Bahk's occupation is",
+    "answer": "composer",
+    "answer_ids": [
+      39450
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "The Munsters",
+    "prompt": "The Munsters is to debut on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Zarah Leander",
+    "prompt": "Zarah Leander died at",
+    "answer": "Stockholm",
+    "answer_ids": [
+      52082
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Amaia Salamanca",
+    "prompt": "The language used by Amaia Salamanca is",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Marvin David Levy",
+    "prompt": "Marvin David Levy plays",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Poeten og Lillemor og Lotte",
+    "prompt": "Poeten og Lillemor og Lotte was created in",
+    "answer": "Denmark",
+    "answer_ids": [
+      34340
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Rokkaku Yoshikata",
+    "prompt": "Rokkaku Yoshikata holds a citizenship from",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Naantali",
+    "prompt": "The law in Naantali declares the language",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Masaichi Kaneda",
+    "prompt": "Masaichi Kaneda, the",
+    "answer": "pitcher",
+    "answer_ids": [
+      40970
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Quebec",
+    "prompt": "In Quebec, they understand",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Gregor von Rezzori",
+    "prompt": "Gregor von Rezzori speaks the language",
+    "answer": "German",
+    "answer_ids": [
+      5938
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Pascual Cervera y Topete",
+    "prompt": "Pascual Cervera y Topete found employment in",
+    "answer": "Madrid",
+    "answer_ids": [
+      24081
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Isabell Werth",
+    "prompt": "Isabell Werth has a citizenship from",
+    "answer": "Germany",
+    "answer_ids": [
+      9856
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Nuri as-Said",
+    "prompt": "The occupation of Nuri as-Said is",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Shirehorses",
+    "prompt": "Shirehorses was founded in",
+    "answer": "Manchester",
+    "answer_ids": [
+      19361
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Young Canadians",
+    "prompt": "Young Canadians, created in",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Akai",
+    "prompt": "Akai was started in",
+    "answer": "Tokyo",
+    "answer_ids": [
+      26194
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Terenci Moix",
+    "prompt": "Terenci Moix was originally from",
+    "answer": "Barcelona",
+    "answer_ids": [
+      26937
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Pius III",
+    "prompt": "Pius III passed away in",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Eldar Djangirov",
+    "prompt": "Eldar Djangirov, who plays",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Chevrolet Cobalt",
+    "prompt": "Chevrolet Cobalt, developed by",
+    "answer": "Chevrolet",
+    "answer_ids": [
+      42377
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Henry Burris",
+    "prompt": "Henry Burris, the",
+    "answer": "quarterback",
+    "answer_ids": [
+      19481
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Lou Dobbs Tonight",
+    "prompt": "Lou Dobbs Tonight debuted on",
+    "answer": "CNN",
+    "answer_ids": [
+      19769
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "United State of Electronica",
+    "prompt": "United State of Electronica, that originated in",
+    "answer": "Seattle",
+    "answer_ids": [
+      16355
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Morgan Inlet",
+    "prompt": "Morgan Inlet is located in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Kalathur Kannamma",
+    "prompt": "Kalathur Kannamma, formulated in",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Amy Stoch",
+    "prompt": "Amy Stoch's profession is an",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Edward I of England",
+    "prompt": "Edward I of England is originally from",
+    "answer": "Westminster",
+    "answer_ids": [
+      46943
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Evry",
+    "prompt": "Evry was started in",
+    "answer": "Oslo",
+    "answer_ids": [
+      57858
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Paul Harsley",
+    "prompt": "Paul Harsley plays in the position of",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Per Joar Hansen",
+    "prompt": "Per Joar Hansen, who has a citizenship from",
+    "answer": "Norway",
+    "answer_ids": [
+      31503
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Mason Foster",
+    "prompt": "Mason Foster, who plays the position",
+    "answer": "linebacker",
+    "answer_ids": [
+      47700
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Tobias Rehberger",
+    "prompt": "Tobias Rehberger used to work in",
+    "answer": "Frankfurt",
+    "answer_ids": [
+      55184
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Baywatch",
+    "prompt": "Baywatch was released on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Eduardo Zaplana",
+    "prompt": "Eduardo Zaplana found employment in",
+    "answer": "Madrid",
+    "answer_ids": [
+      24081
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Airbus A380",
+    "prompt": "Airbus A380 is produced by",
+    "answer": "Airbus",
+    "answer_ids": [
+      80374
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Louis Nicolas Vauquelin",
+    "prompt": "The mother tongue of Louis Nicolas Vauquelin is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Vincent d'Indy",
+    "prompt": "Vincent d'Indy speaks the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "China National Nuclear Corporation",
+    "prompt": "China National Nuclear Corporation, that originated in",
+    "answer": "Beijing",
+    "answer_ids": [
+      26549
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Simdega",
+    "prompt": "Simdega is located in the country of",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Gerlache Strait",
+    "prompt": "Gerlache Strait is a part of the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Lampung",
+    "prompt": "The official language of Lampung is",
+    "answer": "Indonesian",
+    "answer_ids": [
+      58829
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Jacobus de Voragine",
+    "prompt": "Jacobus de Voragine writes in",
+    "answer": "Latin",
+    "answer_ids": [
+      19458
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Mark Bresciano",
+    "prompt": "Which position does Mark Bresciano play? They play as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Facundo Bagnis",
+    "prompt": "Facundo Bagnis holds a citizenship from",
+    "answer": "Argentina",
+    "answer_ids": [
+      31064
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Ferrari F12 berlinetta",
+    "prompt": "Ferrari F12 berlinetta is created by",
+    "answer": "Ferrari",
+    "answer_ids": [
+      45753
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Suddenly Susan",
+    "prompt": "Suddenly Susan is known for performing",
+    "answer": "sitcom",
+    "answer_ids": [
+      80366
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Jan Petersen",
+    "prompt": "Jan Petersen found employment in",
+    "answer": "Oslo",
+    "answer_ids": [
+      57858
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Jean Yanne",
+    "prompt": "The mother tongue of Jean Yanne is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Scott Darling",
+    "prompt": "Scott Darling plays as",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Renato Buso",
+    "prompt": "Renato Buso plays as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "William Pitt the Younger",
+    "prompt": "William Pitt the Younger worked in the city of",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Ginga: Nagareboshi Gin",
+    "prompt": "Ginga: Nagareboshi Gin from",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Joseph Milner",
+    "prompt": "Joseph Milner speaks the language",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "BMW Z4 (E89)",
+    "prompt": "BMW Z4 (E89), produced by",
+    "answer": "BMW",
+    "answer_ids": [
+      29764
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Madhuri Dixit",
+    "prompt": "Madhuri Dixit's profession is an",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Pere Gimferrer",
+    "prompt": "Pere Gimferrer speaks the language",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Margit Sandemo",
+    "prompt": "What does Margit Sandemo play? They play",
+    "answer": "fantasy",
+    "answer_ids": [
+      18378
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Norris Turney",
+    "prompt": "What does Norris Turney play? They play",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "The Incomplete Enchanter",
+    "prompt": "The genre played by The Incomplete Enchanter is",
+    "answer": "fantasy",
+    "answer_ids": [
+      18378
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Harold Laski",
+    "prompt": "The language used by Harold Laski is",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Suzuki APV",
+    "prompt": "Suzuki APV is developed by",
+    "answer": "Suzuki",
+    "answer_ids": [
+      55746
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Fritz Graebner",
+    "prompt": "Fritz Graebner worked in the city of",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Thomas Phillipps",
+    "prompt": "Thomas Phillipps speaks",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Felipe Pigna",
+    "prompt": "Felipe Pigna originates from",
+    "answer": "Mercedes",
+    "answer_ids": [
+      33228
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "The New Mike Hammer",
+    "prompt": "The New Mike Hammer premieres on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Palt",
+    "prompt": "Palt, created in",
+    "answer": "Sweden",
+    "answer_ids": [
+      23190
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Sadhu Kokila",
+    "prompt": "Sadhu Kokila works as",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Trippin'",
+    "prompt": "Trippin' was originally aired on",
+    "answer": "MTV",
+    "answer_ids": [
+      61099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "The Galvatrons",
+    "prompt": "The Galvatrons, formulated in",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Lonelygirl15",
+    "prompt": "Lonelygirl15 debuted on",
+    "answer": "YouTube",
+    "answer_ids": [
+      13370
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Kenya African National Union",
+    "prompt": "Kenya African National Union is located in",
+    "answer": "Kenya",
+    "answer_ids": [
+      36666
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Sharon Osbourne",
+    "prompt": "Sharon Osbourne speaks",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Agobard",
+    "prompt": "Agobard is originally from",
+    "answer": "Spain",
+    "answer_ids": [
+      17689
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Igor Rivin",
+    "prompt": "Igor Rivin is native to",
+    "answer": "Moscow",
+    "answer_ids": [
+      22415
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Lodhran Tehsil",
+    "prompt": "Lodhran Tehsil is located in the country of",
+    "answer": "Pakistan",
+    "answer_ids": [
+      16663
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Triumph 2000",
+    "prompt": "Triumph 2000 is developed by",
+    "answer": "Triumph",
+    "answer_ids": [
+      95894
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Joseph Schmitt",
+    "prompt": "Joseph Schmitt was employed in",
+    "answer": "Amsterdam",
+    "answer_ids": [
+      37741
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Beckingen",
+    "prompt": "Beckingen is located in",
+    "answer": "Germany",
+    "answer_ids": [
+      9856
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Niederweningen",
+    "prompt": "Niederweningen is located in",
+    "answer": "Switzerland",
+    "answer_ids": [
+      29121
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Eddie Creatchman",
+    "prompt": "Eddie Creatchman was originally from",
+    "answer": "Montreal",
+    "answer_ids": [
+      29513
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Vera Zvonareva",
+    "prompt": "The mother tongue of Vera Zvonareva is",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "The Lloyd Bridges Show",
+    "prompt": "The Lloyd Bridges Show was originally aired on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Brigitte Catillon",
+    "prompt": "The mother tongue of Brigitte Catillon is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Toyota AE86",
+    "prompt": "Toyota AE86 is created by",
+    "answer": "Toyota",
+    "answer_ids": [
+      29200
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Little Birdy",
+    "prompt": "Little Birdy, that originated in",
+    "answer": "Perth",
+    "answer_ids": [
+      49444
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Greer Lankton",
+    "prompt": "Greer Lankton died in the city of",
+    "answer": "Chicago",
+    "answer_ids": [
+      10557
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Viktor Fasth",
+    "prompt": "Which position does Viktor Fasth play? They play as",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Gerard Presencer",
+    "prompt": "What does Gerard Presencer play? They play",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Wilbur Sweatman",
+    "prompt": "Wilbur Sweatman plays",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Samuel Fessenden",
+    "prompt": "The occupation of Samuel Fessenden is",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Giorgia",
+    "prompt": "Giorgia has a citizenship from",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Pianos Become the Teeth",
+    "prompt": "Pianos Become the Teeth that was founded in",
+    "answer": "Baltimore",
+    "answer_ids": [
+      23947
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Judith Chemla",
+    "prompt": "Judith Chemla is a native speaker of",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Euroclear",
+    "prompt": "Euroclear was from",
+    "answer": "Belgium",
+    "answer_ids": [
+      32961
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Jacques-Nicolas Colbert",
+    "prompt": "Jacques-Nicolas Colbert speaks",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Costa Rica",
+    "prompt": "The law in Costa Rica declares the language",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Kevin Hays",
+    "prompt": "Kevin Hays plays",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "John Baskerville",
+    "prompt": "John Baskerville took up work in",
+    "answer": "Birmingham",
+    "answer_ids": [
+      35837
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Louis Florencie",
+    "prompt": "The mother tongue of Louis Florencie is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Steve Edge",
+    "prompt": "Steve Edge's profession is a",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Crevasse Valley Glacier",
+    "prompt": "Crevasse Valley Glacier is located in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Jennifer Slept Here",
+    "prompt": "Jennifer Slept Here is to debut on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "John and Edith Kilbuck",
+    "prompt": "John and Edith Kilbuck took up work in",
+    "answer": "Alaska",
+    "answer_ids": [
+      27267
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Pierre Boucher",
+    "prompt": "Pierre Boucher speaks the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Marcel Tournier",
+    "prompt": "Marcel Tournier died in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Kuwait",
+    "prompt": "Kuwait, in",
+    "answer": "Asia",
+    "answer_ids": [
+      13622
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Thomas Blake Glover",
+    "prompt": "Thomas Blake Glover passed away in",
+    "answer": "Tokyo",
+    "answer_ids": [
+      26194
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Kiruna Municipality",
+    "prompt": "The law in Kiruna Municipality declares the language",
+    "answer": "Swedish",
+    "answer_ids": [
+      30109
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Freddie Keppard",
+    "prompt": "Freddie Keppard performs",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Kari Lehtonen",
+    "prompt": "Kari Lehtonen, who plays the position",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "The Escaped",
+    "prompt": "The Escaped from",
+    "answer": "Argentina",
+    "answer_ids": [
+      31064
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Qatar Ladies Open",
+    "prompt": "Qatar Ladies Open is located in",
+    "answer": "Qatar",
+    "answer_ids": [
+      41918
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "manually coded English",
+    "prompt": "The law in manually coded English declares the language",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Dobermann",
+    "prompt": "Dobermann, created in",
+    "answer": "Germany",
+    "answer_ids": [
+      9856
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Moshe ben Maimon",
+    "prompt": "Moshe ben Maimon speaks the language",
+    "answer": "Hebrew",
+    "answer_ids": [
+      36266
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Malawi",
+    "prompt": "The law in Malawi declares the language",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Hugh Martin",
+    "prompt": "Hugh Martin performs",
+    "answer": "musical",
+    "answer_ids": [
+      17795
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Conchita Montenegro",
+    "prompt": "Conchita Montenegro works as",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Jean-Claude Brialy",
+    "prompt": "The mother tongue of Jean-Claude Brialy is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Doyran Heights",
+    "prompt": "Doyran Heights belongs to the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "The Doris Day Show",
+    "prompt": "The Doris Day Show debuted on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Serge Nigg",
+    "prompt": "Serge Nigg died in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Rita Bahuguna",
+    "prompt": "The profession of Rita Bahuguna is",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Brown Hills",
+    "prompt": "Brown Hills, in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Llanquihue Province",
+    "prompt": "Llanquihue Province, located in",
+    "answer": "Chile",
+    "answer_ids": [
+      33000
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Davide Biondini",
+    "prompt": "Davide Biondini, who plays the position",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Giovanni Dolfin",
+    "prompt": "Giovanni Dolfin used to work in",
+    "answer": "Venice",
+    "answer_ids": [
+      55650
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Alexandre Rignault",
+    "prompt": "Alexandre Rignault, a native",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Kitee",
+    "prompt": "In Kitee, an official language is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Kuomintang",
+    "prompt": "Kuomintang is located in",
+    "answer": "Taiwan",
+    "answer_ids": [
+      28289
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Poker After Dark",
+    "prompt": "Poker After Dark premieres on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Trailer Park Boys",
+    "prompt": "Trailer Park Boys premiered on",
+    "answer": "Netflix",
+    "answer_ids": [
+      22642
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Kiev Peninsula",
+    "prompt": "Kiev Peninsula belongs to the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Irene Dalis",
+    "prompt": "Irene Dalis is known for performing",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Drowned Ammet",
+    "prompt": "Drowned Ammet, who plays",
+    "answer": "fantasy",
+    "answer_ids": [
+      18378
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Don Byas",
+    "prompt": "Don Byas is known for performing",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Heather Fell",
+    "prompt": "Heather Fell is native to",
+    "answer": "Plymouth",
+    "answer_ids": [
+      70998
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Gottfried Semper",
+    "prompt": "Gottfried Semper found employment in",
+    "answer": "Dresden",
+    "answer_ids": [
+      85445
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Johnny Foreigner",
+    "prompt": "Johnny Foreigner was started in",
+    "answer": "Birmingham",
+    "answer_ids": [
+      35837
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Arab League",
+    "prompt": "Arab League is located in the continent",
+    "answer": "Asia",
+    "answer_ids": [
+      13622
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Enhanced Music",
+    "prompt": "The genre played by Enhanced Music is",
+    "answer": "trance",
+    "answer_ids": [
+      97431
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Michel Massot",
+    "prompt": "Michel Massot is known for performing",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Amaury Sport Organisation",
+    "prompt": "Amaury Sport Organisation originated in",
+    "answer": "France",
+    "answer_ids": [
+      9625
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Michel Portal",
+    "prompt": "Michel Portal speaks",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Cape Verde",
+    "prompt": "The official language of Cape Verde is",
+    "answer": "Portuguese",
+    "answer_ids": [
+      42188
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Paul Huet",
+    "prompt": "Paul Huet expired at",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Genrikh Sapgir",
+    "prompt": "Genrikh Sapgir holds a citizenship from",
+    "answer": "Russia",
+    "answer_ids": [
+      8359
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Gerd Dudek",
+    "prompt": "What does Gerd Dudek play? They play",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Rose Tremain",
+    "prompt": "Rose Tremain writes in",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "McCuddin Mountains",
+    "prompt": "McCuddin Mountains, in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Rokudenashi Blues",
+    "prompt": "Rokudenashi Blues, from",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Steve Gadd",
+    "prompt": "Steve Gadd, who plays",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "The Holy Fire",
+    "prompt": "The Holy Fire formed in",
+    "answer": "Detroit",
+    "answer_ids": [
+      19761
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Cartoon Sushi",
+    "prompt": "Cartoon Sushi premieres on",
+    "answer": "MTV",
+    "answer_ids": [
+      61099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Yasuyuki Kase",
+    "prompt": "Yasuyuki Kase, a citizen of",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Bernard Blier",
+    "prompt": "Bernard Blier, speaker of",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Miltos Sachtouris",
+    "prompt": "The profession of Miltos Sachtouris is",
+    "answer": "poet",
+    "answer_ids": [
+      39260
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Fiat 4 HP",
+    "prompt": "Fiat 4 HP, created by",
+    "answer": "Fiat",
+    "answer_ids": [
+      69299
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Sviatoslav Knushevitsky",
+    "prompt": "Sviatoslav Knushevitsky died in",
+    "answer": "Moscow",
+    "answer_ids": [
+      22415
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "V. Shantaram",
+    "prompt": "V. Shantaram's life ended in",
+    "answer": "Mumbai",
+    "answer_ids": [
+      34712
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Toyota GT-86",
+    "prompt": "Toyota GT-86, produced by",
+    "answer": "Toyota",
+    "answer_ids": [
+      29200
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Austkampane Hills",
+    "prompt": "Austkampane Hills, in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "brunost",
+    "prompt": "brunost, that was developed in",
+    "answer": "Norway",
+    "answer_ids": [
+      31503
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Pattie Brooks",
+    "prompt": "Pattie Brooks performs",
+    "answer": "disco",
+    "answer_ids": [
+      53869
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "J-pop",
+    "prompt": "J-pop was from",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Tierney Peninsula",
+    "prompt": "Tierney Peninsula belongs to the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Carlos Duarte Costa",
+    "prompt": "Carlos Duarte Costa holds a citizenship from",
+    "answer": "Brazil",
+    "answer_ids": [
+      15948
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Ariake Coliseum",
+    "prompt": "Ariake Coliseum, in",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Big Daddy Weave",
+    "prompt": "Big Daddy Weave was created in",
+    "answer": "Mobile",
+    "answer_ids": [
+      13411
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "He & She",
+    "prompt": "He & She premieres on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Imperial Trans-Antarctic Expedition",
+    "prompt": "Imperial Trans-Antarctic Expedition belongs to the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Brad Thiessen",
+    "prompt": "Brad Thiessen plays as",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Volvo 300 Series",
+    "prompt": "Volvo 300 Series, produced by",
+    "answer": "Volvo",
+    "answer_ids": [
+      67252
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Andreas Peter Bernstorff",
+    "prompt": "Andreas Peter Bernstorff used to work in",
+    "answer": "Copenhagen",
+    "answer_ids": [
+      63061
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Vanessa Ray",
+    "prompt": "The profession of Vanessa Ray is",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Larry Ridley",
+    "prompt": "Larry Ridley, who plays",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Gianni Ferrio",
+    "prompt": "Gianni Ferrio has a citizenship from",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Georges Marchal",
+    "prompt": "The native language of Georges Marchal is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Lavonte David",
+    "prompt": "Lavonte David plays as",
+    "answer": "linebacker",
+    "answer_ids": [
+      47700
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Man, Moment, Machine",
+    "prompt": "Man, Moment, Machine is to debut on",
+    "answer": "History",
+    "answer_ids": [
+      11099
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Muhammad Ali",
+    "prompt": "Muhammad Ali speaks",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Aram Khachaturian",
+    "prompt": "Aram Khachaturian died in",
+    "answer": "Moscow",
+    "answer_ids": [
+      22415
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Giovanni Battista Ricci",
+    "prompt": "Giovanni Battista Ricci passed away at",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Bernard Menez",
+    "prompt": "The mother tongue of Bernard Menez is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "George Edmund Street",
+    "prompt": "George Edmund Street's life ended in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Zelzal-2",
+    "prompt": "Zelzal-2 is developed by",
+    "answer": "Iran",
+    "answer_ids": [
+      10259
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Suzuki GSX-R1000",
+    "prompt": "Suzuki GSX-R1000 is produced by",
+    "answer": "Suzuki",
+    "answer_ids": [
+      55746
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Leo X",
+    "prompt": "Leo X succumbed at",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Oliver Makor",
+    "prompt": "Oliver Makor, who plays the position",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Laure Duthilleul",
+    "prompt": "Laure Duthilleul speaks the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Givers",
+    "prompt": "Givers was founded in",
+    "answer": "Lafayette",
+    "answer_ids": [
+      77181
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Sally Seltmann",
+    "prompt": "Sally Seltmann, who has a citizenship from",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Davis Station",
+    "prompt": "Davis Station is a part of the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Niyi Osundare",
+    "prompt": "The profession of Niyi Osundare is",
+    "answer": "poet",
+    "answer_ids": [
+      39260
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Nino Taranto",
+    "prompt": "Nino Taranto is native to",
+    "answer": "Naples",
+    "answer_ids": [
+      82621
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Chick Corea",
+    "prompt": "Chick Corea performs",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Alfred Capus",
+    "prompt": "Alfred Capus is a native speaker of",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Peter Frederik Suhm",
+    "prompt": "Peter Frederik Suhm worked in",
+    "answer": "Copenhagen",
+    "answer_ids": [
+      63061
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Brian Paddick",
+    "prompt": "Brian Paddick found employment in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Chris Brochu",
+    "prompt": "Chris Brochu's profession is a",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Rebecca Solomon",
+    "prompt": "Rebecca Solomon died in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Fiat Uno",
+    "prompt": "Fiat Uno, produced by",
+    "answer": "Fiat",
+    "answer_ids": [
+      69299
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Carl H. Brans",
+    "prompt": "Carl H. Brans is originally from",
+    "answer": "Dallas",
+    "answer_ids": [
+      18542
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Faris Haroun",
+    "prompt": "Which position does Faris Haroun play? They play as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Jonathan Tunick",
+    "prompt": "Jonathan Tunick plays",
+    "answer": "musical",
+    "answer_ids": [
+      17795
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Mika Pohjola",
+    "prompt": "What does Mika Pohjola play? They play",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Kimberley Cooper",
+    "prompt": "Kimberley Cooper is originally from",
+    "answer": "Sydney",
+    "answer_ids": [
+      21273
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Locas de amor",
+    "prompt": "Locas de amor from",
+    "answer": "Argentina",
+    "answer_ids": [
+      31064
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Tohpati",
+    "prompt": "What does Tohpati play? They play",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Kill Rock Stars",
+    "prompt": "Kill Rock Stars was founded in",
+    "answer": "Olympia",
+    "answer_ids": [
+      95729
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Jacintha Abisheganaden",
+    "prompt": "Jacintha Abisheganaden performs",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Knut Kristiansen",
+    "prompt": "What does Knut Kristiansen play? They play",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Sequence Hills",
+    "prompt": "Sequence Hills is located in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "James Kinley",
+    "prompt": "James Kinley is a citizen of",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Mark Sanchez",
+    "prompt": "Which position does Mark Sanchez play? They play as",
+    "answer": "quarterback",
+    "answer_ids": [
+      19481
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Assis Chateaubriand",
+    "prompt": "Assis Chateaubriand, who holds a citizenship from",
+    "answer": "Brazil",
+    "answer_ids": [
+      15948
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Family Affair",
+    "prompt": "Family Affair was released on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Wright Inlet",
+    "prompt": "Wright Inlet is in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Belize",
+    "prompt": "In Belize, the language spoken is",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Jack Cassidy",
+    "prompt": "Jack Cassidy died in the city of",
+    "answer": "Hollywood",
+    "answer_ids": [
+      17236
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Piers Morgan Tonight",
+    "prompt": "Piers Morgan Tonight debuted on",
+    "answer": "CNN",
+    "answer_ids": [
+      19769
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Southern Savonia",
+    "prompt": "Southern Savonia, which is located in",
+    "answer": "Finland",
+    "answer_ids": [
+      36255
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Suzy Vernon",
+    "prompt": "Suzy Vernon spoke the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "John Webber",
+    "prompt": "John Webber passed away in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Lupo Alberto",
+    "prompt": "Lupo Alberto was created in",
+    "answer": "Italy",
+    "answer_ids": [
+      15344
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "BMW X Models",
+    "prompt": "BMW X Models is created by",
+    "answer": "BMW",
+    "answer_ids": [
+      29764
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Tony Gilroy",
+    "prompt": "Tony Gilroy is known for performing",
+    "answer": "thriller",
+    "answer_ids": [
+      53361
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Demon Hunter",
+    "prompt": "Demon Hunter formed in",
+    "answer": "Seattle",
+    "answer_ids": [
+      16355
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "My Friend Tony",
+    "prompt": "My Friend Tony premiered on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Jean Reno",
+    "prompt": "The native language of Jean Reno is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Blanchette Brunoy",
+    "prompt": "Blanchette Brunoy spoke the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Iruma Air Base",
+    "prompt": "Iruma Air Base, located in",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Marc Fitzpatrick",
+    "prompt": "Which position does Marc Fitzpatrick play? They play as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Jan Amora",
+    "prompt": "Jan Amora is located in the country of",
+    "answer": "Ethiopia",
+    "answer_ids": [
+      59357
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Tenchi Universe",
+    "prompt": "Tenchi Universe, created in",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Russians in Ukraine",
+    "prompt": "Russians in Ukraine, speaker of",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Boom Crash Opera",
+    "prompt": "Boom Crash Opera, created in",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Sangamam",
+    "prompt": "Sangamam was developed in",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Ray Copeland",
+    "prompt": "Ray Copeland plays",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Gueuze",
+    "prompt": "Gueuze originated in",
+    "answer": "Belgium",
+    "answer_ids": [
+      32961
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Carlos Rodon",
+    "prompt": "Carlos Rodon plays in the position of",
+    "answer": "pitcher",
+    "answer_ids": [
+      40970
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Adele King",
+    "prompt": "Adele King, a citizen of",
+    "answer": "Ireland",
+    "answer_ids": [
+      14648
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Kingdom of the Lombards",
+    "prompt": "The official language of Kingdom of the Lombards is",
+    "answer": "Latin",
+    "answer_ids": [
+      19458
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Fiji",
+    "prompt": "The law in Fiji declares the language",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Rutford Ice Stream",
+    "prompt": "Rutford Ice Stream is a part of the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "BC Apollo",
+    "prompt": "BC Apollo, that was created in",
+    "answer": "Amsterdam",
+    "answer_ids": [
+      37741
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Barry Creyton",
+    "prompt": "Barry Creyton has a citizenship from",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Akshay Kumar Boral",
+    "prompt": "Akshay Kumar Boral works as",
+    "answer": "poet",
+    "answer_ids": [
+      39260
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Frank Kimbrough",
+    "prompt": "Frank Kimbrough performs",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Gmina Sorkwity",
+    "prompt": "Gmina Sorkwity, in",
+    "answer": "Poland",
+    "answer_ids": [
+      27602
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Camille Pin",
+    "prompt": "Camille Pin was originally from",
+    "answer": "Nice",
+    "answer_ids": [
+      28859
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Yunjin Kim",
+    "prompt": "The language used by Yunjin Kim is",
+    "answer": "Korean",
+    "answer_ids": [
+      16134
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Aleksejs Saramotins",
+    "prompt": "Aleksejs Saramotins, who holds a citizenship from",
+    "answer": "Latvia",
+    "answer_ids": [
+      78158
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Chevrolet Aveo T200",
+    "prompt": "Chevrolet Aveo T200 is created by",
+    "answer": "Chevrolet",
+    "answer_ids": [
+      42377
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Prudentius",
+    "prompt": "Prudentius, who has a citizenship from",
+    "answer": "Spain",
+    "answer_ids": [
+      17689
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Nodame Cantabile",
+    "prompt": "Nodame Cantabile, that was formulated in",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Ernesto Lazzatti",
+    "prompt": "Which position does Ernesto Lazzatti play? They play as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Armored Fleet Dairugger XV",
+    "prompt": "Armored Fleet Dairugger XV, that originated in",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "PGM-11 Redstone",
+    "prompt": "PGM-11 Redstone, developed by",
+    "answer": "Chrysler",
+    "answer_ids": [
+      63935
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Charles du Fresne, sieur du Cange",
+    "prompt": "Charles du Fresne, sieur du Cange writes in",
+    "answer": "Latin",
+    "answer_ids": [
+      19458
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Mapple Glacier",
+    "prompt": "Mapple Glacier is in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Charles, Prince of Wales",
+    "prompt": "Charles, Prince of Wales was employed in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Suzuki Ertiga",
+    "prompt": "Suzuki Ertiga, produced by",
+    "answer": "Suzuki",
+    "answer_ids": [
+      55746
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Honda ST1300",
+    "prompt": "Honda ST1300, produced by",
+    "answer": "Honda",
+    "answer_ids": [
+      28887
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Francesco Bolzoni",
+    "prompt": "Francesco Bolzoni plays in the position of",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Chevrolet Malibu",
+    "prompt": "Chevrolet Malibu is developed by",
+    "answer": "Chevrolet",
+    "answer_ids": [
+      42377
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Elizabeth Butler-Sloss, Baroness Butler-Sloss",
+    "prompt": "Elizabeth Butler-Sloss, Baroness Butler-Sloss took up work in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "George V Coast",
+    "prompt": "George V Coast is a part of the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Capolago",
+    "prompt": "Capolago, which is located in",
+    "answer": "Switzerland",
+    "answer_ids": [
+      29121
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Growing Up Fisher",
+    "prompt": "Growing Up Fisher was originally aired on",
+    "answer": "NBC",
+    "answer_ids": [
+      23521
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Tomomi Kasai",
+    "prompt": "Tomomi Kasai was born in",
+    "answer": "Tokyo",
+    "answer_ids": [
+      26194
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Dodge Lancer",
+    "prompt": "Dodge Lancer, created by",
+    "answer": "Dodge",
+    "answer_ids": [
+      42881
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Charles Louis Alphonse Laveran",
+    "prompt": "Charles Louis Alphonse Laveran passed away in",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Free National Movement",
+    "prompt": "Free National Movement is located in",
+    "answer": "Bahamas",
+    "answer_ids": [
+      83129
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Hanoi",
+    "prompt": "Hanoi is a part of the continent of",
+    "answer": "Asia",
+    "answer_ids": [
+      13622
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Haruna Ishola",
+    "prompt": "Haruna Ishola, who holds a citizenship from",
+    "answer": "Nigeria",
+    "answer_ids": [
+      28158
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Silk Stalkings",
+    "prompt": "Silk Stalkings is to debut on",
+    "answer": "CBS",
+    "answer_ids": [
+      24029
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Dominion",
+    "prompt": "Dominion that was founded in",
+    "answer": "Toronto",
+    "answer_ids": [
+      14632
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Infiniti QX",
+    "prompt": "Infiniti QX is produced by",
+    "answer": "Nissan",
+    "answer_ids": [
+      41881
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Minoru Yasui",
+    "prompt": "Minoru Yasui succumbed at",
+    "answer": "Denver",
+    "answer_ids": [
+      22117
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Lani Misalucha",
+    "prompt": "Lani Misalucha, who has a citizenship from",
+    "answer": "Philippines",
+    "answer_ids": [
+      25296
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Sydney Peace Prize",
+    "prompt": "Sydney Peace Prize is located in",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Fully Integrated Robotised Engine",
+    "prompt": "Fully Integrated Robotised Engine is produced by",
+    "answer": "Fiat",
+    "answer_ids": [
+      69299
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Arthur Meighen",
+    "prompt": "Arthur Meighen used to work in",
+    "answer": "Ottawa",
+    "answer_ids": [
+      32166
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Thomas Storrow Brown",
+    "prompt": "Thomas Storrow Brown lost their life at",
+    "answer": "Montreal",
+    "answer_ids": [
+      29513
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Caslano",
+    "prompt": "The official language of Caslano is",
+    "answer": "Italian",
+    "answer_ids": [
+      14811
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Yakubu Gowon",
+    "prompt": "The occupation of Yakubu Gowon is",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Toyota Mark II",
+    "prompt": "Toyota Mark II is created by",
+    "answer": "Toyota",
+    "answer_ids": [
+      29200
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Nova ScienceNow",
+    "prompt": "Nova ScienceNow debuted on",
+    "answer": "PBS",
+    "answer_ids": [
+      59045
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Orpheus Island National Park",
+    "prompt": "Orpheus Island National Park, which is located in",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Valspar",
+    "prompt": "Valspar, that originated in",
+    "answer": "Boston",
+    "answer_ids": [
+      10196
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Mount Boreas",
+    "prompt": "Mount Boreas is located in",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Hamina",
+    "prompt": "The law in Hamina declares the language",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Simian Mobile Disco",
+    "prompt": "Simian Mobile Disco was created in",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Lake Vanda",
+    "prompt": "Lake Vanda belongs to the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Bunda District",
+    "prompt": "Bunda District, in",
+    "answer": "Tanzania",
+    "answer_ids": [
+      68794
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Glenn Hoddle",
+    "prompt": "Glenn Hoddle plays as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Eduard Marxsen",
+    "prompt": "Eduard Marxsen worked in the city of",
+    "answer": "Hamburg",
+    "answer_ids": [
+      50462
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Yona Friedman",
+    "prompt": "Yona Friedman originated from",
+    "answer": "Budapest",
+    "answer_ids": [
+      69595
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "I Loves You, Porgy",
+    "prompt": "I Loves You, Porgy is known for performing",
+    "answer": "opera",
+    "answer_ids": [
+      42416
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Keen Johnson",
+    "prompt": "Keen Johnson, who works as",
+    "answer": "journalist",
+    "answer_ids": [
+      22825
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "J-Ax",
+    "prompt": "J-Ax was native to",
+    "answer": "Milan",
+    "answer_ids": [
+      38755
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Ivana Baquero",
+    "prompt": "Ivana Baquero speaks",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Marek Edelman",
+    "prompt": "Marek Edelman worked in the city of",
+    "answer": "Warsaw",
+    "answer_ids": [
+      72176
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Raymond Depardon",
+    "prompt": "Raymond Depardon, a native",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "John Sartain",
+    "prompt": "John Sartain expired at",
+    "answer": "Philadelphia",
+    "answer_ids": [
+      19335
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "West Beirut",
+    "prompt": "West Beirut, created in",
+    "answer": "Lebanon",
+    "answer_ids": [
+      39271
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Quartz Hills",
+    "prompt": "Quartz Hills belongs to the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Le Locle",
+    "prompt": "The law in Le Locle declares the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Edgeworth David",
+    "prompt": "Edgeworth David was employed in",
+    "answer": "Sydney",
+    "answer_ids": [
+      21273
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Rossano Brazzi",
+    "prompt": "Rossano Brazzi writes in",
+    "answer": "Italian",
+    "answer_ids": [
+      14811
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "Sweet Savage",
+    "prompt": "Sweet Savage formed in",
+    "answer": "Belfast",
+    "answer_ids": [
+      54239
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Porsche 962",
+    "prompt": "Porsche 962 is produced by",
+    "answer": "Porsche",
+    "answer_ids": [
+      50021
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Selbu",
+    "prompt": "Selbu is located in the country of",
+    "answer": "Norway",
+    "answer_ids": [
+      31503
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Kad Merad",
+    "prompt": "The native language of Kad Merad is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Placido Costanzi",
+    "prompt": "Placido Costanzi originated from",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Bernhard Eunom Philippi",
+    "prompt": "Bernhard Eunom Philippi is a citizen of",
+    "answer": "Chile",
+    "answer_ids": [
+      33000
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "PLDT",
+    "prompt": "PLDT was founded in",
+    "answer": "Manila",
+    "answer_ids": [
+      56564
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Malta",
+    "prompt": "In Malta, the language spoken is",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Renault Trafic",
+    "prompt": "Renault Trafic is a product of",
+    "answer": "Renault",
+    "answer_ids": [
+      66331
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Barbara Dennerlein",
+    "prompt": "Barbara Dennerlein, who plays",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Wilfrid Laurier",
+    "prompt": "Wilfrid Laurier took up work in",
+    "answer": "Ottawa",
+    "answer_ids": [
+      32166
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Ole Mathisen",
+    "prompt": "Ole Mathisen performs",
+    "answer": "jazz",
+    "answer_ids": [
+      33897
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "Jorum Glacier",
+    "prompt": "Jorum Glacier belongs to the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Itta of Metz",
+    "prompt": "Itta of Metz has a citizenship from",
+    "answer": "Belgium",
+    "answer_ids": [
+      32961
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Golgo 13",
+    "prompt": "Golgo 13, that was created in",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Gianni Agnelli",
+    "prompt": "Gianni Agnelli used to work in",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "death of Ali Abdulhadi Mushaima",
+    "prompt": "death of Ali Abdulhadi Mushaima is a citizen of",
+    "answer": "Bahrain",
+    "answer_ids": [
+      65639
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Nikki Webster",
+    "prompt": "Nikki Webster, who holds a citizenship from",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Peter Kropotkin",
+    "prompt": "The native language of Peter Kropotkin is",
+    "answer": "Russian",
+    "answer_ids": [
+      8522
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Josef Bohuslav Foerster",
+    "prompt": "Josef Bohuslav Foerster was employed in",
+    "answer": "Prague",
+    "answer_ids": [
+      67289
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Steven Mercurio",
+    "prompt": "The profession of Steven Mercurio is",
+    "answer": "composer",
+    "answer_ids": [
+      39450
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Toulouse",
+    "prompt": "Toulouse, in",
+    "answer": "Europe",
+    "answer_ids": [
+      4505
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Alice Furlong",
+    "prompt": "Alice Furlong, a citizen of",
+    "answer": "Ireland",
+    "answer_ids": [
+      14648
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "The Sopranos",
+    "prompt": "The Sopranos premiered on",
+    "answer": "HBO",
+    "answer_ids": [
+      42878
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Alfred Marie-Jeanne",
+    "prompt": "Alfred Marie-Jeanne spoke the language",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Leopold Okulicki",
+    "prompt": "Leopold Okulicki passed away at",
+    "answer": "Moscow",
+    "answer_ids": [
+      22415
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Fermin",
+    "prompt": "Fermin speaks the language",
+    "answer": "Spanish",
+    "answer_ids": [
+      15154
+    ],
+    "relation": "P1412"
+  },
+  {
+    "subject": "John Dee",
+    "prompt": "John Dee succumbed at",
+    "answer": "Surrey",
+    "answer_ids": [
+      66964
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Dharmatma",
+    "prompt": "Dharmatma, that was formulated in",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Bloodshot Records",
+    "prompt": "Bloodshot Records, created in",
+    "answer": "Chicago",
+    "answer_ids": [
+      10557
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Francesco Foscari",
+    "prompt": "Francesco Foscari originated from",
+    "answer": "Venice",
+    "answer_ids": [
+      55650
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Iago Falque",
+    "prompt": "Iago Falque, who plays the position",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Kaustinen",
+    "prompt": "The law in Kaustinen declares the language",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Gustave Le Gray",
+    "prompt": "The occupation of Gustave Le Gray is",
+    "answer": "photographer",
+    "answer_ids": [
+      28767
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Microsoap",
+    "prompt": "Microsoap debuted on",
+    "answer": "BBC",
+    "answer_ids": [
+      18096
+    ],
+    "relation": "P449"
+  },
+  {
+    "subject": "Rosa Luxemburg",
+    "prompt": "Rosa Luxemburg was employed in",
+    "answer": "Berlin",
+    "answer_ids": [
+      19846
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Cadillac Fleetwood Brougham",
+    "prompt": "Cadillac Fleetwood Brougham is created by",
+    "answer": "Cadillac",
+    "answer_ids": [
+      77495
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Olaus Murie",
+    "prompt": "Olaus Murie died at",
+    "answer": "Moose",
+    "answer_ids": [
+      68128
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Peter Jason",
+    "prompt": "Peter Jason's profession is an",
+    "answer": "actor",
+    "answer_ids": [
+      12089
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Georges Duhamel",
+    "prompt": "Georges Duhamel was originally from",
+    "answer": "Paris",
+    "answer_ids": [
+      12095
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Crownies",
+    "prompt": "Crownies was formulated in",
+    "answer": "Australia",
+    "answer_ids": [
+      8330
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "province of Japan",
+    "prompt": "province of Japan, which is located in",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "People's Party for Freedom and Democracy",
+    "prompt": "People's Party for Freedom and Democracy is located in",
+    "answer": "Netherlands",
+    "answer_ids": [
+      25662
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Antonio Candreva",
+    "prompt": "Antonio Candreva plays as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Bernardo Bellotto",
+    "prompt": "Bernardo Bellotto is native to",
+    "answer": "Venice",
+    "answer_ids": [
+      55650
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Carlos Valderrama",
+    "prompt": "Carlos Valderrama plays as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Veleka Ridge",
+    "prompt": "Veleka Ridge belongs to the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Niue",
+    "prompt": "In Niue, an official language is",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "National Congress of Brasil",
+    "prompt": "National Congress of Brasil is located in",
+    "answer": "Brazil",
+    "answer_ids": [
+      15948
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Ameen Sayani",
+    "prompt": "Ameen Sayani is a citizen of",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Zeds Dead",
+    "prompt": "Zeds Dead, that was created in",
+    "answer": "Toronto",
+    "answer_ids": [
+      14632
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Savonlinna",
+    "prompt": "In Savonlinna, an official language is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Van der Graaf Generator",
+    "prompt": "Van der Graaf Generator that was founded in",
+    "answer": "Manchester",
+    "answer_ids": [
+      19361
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Oseberg oil field",
+    "prompt": "Oseberg oil field is located in the country of",
+    "answer": "Norway",
+    "answer_ids": [
+      31503
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Jaane Bhi Do Yaaro",
+    "prompt": "Jaane Bhi Do Yaaro was formulated in",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Nicholas John Hannen",
+    "prompt": "The profession of Nicholas John Hannen is",
+    "answer": "diplomat",
+    "answer_ids": [
+      67950
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "William Duesbury",
+    "prompt": "William Duesbury died at",
+    "answer": "Derby",
+    "answer_ids": [
+      45773
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Aimo Cajander",
+    "prompt": "Aimo Cajander worked in",
+    "answer": "Helsinki",
+    "answer_ids": [
+      76334
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Paruyr Sevak",
+    "prompt": "The occupation of Paruyr Sevak is",
+    "answer": "poet",
+    "answer_ids": [
+      39260
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Harishchandrachi Factory",
+    "prompt": "Harishchandrachi Factory, that was from",
+    "answer": "India",
+    "answer_ids": [
+      6747
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Semana",
+    "prompt": "Semana, created in",
+    "answer": "Colombia",
+    "answer_ids": [
+      38033
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Douglas Peaks",
+    "prompt": "Douglas Peaks belongs to the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Jacques Dumesnil",
+    "prompt": "Jacques Dumesnil, speaker of",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Chevrolet El Camino",
+    "prompt": "Chevrolet El Camino, developed by",
+    "answer": "Chevrolet",
+    "answer_ids": [
+      42377
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Ferrari Daytona",
+    "prompt": "Ferrari Daytona, developed by",
+    "answer": "Ferrari",
+    "answer_ids": [
+      45753
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Philip Walsingham Sergeant",
+    "prompt": "Philip Walsingham Sergeant was native to",
+    "answer": "London",
+    "answer_ids": [
+      7148
+    ],
+    "relation": "P19"
+  },
+  {
+    "subject": "Adam Sandler",
+    "prompt": "The native language of Adam Sandler is",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Ostava",
+    "prompt": "Ostava, that originated in",
+    "answer": "Bulgaria",
+    "answer_ids": [
+      58719
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Nissan 370Z",
+    "prompt": "Nissan 370Z is produced by",
+    "answer": "Nissan",
+    "answer_ids": [
+      41881
+    ],
+    "relation": "P176"
+  },
+  {
+    "subject": "Charles Herbert Allen",
+    "prompt": "The occupation of Charles Herbert Allen is",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Kieran Millan",
+    "prompt": "Which position does Kieran Millan play? They play as",
+    "answer": "goaltender",
+    "answer_ids": [
+      79622,
+      1659
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Dietrich Eckart",
+    "prompt": "Dietrich Eckart's profession is a",
+    "answer": "politician",
+    "answer_ids": [
+      35938
+    ],
+    "relation": "P106"
+  },
+  {
+    "subject": "Denis Robert",
+    "prompt": "Denis Robert, a native",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P103"
+  },
+  {
+    "subject": "Sakichi Toyoda",
+    "prompt": "Sakichi Toyoda, a citizen of",
+    "answer": "Japan",
+    "answer_ids": [
+      6323
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Giovanni Lanfranco",
+    "prompt": "Giovanni Lanfranco passed away in",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P20"
+  },
+  {
+    "subject": "Versoix",
+    "prompt": "The official language of Versoix is",
+    "answer": "French",
+    "answer_ids": [
+      8585
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Raseborg",
+    "prompt": "In Raseborg, an official language is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Tim Raines",
+    "prompt": "Tim Raines plays in the position of",
+    "answer": "outfielder",
+    "answer_ids": [
+      66337,
+      261
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Antonio Comi",
+    "prompt": "Which position does Antonio Comi play? They play as",
+    "answer": "midfielder",
+    "answer_ids": [
+      43967
+    ],
+    "relation": "P413"
+  },
+  {
+    "subject": "Eisley",
+    "prompt": "Eisley, that originated in",
+    "answer": "Tyler",
+    "answer_ids": [
+      31220
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Faema",
+    "prompt": "Faema, that originated in",
+    "answer": "Milan",
+    "answer_ids": [
+      38755
+    ],
+    "relation": "P740"
+  },
+  {
+    "subject": "Linor Abargil",
+    "prompt": "Linor Abargil is a citizen of",
+    "answer": "Israel",
+    "answer_ids": [
+      6778
+    ],
+    "relation": "P27"
+  },
+  {
+    "subject": "Antim Peak",
+    "prompt": "Antim Peak belongs to the continent of",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Romano Prodi",
+    "prompt": "Romano Prodi used to work in",
+    "answer": "Rome",
+    "answer_ids": [
+      21718
+    ],
+    "relation": "P937"
+  },
+  {
+    "subject": "Main Hoon Na",
+    "prompt": "Main Hoon Na, who plays",
+    "answer": "thriller",
+    "answer_ids": [
+      53361
+    ],
+    "relation": "P136"
+  },
+  {
+    "subject": "VR warehouses",
+    "prompt": "VR warehouses, in",
+    "answer": "Finland",
+    "answer_ids": [
+      36255
+    ],
+    "relation": "P17"
+  },
+  {
+    "subject": "Kuopio",
+    "prompt": "In Kuopio, an official language is",
+    "answer": "Finnish",
+    "answer_ids": [
+      57853
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Alderney",
+    "prompt": "In Alderney, an official language is",
+    "answer": "English",
+    "answer_ids": [
+      6364
+    ],
+    "relation": "P37"
+  },
+  {
+    "subject": "Vengaboys",
+    "prompt": "Vengaboys, formulated in",
+    "answer": "Netherlands",
+    "answer_ids": [
+      25662
+    ],
+    "relation": "P495"
+  },
+  {
+    "subject": "Handel Ice Piedmont",
+    "prompt": "Handel Ice Piedmont is located in the continent",
+    "answer": "Antarctica",
+    "answer_ids": [
+      71687
+    ],
+    "relation": "P30"
+  },
+  {
+    "subject": "Orest Subtelny",
+    "prompt": "Orest Subtelny, who has a citizenship from",
+    "answer": "Canada",
+    "answer_ids": [
+      6864
+    ],
+    "relation": "P27"
+  }
+]

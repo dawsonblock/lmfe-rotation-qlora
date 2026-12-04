@@ -1,0 +1,113 @@
+{
+  "interventions": {
+    "train_candidates": {
+      "n": 96,
+      "normal": 0,
+      "aligned": 20,
+      "shuffled": 12
+    },
+    "heldout_candidates": {
+      "n": 47,
+      "normal": 0,
+      "aligned": 9,
+      "shuffled": 7
+    }
+  },
+  "training_examples": 20,
+  "training_completed": true,
+  "counts": {
+    "baseline": {
+      "train_original": 0,
+      "train_reworded": 9,
+      "heldout_original": 0,
+      "heldout_reworded": 11,
+      "fresh": 491
+    },
+    "answers-7141": {
+      "train_original": 8,
+      "train_reworded": 10,
+      "heldout_original": 0,
+      "heldout_reworded": 0,
+      "fresh": 490
+    },
+    "aligned-7141": {
+      "train_original": 8,
+      "train_reworded": 10,
+      "heldout_original": 0,
+      "heldout_reworded": 0,
+      "fresh": 490
+    },
+    "answers-7142": {
+      "train_original": 7,
+      "train_reworded": 10,
+      "heldout_original": 1,
+      "heldout_reworded": 1,
+      "fresh": 490
+    },
+    "aligned-7142": {
+      "train_original": 7,
+      "train_reworded": 10,
+      "heldout_original": 1,
+      "heldout_reworded": 1,
+      "fresh": 489
+    },
+    "answers-7143": {
+      "train_original": 8,
+      "train_reworded": 10,
+      "heldout_original": 0,
+      "heldout_reworded": 0,
+      "fresh": 491
+    },
+    "aligned-7143": {
+      "train_original": 8,
+      "train_reworded": 10,
+      "heldout_original": 0,
+      "heldout_reworded": 0,
+      "fresh": 491
+    }
+  },
+  "differences": {
+    "train_original": {
+      "points": 0.0,
+      "paired_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "train_reworded": {
+      "points": 0.0,
+      "paired_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "heldout_original": {
+      "points": 0.0,
+      "paired_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "heldout_reworded": {
+      "points": 0.0,
+      "paired_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "fresh": {
+      "points": -0.034904013961605584,
+      "paired_ci95": [
+        -0.10471204188481677,
+        0.0
+      ]
+    }
+  },
+  "group_sizes": {
+    "train_original": 20,
+    "train_reworded": 20,
+    "heldout_original": 47,
+    "heldout_reworded": 47,
+    "fresh": 955
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "fit": 228,
+  "rank": 227,
+  "validation": 67,
+  "test_screened": 2715,
+  "test_jointly_recalled": 296,
+  "test_pairs": 293,
+  "relations_with_pairs": {
+    "P103": 72,
+    "P17": 20,
+    "P176": 83,
+    "P19": 2,
+    "P27": 63,
+    "P30": 24,
+    "P37": 11,
+    "P449": 6,
+    "P495": 5,
+    "P937": 7
+  },
+  "validated_pairs": 784,
+  "selection": {
+    "selected": [
+      22,
+      15
+    ],
+    "new_blocks": [
+      22,
+      15
+    ],
+    "previous": [
+      9,
+      5
+    ]
+  },
+  "validation_scores": {
+    "d22-r15": 19,
+    "d9-r5": 14
+  },
+  "top_validation": [
+    {
+      "donor": 22,
+      "recipient": 15,
+      "correct": 19,
+      "n": 67
+    },
+    {
+      "donor": 25,
+      "recipient": 12,
+      "correct": 19,
+      "n": 67
+    },
+    {
+      "donor": 25,
+      "recipient": 14,
+      "correct": 19,
+      "n": 67
+    },
+    {
+      "donor": 26,
+      "recipient": 12,
+      "correct": 19,
+      "n": 67
+    },
+    {
+      "donor": 24,
+      "recipient": 12,
+      "correct": 18,
+      "n": 67
+    },
+    {
+      "donor": 25,
+      "recipient": 13,
+      "correct": 18,
+      "n": 67
+    },
+    {
+      "donor": 25,
+      "recipient": 15,
+      "correct": 18,
+      "n": 67
+    },
+    {
+      "donor": 26,
+      "recipient": 13,
+      "correct": 18,
+      "n": 67
+    },
+    {
+      "donor": 26,
+      "recipient": 16,
+      "correct": 18,
+      "n": 67
+    },
+    {
+      "donor": 10,
+      "recipient": 5,
+      "correct": 17,
+      "n": 67
+    },
+    {
+      "donor": 26,
+      "recipient": 11,
+      "correct": 17,
+      "n": 67
+    },
+    {
+      "donor": 26,
+      "recipient": 14,
+      "correct": 17,
+      "n": 67
+    }
+  ],
+  "test": {
+    "d22-r15": {
+      "aligned": 47,
+      "shuffled": 4,
+      "random": 3,
+      "self": 83,
+      "no_swap": 0,
+      "identity": 0
+    },
+    "d9-r5": {
+      "aligned": 60,
+      "shuffled": 1,
+      "random": 3,
+      "self": 84,
+      "no_swap": 0,
+      "identity": 0
+    }
+  },
+  "checks": {
+    "d22-r15": {
+      "identity_same_argmax": 292,
+      "unchanged_recipient_answer": 292
+    },
+    "d9-r5": {
+      "identity_same_argmax": 292,
+      "unchanged_recipient_answer": 292
+    }
+  },
+  "paired_vs_previous": {
+    "d22-r15": {
+      "gained": 15,
+      "lost": 28
+    },
+    "d9-r5": {
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "prior_subject_overlap": 0,
+  "fixed_probes": {
+    "d1-r1": {
+      "aligned": 31,
+      "shuffled": 7,
+      "self": 53,
+      "no_swap": 0
+    },
+    "d3-r7": {
+      "aligned": 30,
+      "shuffled": 5,
+      "self": 87,
+      "no_swap": 0
+    },
+    "d13-r13": {
+      "aligned": 50,
+      "shuffled": 2,
+      "self": 78,
+      "no_swap": 0
+    },
+    "d17-r9": {
+      "aligned": 52,
+      "shuffled": 2,
+      "self": 83,
+      "no_swap": 0
+    },
+    "d21-r21": {
+      "aligned": 21,
+      "shuffled": 0,
+      "self": 42,
+      "no_swap": 0
+    },
+    "d27-r27": {
+      "aligned": 0,
+      "shuffled": 0,
+      "self": 0,
+      "no_swap": 0
+    }
+  },
+  "replay_argmax_agreement": {
+    "d22-r15": {
+      "aligned": 293,
+      "shuffled": 293,
+      "self": 293,
+      "no_swap": 293
+    },
+    "d9-r5": {
+      "aligned": 293,
+      "shuffled": 293,
+      "self": 293,
+      "no_swap": 293
+    }
+  },
+  "replay_scores": {
+    "d22-r15": {
+      "aligned": 47,
+      "shuffled": 4,
+      "self": 83,
+      "no_swap": 0
+    },
+    "d9-r5": {
+      "aligned": 60,
+      "shuffled": 1,
+      "self": 84,
+      "no_swap": 0
+    }
+  },
+  "replay_unswapped_recall": {
+    "donor": 293,
+    "recipient": 292
+  },
+  "replay_subjects": 293
+}

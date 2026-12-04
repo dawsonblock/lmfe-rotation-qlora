@@ -1,0 +1,1 @@
+{"seed": 7141, "arm": "answers", "initial_adapter_sha256": "ff1c24d74a97b74596e293139b131f285238147de37532e6db6eaf6b8dc818d3", "history": [{"epoch": 1, "ce": 3.334362021692983, "state_loss": null}, {"epoch": 2, "ce": 3.055838149744314, "state_loss": null}, {"epoch": 3, "ce": 2.732165214898703, "state_loss": null}], "updates": 27, "trainable_parameters": 1089536}
