@@ -1,0 +1,218 @@
+{
+  "sizes": {
+    "original": 143,
+    "reworded": 143,
+    "untouched": 1024,
+    "retention": 419,
+    "fresh": 955
+  },
+  "scores": {
+    "baseline": {
+      "original": 15,
+      "reworded": 39,
+      "untouched": 365,
+      "retention": 361,
+      "fresh": 491
+    },
+    "answers-7141": {
+      "original": 38,
+      "reworded": 47,
+      "untouched": 374,
+      "retention": 376,
+      "fresh": 533
+    },
+    "rotation-7141": {
+      "original": 52,
+      "reworded": 52,
+      "untouched": 368,
+      "retention": 372,
+      "fresh": 563
+    },
+    "shuffled-7141": {
+      "original": 52,
+      "reworded": 52,
+      "untouched": 367,
+      "retention": 372,
+      "fresh": 563
+    },
+    "answers-7142": {
+      "original": 39,
+      "reworded": 45,
+      "untouched": 374,
+      "retention": 376,
+      "fresh": 530
+    },
+    "rotation-7142": {
+      "original": 51,
+      "reworded": 52,
+      "untouched": 368,
+      "retention": 374,
+      "fresh": 563
+    },
+    "shuffled-7142": {
+      "original": 51,
+      "reworded": 52,
+      "untouched": 368,
+      "retention": 373,
+      "fresh": 561
+    },
+    "answers-7143": {
+      "original": 36,
+      "reworded": 47,
+      "untouched": 374,
+      "retention": 376,
+      "fresh": 534
+    },
+    "rotation-7143": {
+      "original": 52,
+      "reworded": 52,
+      "untouched": 370,
+      "retention": 373,
+      "fresh": 560
+    },
+    "shuffled-7143": {
+      "original": 52,
+      "reworded": 52,
+      "untouched": 372,
+      "retention": 373,
+      "fresh": 561
+    }
+  },
+  "rotation_minus": {
+    "answers": {
+      "original": {
+        "percentage_points": 9.79020979020979,
+        "interval95": [
+          5.3613053613053605,
+          14.918414918414916
+        ]
+      },
+      "reworded": {
+        "percentage_points": 3.9627039627039626,
+        "interval95": [
+          0.4662004662004662,
+          7.6923076923076925
+        ]
+      },
+      "untouched": {
+        "percentage_points": -0.5208333333333333,
+        "interval95": [
+          -1.4973958333333335,
+          0.45572916666666663
+        ]
+      },
+      "retention": {
+        "percentage_points": -0.7159904534606205,
+        "interval95": [
+          -2.3070803500397776,
+          0.8750994431185359
+        ]
+      },
+      "fresh": {
+        "percentage_points": 3.1064572425828967,
+        "interval95": [
+          1.9197207678883068,
+          4.432809773123909
+        ]
+      }
+    },
+    "shuffled": {
+      "original": {
+        "percentage_points": 0.0,
+        "interval95": [
+          0.0,
+          0.0
+        ]
+      },
+      "reworded": {
+        "percentage_points": 0.0,
+        "interval95": [
+          0.0,
+          0.0
+        ]
+      },
+      "untouched": {
+        "percentage_points": -0.03255208333333333,
+        "interval95": [
+          -0.22786458333333331,
+          0.13020833333333331
+        ]
+      },
+      "retention": {
+        "percentage_points": 0.07955449482895782,
+        "interval95": [
+          0.0,
+          0.23866348448687352
+        ]
+      },
+      "fresh": {
+        "percentage_points": 0.034904013961605584,
+        "interval95": [
+          -0.10471204188481677,
+          0.20942408376963348
+        ]
+      }
+    }
+  },
+  "component_metrics": {
+    "7141": {
+      "initial_adapter_sha256": "ff1c24d74a97b74596e293139b131f285238147de37532e6db6eaf6b8dc818d3",
+      "updates": 27,
+      "history": [
+        4.605181694030762,
+        4.019970417022705,
+        3.3042235374450684
+      ],
+      "orthogonality_error": 6.182264314702479e-06,
+      "rotation_delta": 0.2073817104101181,
+      "skew_gradient_norm": 0.9498835206031799
+    },
+    "7142": {
+      "initial_adapter_sha256": "5274313f66acb065c54062239f3916267496db7db10f7423d801db1959111a0d",
+      "updates": 27,
+      "history": [
+        4.625751972198486,
+        3.6094627380371094,
+        3.2151308059692383
+      ],
+      "orthogonality_error": 6.3407096604350954e-06,
+      "rotation_delta": 0.20609532296657562,
+      "skew_gradient_norm": 0.9633601903915405
+    },
+    "7143": {
+      "initial_adapter_sha256": "05b959cf73cbcc4a803143a3f09d5430d7ee30039808db16b58bfd3c7f3cbddb",
+      "updates": 27,
+      "history": [
+        4.061747074127197,
+        3.621797561645508,
+        4.376551628112793
+      ],
+      "orthogonality_error": 6.89446960677742e-06,
+      "rotation_delta": 0.20957019925117493,
+      "skew_gradient_norm": 0.9391481280326843
+    }
+  },
+  "reload_check": {
+    "7141": {
+      "original": 24,
+      "reworded": 24,
+      "untouched": 24,
+      "retention": 24,
+      "fresh": 24
+    },
+    "7142": {
+      "original": 24,
+      "reworded": 24,
+      "untouched": 24,
+      "retention": 24,
+      "fresh": 24
+    },
+    "7143": {
+      "original": 24,
+      "reworded": 24,
+      "untouched": 24,
+      "retention": 24,
+      "fresh": 24
+    }
+  }
+}

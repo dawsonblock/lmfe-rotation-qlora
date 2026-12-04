@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+base/
+prior/
+student/
+student.ready
+runs/
+.venv/
+.env
+.DS_Store
